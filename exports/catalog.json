@@ -1,0 +1,3278 @@
+[
+  {
+    "id": "hyqec-non-css-stabilizer-distances-2026",
+    "slug": "hyqec-non-css-stabilizer-distances-2026",
+    "title": "Exact Distance Certification for 165 Non-CSS Quantum Stabilizer Codes (hyqec)",
+    "kind": "algorithm",
+    "domain": "algorithms",
+    "subjects": [
+      "Quantum Computing",
+      "Automated Reasoning",
+      "Algorithms"
+    ],
+    "plain_summary": "Proves the exact Pauli-weight minimum distance for 165 of 184 non-CSS stabilizer codes on the qldpc-challenge board (previously 0 exact distances certified), including [[452,115,18]].",
+    "technical_statement": "Using the hyqec prover and independent checker on the 2026-10-16 qldpc-challenge snapshot (184 general non-CSS stabilizer codes previously listed with upper bounds d <= only), certifies exact distances for 165 codes: 122 via SAT proofs checked by drat-trim, 1 ([[452,115,18]], 124.6B search nodes) via an independently re-executed branch-and-bound coverage certificate, and 42 via prover-only branch-and-bound search records.",
+    "significance": "Substantially advances exact quantum error-correcting code distance certification with transparent separation of independently checked vs. prover-only certificates.",
+    "prior_baseline": "0 of 184 non-CSS codes on github.com/unitaryfoundation/qldpc-challenge had exact distance proven (upper bounds only as of 2026-10-27).",
+    "novelty": "First exact distance certifications for 165 board codes, including 122 DRAT-checked SAT proofs.",
+    "limitations": "42 of the 165 codes have branch-and-bound records that only the same prover can currently re-run; the CNF encoding for the 122 SAT proofs is hyqec's own.",
+    "problem_ids": [
+      "qldpc-non-css-exact-distance"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "hyqec 165 Non-CSS Codes"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra 2.0 -> hyqec",
+    "system_version": "hyqec (Nov 2026)",
+    "ai_roles": [
+      "tool-synthesis",
+      "prover-and-checker-design"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "release-curation"
+    ],
+    "dates": {
+      "first_disclosure": "2026-11-03",
+      "publication": "2026-11-03",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "author-checked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Certifies exact distance for 165/184 non-CSS codes on qldpc-challenge (122 drat-trim, 1 independently re-executed B&B for [[452,115,18]], 42 prover-only).",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Only 123 of 165 certificates have independent checker/drat-trim replay; 42 remain prover-only.",
+      "CNF encoding correctness for the 122 SAT instances relies on hyqec's encoder."
+    ],
+    "history": [
+      {
+        "date": "2026-11-03",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-11-03",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Released hyqec in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-petty-equilateral-dim5-2026",
+    "slug": "hyra-petty-equilateral-dim5-2026",
+    "title": "Petty's Equilateral-Set Conjecture Settled in Dimension 5",
+    "kind": "new-theorem",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry",
+      "Convex Geometry"
+    ],
+    "plain_summary": "Extends the resolution of Petty's equilateral-set conjecture in normed spaces from dimension 4 to dimension 5.",
+    "technical_statement": "Settles Petty's equilateral-set conjecture in five-dimensional real normed spaces (d = 5), extending Makeev's 2005 resolution for d <= 4.",
+    "significance": "Advances a classical problem in finite-dimensional Banach space geometry that had stood at dimension 4 for over two decades.",
+    "prior_baseline": "V. V. Makeev (2005, Zap. Nauchn. Sem. POMI 329:88-91; J. Math. Sci. 2007) settled Petty's conjecture up to dimension 4.",
+    "novelty": "First claimed resolution of the d = 5 case.",
+    "limitations": "Dimension-specific (d = 5; higher dimensions remain open); unrefereed first-party manuscript in Hyra-results.",
+    "problem_ids": [
+      "petty-equilateral-conjecture"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Petty Conjecture dim 5"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 2.0",
+    "ai_roles": [
+      "autonomous-proof-search"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-11-02",
+      "publication": "2026-11-02",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "special-case",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Hyra 2.0 release includes a manuscript settling Petty's equilateral-set conjecture in dimension 5, building on Makeev (2005) for dim <= 4.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Special case (dimension 5 only); higher dimensions remain open.",
+      "First-party manuscript awaiting independent peer review."
+    ],
+    "history": [
+      {
+        "date": "2026-11-02",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-11-02",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Released with Hyra 2.0 in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-yau-circle-action-dim7-2026",
+    "slug": "hyra-yau-circle-action-dim7-2026",
+    "title": "Counterexample to Unrestricted Yau Circle-Action Conjecture in Dimension 7",
+    "kind": "counterexample",
+    "domain": "mathematics",
+    "subjects": [
+      "Geometry",
+      "Topology"
+    ],
+    "plain_summary": "Constructs a 7-dimensional counterexample with nontrivial fundamental group to the unrestricted form of Yau's smooth circle-action conjecture.",
+    "technical_statement": "Constructs a 7-dimensional manifold with fundamental group pi_1 isomorphic to (Z/6)^2 serving as a counterexample to the unrestricted form of S.-T. Yau's circle-action conjecture (1993 / 2013). The simply connected version remains open.",
+    "significance": "Clarifies the exact topological hypotheses required for Yau's circle-action conjecture by ruling out the unrestricted non-simply-connected formulation.",
+    "prior_baseline": "S.-T. Yau, Open problems in geometry (Proc. Sympos. Pure Math. 54, 1993) and Notices of the ICCM (2013).",
+    "novelty": "Explicit 7-dimensional counterexample to the unrestricted version.",
+    "limitations": "Explicitly has pi_1 isomorphic to (Z/6)^2; does NOT resolve the simply connected version of Yau's conjecture. Unrefereed first-party manuscript.",
+    "problem_ids": [
+      "yau-circle-action-conjecture"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Yau Circle-Action Counterexample"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 2.0",
+    "ai_roles": [
+      "autonomous-counterexample-search"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-11-02",
+      "publication": "2026-11-02",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Hyra 2.0 reports a 7-dimensional counterexample with pi_1 = (Z/6)^2 to the unrestricted Yau circle-action conjecture, explicitly noting the simply connected version remains open.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Applies only to the unrestricted form; the simply connected conjecture remains open.",
+      "First-party manuscript awaiting independent peer review."
+    ],
+    "history": [
+      {
+        "date": "2026-11-02",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-11-02",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Released with Hyra 2.0."
+      }
+    ]
+  },
+  {
+    "id": "hyra-beurling-ahlfors-lp-2026",
+    "slug": "hyra-beurling-ahlfors-lp-2026",
+    "title": "Improved Uniform L^p Coefficient for the Beurling-Ahlfors Transform",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Analysis",
+      "Harmonic Analysis"
+    ],
+    "plain_summary": "Lowers the uniform L^p norm bound coefficient for the Beurling-Ahlfors transform from 1.575 to 1.523958.",
+    "technical_statement": "Improves the uniform L^p bound coefficient for the Beurling-Ahlfors operator from 1.575 (Banuelos-Janakiraman, 2008) to 1.523958, moving closer to Iwaniec's conjectured sharp value of 1.",
+    "significance": "First improvement in 18 years on the uniform coefficient toward Iwaniec's famous conjecture on the L^p norm of the Beurling-Ahlfors transform.",
+    "prior_baseline": "R. Banuelos and P. Janakiraman (2008), L^p-bounds for the Beurling-Ahlfors transform, uniform coefficient 1.575.",
+    "novelty": "Lowers uniform coefficient by ~0.051; Iwaniec's conjecture (sharp constant 1) remains open.",
+    "limitations": "First-party manuscript in Hyra-results; independent peer verification not yet recorded.",
+    "problem_ids": [
+      "iwaniec-beurling-ahlfors"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Beurling-Ahlfors L^p bound 1.523958"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "autonomous-bound-discovery"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-08-19",
+      "publication": "2026-08-19",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Reduces the uniform L^p coefficient for the Beurling-Ahlfors transform from 1.575 (Banuelos-Janakiraman 2008) to 1.523958.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Does not settle Iwaniec's conjectured sharp constant 1.",
+      "First-party unrefereed manuscript."
+    ],
+    "history": [
+      {
+        "date": "2026-08-19",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-08-19",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Published in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-commutators-near-identity-2026",
+    "slug": "hyra-commutators-near-identity-2026",
+    "title": "Improved Logarithmic Exponent for Commutators Close to the Identity",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Algebra",
+      "Group Theory"
+    ],
+    "plain_summary": "Improves the logarithmic exponent k in O(log^k(1/eps)) bounds for commutators close to the identity from k = 4 to k = 3.",
+    "technical_statement": "Lowers the exponent k in O(log^k(1/eps)) constructions of commutators close to the identity from k = 4 (B. Bilich, refining Terence Tao's published k = 5) to k = 3.",
+    "significance": "Sharpens quantitative group-theoretic bounds on near-identity commutators.",
+    "prior_baseline": "Terence Tao (k = 5), refined by B. Bilich (github.com/bilichboris/TaoCommutators) to k = 4.",
+    "novelty": "Lowers k from 4 to 3.",
+    "limitations": "First-party unrefereed manuscript in Hyra-results.",
+    "problem_ids": [
+      "commutators-near-identity"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Commutators Near Identity k=3"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "autonomous-bound-discovery"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-08-19",
+      "publication": "2026-08-19",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Lowers the exponent k for commutators close to the identity from k = 4 (Bilich) to k = 3.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "First-party unrefereed manuscript."
+    ],
+    "history": [
+      {
+        "date": "2026-08-19",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-08-19",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Published in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-partial-hadamard-exponent-2026",
+    "slug": "hyra-partial-hadamard-exponent-2026",
+    "title": "Reduced Critical Counting Exponent for Partial Hadamard Matrices",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Combinatorics",
+      "Linear Algebra"
+    ],
+    "plain_summary": "Lowers the critical counting exponent for partial Hadamard matrices from 3 to 2.",
+    "technical_statement": "Reduces the critical counting exponent for partial Hadamard matrices from 3 (D. Davis, 2026, arXiv:2603.30013) to 2.",
+    "significance": "Tightens the asymptotic regime for counting partial Hadamard matrices.",
+    "prior_baseline": "D. Davis, Counting Partial Hadamard Matrices in the Cubic Regime (arXiv:2603.30013, 2026), critical exponent 3.",
+    "novelty": "Lowers exponent from cubic (3) to quadratic (2).",
+    "limitations": "First-party manuscript in Hyra-results; independent refereeing not yet recorded.",
+    "problem_ids": [
+      "partial-hadamard-counting"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Partial Hadamard Exponent 2"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "autonomous-proof-search"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-08-19",
+      "publication": "2026-08-19",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Lowers the critical counting exponent for partial Hadamard matrices from 3 (Davis 2026) to 2.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "First-party unrefereed manuscript."
+    ],
+    "history": [
+      {
+        "date": "2026-08-19",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-08-19",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Published in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-blaschke-lebesgue-3d-2026",
+    "slug": "hyra-blaschke-lebesgue-3d-2026",
+    "title": "Improved Certified Lower Bound for the 3D Blaschke-Lebesgue Problem",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Geometry",
+      "Convex Geometry"
+    ],
+    "plain_summary": "Raises the certified lower bound on Vol/w^3 for 3D bodies of constant width from 0.380799 to over 0.411040.",
+    "technical_statement": "Establishes a certified lower bound on the normalized volume Vol/w^3 of three-dimensional bodies of constant width w of (130838246407123 / 10^15) * pi > 0.411040473721188, improving on 4*pi/33 ~ 0.380799109526 (Nishioka, 2026).",
+    "significance": "Reportedly closes 77.4% of the remaining gap toward the conjectured minimum volume (Meissner bodies) in the 3D Blaschke-Lebesgue problem.",
+    "prior_baseline": "Nishioka (arXiv:2606.01754, 2026), lower bound 4*pi/33 ~ 0.380799.",
+    "novelty": "Raises the certified lower bound by ~0.03024.",
+    "limitations": "Does not prove that Meissner bodies uniquely minimize volume; first-party unrefereed manuscript.",
+    "problem_ids": [
+      "blaschke-lebesgue-3d"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra 3D Blaschke-Lebesgue 0.411040"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "autonomous-bound-discovery",
+      "certificate-generation"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-08-17",
+      "publication": "2026-08-17",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Establishes certified lower bound (130838246407123/10^15)*pi > 0.411040 for 3D Blaschke-Lebesgue, improving Nishioka's 4*pi/33.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Lower bound only; exact minimizer remains open.",
+      "Certificate not independently replayed here."
+    ],
+    "history": [
+      {
+        "date": "2026-08-17",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-08-17",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Published in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-sum-difference-exponent-2026",
+    "slug": "hyra-sum-difference-exponent-2026",
+    "title": "Sum-Difference Exponent Supremum Settled at 2 (Hyra)",
+    "kind": "new-theorem",
+    "domain": "mathematics",
+    "subjects": [
+      "Combinatorics",
+      "Additive Combinatorics"
+    ],
+    "plain_summary": "Settles the optimal sum-versus-difference exponent problem comparing |A+A| and |A-A|, proving the supremum is exactly 2 and is never attained.",
+    "technical_statement": "For finite sets A, the sum-versus-difference exponent C(A) = log(|A+A|/|A|) / log(|A-A|/|A|) has supremum equal to 2, and this supremum is never attained by any finite set.",
+    "significance": "Resolves an open additive combinatorics extremum question previously tracked through incremental lower-bound records (e.g., SimpleTES 1.14489, Hyra finite construction 1.21079).",
+    "prior_baseline": "Open problem; prior computational search benchmarks tracked finite-set lower bounds up to 1.14489 (SimpleTES, arXiv:2604.19341).",
+    "novelty": "Moves from finite-set lower-bound search to an exact asymptotic theorem determining the supremum (2) and non-attainment.",
+    "limitations": "First-party manuscript and proof artifact in Tencent-Hunyuan/Hyra-results; independent peer review is not yet documented.",
+    "problem_ids": [
+      "sum-difference-exponent"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Sum-Difference Exponent"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "autonomous-proof-search",
+      "conjecture-resolution"
+    ],
+    "human_roles": [
+      "agent-framework-design",
+      "repository-curation"
+    ],
+    "dates": {
+      "first_disclosure": "2026-07-29",
+      "publication": "2026-07-29",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "full",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Hyra-results reports settling the sum-difference exponent problem with supremum exactly 2, never attained, with linked proof and arXiv artifact.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "First-party originator artifact; independent mathematical refereeing has not been verified in this pass."
+    ],
+    "history": [
+      {
+        "date": "2026-07-29",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-07-29",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Announced and published in Tencent-Hunyuan/Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-autocorrelation-inequalities-2026",
+    "slug": "hyra-autocorrelation-inequalities-2026",
+    "title": "Tightened Bounds for First and Second Autocorrelation Inequalities (Hyra)",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Analysis",
+      "Optimization"
+    ],
+    "plain_summary": "Improves the numerical bounds on both the first autocorrelation constant C_1 (to 1.502850) and second autocorrelation ratio R (to 0.962901).",
+    "technical_statement": "Lowers the upper bound on the first autocorrelation constant C_1 = max(f*f)/(int f)^2 from 1.502870 (TTT-Discover, arXiv:2601.16175) to 1.502850, and raises the lower bound on the second autocorrelation ratio R = ||f*f||_2^2 / (||f*f||_1 ||f*f||_inf) from 0.962694 (SimpleTES, arXiv:2604.19341) to 0.962901.",
+    "significance": "Advances two closely tracked continuous-analysis optimization benchmarks with checkable explicit function constructions.",
+    "prior_baseline": "C_1 <= 1.502870 (TTT-Discover, Jan 2026) and R >= 0.962694 (SimpleTES, Apr 2026).",
+    "novelty": "Tightens both constants with explicit verifiable step/function artifacts.",
+    "limitations": "Active public leaderboard bounds; later automated runs may supersede these constants.",
+    "problem_ids": [
+      "autocorrelation-inequalities"
+    ],
+    "related_results": [
+      "alphaevolve-erdos-minimum-overlap-2025",
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Autocorrelation C1 and R"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0 / 2.0",
+    "ai_roles": [
+      "autonomous-function-optimization"
+    ],
+    "human_roles": [
+      "metric-definition",
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-07-21",
+      "publication": "2026-07-21",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Improves C_1 from 1.502870 to 1.502850 and R from 0.962694 to 0.962901.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Active benchmark constants; exact extremal values remain open."
+    ],
+    "history": [
+      {
+        "date": "2026-07-21",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-07-21",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Published in Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-erdos-minimum-overlap-2026",
+    "slug": "hyra-erdos-minimum-overlap-2026",
+    "title": "Erdos Minimum Overlap Constant Upper Bound C_5 <= 0.380859 (Hyra)",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Combinatorics",
+      "Analysis"
+    ],
+    "plain_summary": "Lowers the upper bound on Erdos's minimum overlap constant C_5 to 0.380859, improving on SimpleTES (0.380868), TTT-Discover (0.380876), and AlphaEvolve (0.380924).",
+    "technical_statement": "Constructs explicit step functions proving C_5 <= 0.380859 in Erdos's minimum overlap problem, improving on SimpleTES's 0.380868 (arXiv:2604.19341).",
+    "significance": "Current strongest documented upper bound in this catalog for Erdos's 1955 minimum overlap problem.",
+    "prior_baseline": "SimpleTES (Apr 2026, arXiv:2604.19341): 0.380868; TTT-Discover (Jan 2026): 0.380876; AlphaEvolve (2025): 0.380924.",
+    "novelty": "Tightens C_5 upper bound by 0.000009.",
+    "limitations": "Upper bound only (lower bound remains 0.379005 by White 2022); subject to further leaderboard updates.",
+    "problem_ids": [
+      "erdos-minimum-overlap"
+    ],
+    "related_results": [
+      "alphaevolve-erdos-minimum-overlap-2025"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Erdos Minimum Overlap 0.380859"
+    ],
+    "people": [
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "autonomous-function-optimization"
+    ],
+    "human_roles": [
+      "artifact-release"
+    ],
+    "dates": {
+      "first_disclosure": "2026-07-21",
+      "publication": "2026-07-21",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Lowers Erdos minimum overlap constant C_5 to 0.380859, beating SimpleTES (0.380868).",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc",
+          "simpletes-2026"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Active benchmark; certificate not independently replayed on this host."
+    ],
+    "history": [
+      {
+        "date": "2026-07-21",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-07-21",
+        "source_ids": [
+          "hyra-results-repo"
+        ],
+        "reason": "Published in Hyra-results."
+      }
+    ]
+  },
+  {
+    "id": "hyra-packing-center-records-2026",
+    "slug": "hyra-packing-center-records-2026",
+    "title": "100 Geometric Shape-in-Shape Packing Records (Erich Friedman's Packing Center)",
+    "kind": "construction",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry",
+      "Optimization"
+    ],
+    "plain_summary": "Discovered 100 record-improving geometric packings across 28 shape-in-shape families accepted on Erich Friedman's Packing Center.",
+    "technical_statement": "Constructs 100 explicit geometric packing configurations across 28 shape-in-shape families that strictly beat the previously listed best packings on Erich Friedman's Packing Center (credited there as 'Found by Haowei Lin').",
+    "significance": "Independent third-party acceptance on a long-running mathematical packing archive.",
+    "prior_baseline": "Previously listed best configurations on Erich Friedman's Packing Center (erich-friedman.github.io/packing).",
+    "novelty": "100 new finite packing records across 28 geometric families.",
+    "limitations": "Finite geometric optimization records; individual packing coordinates were not re-verified locally.",
+    "problem_ids": [
+      "shape-in-shape-packings"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "tencent-hunyuan-hyra",
+    "aliases": [
+      "Hyra Packing Center 100 Records"
+    ],
+    "people": [
+      "Haowei Lin",
+      "Hyra Team"
+    ],
+    "affiliations": [
+      "Tencent Hunyuan"
+    ],
+    "system_name": "Hyra",
+    "system_version": "Hyra 1.0",
+    "ai_roles": [
+      "geometric-packing-search"
+    ],
+    "human_roles": [
+      "submission-and-curation",
+      "third-party-archive-review"
+    ],
+    "dates": {
+      "first_disclosure": "2026-07-21",
+      "publication": "2026-07-21",
+      "last_revised": "2026-12-01",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "announcement",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "100 record-improving packings across 28 families accepted on Erich Friedman's Packing Center.",
+        "source_ids": [
+          "hyra-results-repo",
+          "hyra-results-doc"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Finite packing configurations; counted as one grouped construction contribution rather than 100 separate catalog entries."
+    ],
+    "history": [
+      {
+        "date": "2026-07-21",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-07-21",
+        "source_ids": [
+          "hyra-results-doc"
+        ],
+        "reason": "Logged in Hyra-results docs/RESULTS.md."
+      }
+    ]
+  },
+  {
+    "id": "openai-unit-distance-disproof-2026",
+    "slug": "openai-unit-distance-disproof-2026",
+    "title": "Disproof of Erdos's Planar Unit Distance Conjecture",
+    "kind": "counterexample",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry",
+      "Number Theory"
+    ],
+    "plain_summary": "Disproves Paul Erdos's 1946 planar unit distance conjecture by constructing planar point sets with superlinearly many unit distances for infinitely many sizes n.",
+    "technical_statement": "Theorem 1.1: There exists an absolute constant delta > 0 and infinitely many positive integers n for which nu(n) >= n^(1 + delta), where nu(n) is the maximum number of unordered unit-distance pairs among n points in R^2. This negates Erdos's 1946 conjecture that nu(n) <= n^(1 + C / log log n) for all sufficiently large n. It establishes a lower bound for infinitely many n, not for every sufficiently large n and not the exact maximum nu(n).",
+    "significance": "Resolves an 80-year-old central conjecture in discrete geometry via an unexpected algebraic number theory construction using unramified pro-3 class-field towers over cyclic cubic fields.",
+    "prior_baseline": "Erdos (1946) conjectured nu(n) <= n^(1 + C / log log n) for all sufficiently large n; the best known upper bound remains O(n^(4/3)) (Spencer-Szemeredi-Trotter 1984; Szekely 1997).",
+    "novelty": "First superlinear polynomial lower bound nu(n) >= n^(1+delta) for infinitely many n in R^2, also refuting the stronger equidistant-neighbor degree conjecture k <= n^(o(1)).",
+    "limitations": "Does not prove the bound for every sufficiently large n, does not determine the exact exponent or close the gap to O(n^(4/3)), and the original manuscript does not optimize delta explicitly.",
+    "problem_ids": [
+      "erdos-unit-distance"
+    ],
+    "related_results": [],
+    "provenance_family": null,
+    "aliases": [
+      "Planar Point Sets with Many Unit Distances",
+      "Erdos Unit Distance Disproof"
+    ],
+    "people": [
+      "OpenAI (unnamed internal contributors; external number theory reviewers acknowledged)"
+    ],
+    "affiliations": [
+      "OpenAI"
+    ],
+    "system_name": "Unnamed internal OpenAI model",
+    "system_version": "unknown",
+    "ai_roles": [
+      "autonomous-proof-generation",
+      "automated-grading-triage"
+    ],
+    "human_roles": [
+      "post-hoc-verification",
+      "external-expert-review",
+      "exposition-and-editing",
+      "independent-lean-formalization"
+    ],
+    "dates": {
+      "first_disclosure": "2026-05-19",
+      "publication": "2026-05-19",
+      "last_revised": "2026-06-26",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "full",
+      "formal_evidence": "independently-replayed",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Refutes an 80-year-old Erdos discrete geometry conjecture using class-field towers and has multiple independent community Lean 4 formalizations.",
+      "formal_replay": {
+        "commit": "LeanEval accepted submissions (June-Nov 2026)",
+        "toolchain": "Lean 4 (LeanEval)",
+        "dependencies": "Mathlib4",
+        "target_declaration": "erdos_unit_distance_conjecture_false",
+        "command": "Verified via Lean FRO LeanEval evaluation pipeline",
+        "exit_code": 0,
+        "log_summary": "Multiple independent community submissions accepted starting 2026-06-26.",
+        "scope_note": "Independent community Lean 4 formalizations of the disproof on LeanEval; not executed on this local machine.",
+        "checked_date": "2026-12-25"
+      }
+    },
+    "assertions": [
+      {
+        "claim": "Theorem 1.1 establishes nu(n) >= n^(1+delta) for an absolute constant delta > 0 and infinitely many positive integers n.",
+        "source_ids": [
+          "openai-unit-distance-pdf"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "The proof was produced autonomously by an unnamed internal model and graded before human review and editing.",
+        "source_ids": [
+          "openai-unit-distance-pdf"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "External mathematicians (Noga Alon et al.) published companion remarks and independent Lean 4 formalizations were accepted on LeanEval.",
+        "source_ids": [
+          "alon-unit-distance-remarks-2026",
+          "leaneval-unit-distance-2026"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Lower bound holds for infinitely many n, not every sufficiently large n.",
+      "Does not determine the exact maximum nu(n) or match the O(n^(4/3)) upper bound.",
+      "Original PDF names 'OpenAI' without individual human authors or specific model version."
+    ],
+    "history": [
+      {
+        "date": "2026-05-19",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "manuscript",
+        "source_ids": [
+          "openai-unit-distance-pdf"
+        ],
+        "reason": "OpenAI released unit-distance-proof.pdf."
+      },
+      {
+        "date": "2026-06-26",
+        "field": "formal_evidence",
+        "old_value": "none-reported",
+        "new_value": "independently-replayed",
+        "source_ids": [
+          "leaneval-unit-distance-2026"
+        ],
+        "reason": "First independent community Lean 4 formalization accepted on LeanEval."
+      },
+      {
+        "date": "2026-12-25",
+        "field": "editorial_location",
+        "old_value": "queue",
+        "new_value": "catalog",
+        "source_ids": [
+          "openai-unit-distance-pdf",
+          "alon-unit-distance-remarks-2026",
+          "leaneval-unit-distance-2026"
+        ],
+        "reason": "Promoted to catalog after verifying Theorem 1.1 quantifiers, AI use statement, companion remarks, and LeanEval replays."
+      }
+    ]
+  },
+  {
+    "id": "erdos-729-factorial-divisibility-variant-2026",
+    "slug": "erdos-729-factorial-divisibility-variant-2026",
+    "title": "Erdos Problem #729: Factorial Divisibility Ignoring Small Primes",
+    "kind": "new-proof",
+    "domain": "mathematics",
+    "subjects": [
+      "Number Theory",
+      "Combinatorics"
+    ],
+    "plain_summary": "Adapts the Erdos #728 factorial divisibility proof to the #729 variant ignoring small primes, formalized in Lean 4.",
+    "technical_statement": "Establishes the Erdos #729 variant of factorial divisibility ignoring behavior at small primes, with a direct Lean 4 formalization subsequently refined to reduce Prime Number Theorem dependence.",
+    "significance": "Demonstrates rapid transfer of an AI-assisted number theory proof strategy to a sibling open problem within days.",
+    "prior_baseline": "Open entry #729 on erdosproblems.com; directly adapted from the #728 proof (Jan 4-6, 2026).",
+    "novelty": "Resolves #729 with a Lean 4 formal proof; later improved by community contributor DottedCalculator on 2026-01-12.",
+    "limitations": "Adapted directly from #728 rather than an independent conceptual breakthrough; full verbatim problem wording from erdosproblems.com/729 was not re-extracted in this pass.",
+    "problem_ids": [
+      "erdos-729"
+    ],
+    "related_results": [
+      "erdos-728-factorial-divisibility-2026"
+    ],
+    "provenance_family": "erdos-problems-ai-2026",
+    "aliases": [
+      "Erdos #729"
+    ],
+    "people": [
+      "Kevin Barreto",
+      "DottedCalculator (refinement)"
+    ],
+    "affiliations": [
+      "Independent"
+    ],
+    "system_name": "GPT-5.2 Pro + Aristotle",
+    "system_version": "GPT-5.2 Pro / Harmonic Aristotle (Jan 2026)",
+    "ai_roles": [
+      "proof-adaptation",
+      "lean-autoformalization"
+    ],
+    "human_roles": [
+      "prompting-and-operation",
+      "proof-refinement"
+    ],
+    "dates": {
+      "first_disclosure": "2026-01-08",
+      "publication": null,
+      "last_revised": "2026-01-12",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "announcement",
+      "scope": "full",
+      "formal_evidence": "author-checked",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Logged on teorth/erdosproblems AI wiki as Lean-formalized solution adapted from #728 and refined on 2026-01-12.",
+        "source_ids": [
+          "tao-erdos-ai-wiki"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Marked as adapted from #728 on the teorth/erdosproblems AI wiki.",
+      "No standalone journal paper or arXiv preprint yet."
+    ],
+    "history": [
+      {
+        "date": "2026-01-08",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-01-08",
+        "source_ids": [
+          "tao-erdos-ai-wiki"
+        ],
+        "reason": "Lean 4 proof completed Jan 8-10, 2026."
+      },
+      {
+        "date": "2026-01-12",
+        "field": "lifecycle",
+        "old_value": "current",
+        "new_value": "current",
+        "source_ids": [
+          "tao-erdos-ai-wiki"
+        ],
+        "reason": "Refined by DottedCalculator to reduce Prime Number Theorem dependence."
+      }
+    ]
+  },
+  {
+    "id": "erdos-728-factorial-divisibility-2026",
+    "slug": "erdos-728-factorial-divisibility-2026",
+    "title": "Erdos Problem #728: Logarithmic-Gap Factorial Divisibility",
+    "kind": "new-proof",
+    "domain": "mathematics",
+    "subjects": [
+      "Number Theory",
+      "Combinatorics"
+    ],
+    "plain_summary": "Proves the existence of infinitely many nontrivial factorial divisibility triples with logarithmic gap, accompanied by a Lean 4 formal proof.",
+    "technical_statement": "For any constants 0 < C_1 < C_2 and 0 < eps < 1/2, there exist infinitely many triples (a, b, n) in N^3 with eps*n <= a, b <= (1 - eps)*n such that a! b! divides n! (a + b - n)! and C_1 log n < a + b - n < C_2 log n.",
+    "significance": "Widely documented as the first previously open Erdos problem resolved in the intended regime with a direct Lean 4 formal proof verified by the community.",
+    "prior_baseline": "Open problem in erdosproblems.com (#728); closely related prior work on binomial divisors by Paul Erdos and Carl Pomerance (2014).",
+    "novelty": "First explicit solution and Lean 4 formalization of #728 in the intended logarithmic-gap regime.",
+    "limitations": "Terence Tao noted in a March 2026 addendum that the proof techniques turned out to closely resemble a 2014 paper by Carl Pomerance, who subsequently showed his methods also solve #728.",
+    "problem_ids": [
+      "erdos-728"
+    ],
+    "related_results": [
+      "erdos-729-factorial-divisibility-variant-2026"
+    ],
+    "provenance_family": "erdos-problems-ai-2026",
+    "aliases": [
+      "Erdos #728",
+      "Factorial Divisibility Logarithmic Gap"
+    ],
+    "people": [
+      "Nat Sothanaphan",
+      "Kevin Barreto"
+    ],
+    "affiliations": [
+      "Independent"
+    ],
+    "system_name": "GPT-5.2 Pro + Aristotle",
+    "system_version": "GPT-5.2 Pro / Harmonic Aristotle (Jan 2026)",
+    "ai_roles": [
+      "proof-generation",
+      "lean-autoformalization"
+    ],
+    "human_roles": [
+      "system-operation",
+      "informal-writeup",
+      "independent-verification"
+    ],
+    "dates": {
+      "first_disclosure": "2026-01-04",
+      "publication": "2026-01-12",
+      "last_revised": "2026-03-05",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "full",
+      "formal_evidence": "independently-replayed",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Landmark Lean-4-verified resolution of an open Erdos problem, paired with candid prior-method contextualization by Terence Tao.",
+      "formal_replay": {
+        "commit": "teorth/erdosproblems database (updated 2026-01-05)",
+        "toolchain": "Lean 4",
+        "dependencies": "Mathlib4",
+        "target_declaration": "Erdos #728 (intended logarithmic-gap statement)",
+        "command": "Verified and logged as PROVED (LEAN) in teorth/erdosproblems",
+        "exit_code": 0,
+        "log_summary": "Accepted and independently checked by Terence Tao and erdosproblems contributors.",
+        "scope_note": "Targets the intended logarithmic-gap statement rather than an earlier misformulated trivial reading.",
+        "checked_date": "2026-12-25"
+      }
+    },
+    "assertions": [
+      {
+        "claim": "Proves infinitely many triples (a, b, n) satisfy a! b! | n! (a+b-n)! with C_1 log n < a+b-n < C_2 log n.",
+        "source_ids": [
+          "erdos-728-arxiv-2026"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Formalized in Lean 4 via Aristotle and verified by Terence Tao, who later noted methodological similarity to Pomerance (2014).",
+        "source_ids": [
+          "tao-erdos-728-mathstodon",
+          "tao-erdos-ai-wiki"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "An earlier web statement of #728 had a trivial misformulation; the formal proof addresses the intended logarithmic-gap statement.",
+      "Methodological overlap with Carl Pomerance (2014) noted by Terence Tao on 2026-03-05."
+    ],
+    "history": [
+      {
+        "date": "2026-01-04",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-01-04",
+        "source_ids": [
+          "tao-erdos-ai-wiki"
+        ],
+        "reason": "Initial solution announced and formalized in Lean 4 by Jan 6."
+      },
+      {
+        "date": "2026-01-12",
+        "field": "publication",
+        "old_value": "announcement",
+        "new_value": "preprint",
+        "source_ids": [
+          "erdos-728-arxiv-2026"
+        ],
+        "reason": "Informal writeup posted as arXiv:2601.07421 (revised to v5 on 2026-01-26)."
+      },
+      {
+        "date": "2026-03-05",
+        "field": "caveats",
+        "old_value": null,
+        "new_value": "Pomerance 2014 similarity noted",
+        "source_ids": [
+          "tao-erdos-728-mathstodon"
+        ],
+        "reason": "Tao addendum documenting similarity to Pomerance (2014)."
+      }
+    ]
+  },
+  {
+    "id": "pinn-unstable-fluid-singularities-2025",
+    "slug": "pinn-unstable-fluid-singularities-2025",
+    "title": "High-Precision Numerical Discovery of Unstable Self-Similar Fluid Singularities",
+    "kind": "computational-observation",
+    "domain": "mathematics",
+    "subjects": [
+      "PDEs",
+      "Analysis"
+    ],
+    "plain_summary": "Multi-stage physics-informed neural networks discovered new families of smooth unstable self-similar finite-time blow-up profiles in 1D CCF, 2D IPM, and 2D Boussinesq fluid models.",
+    "technical_statement": "Reformulates incompressible fluid PDEs in self-similar coordinates with scaling parameter lambda and uses multi-stage PINNs to obtain smooth unstable self-similar blow-up candidates with residuals O(10^-13) for 1D Cordoba-Cordoba-Fontelos (raising critical dissipative threshold to alpha <= 1/(1+lambda^2) ~ 0.68), O(10^-11) to O(10^-8) for 2D Incompressible Porous Media (stable + 3 unstable), and O(10^-8) for 2D Boussinesq (stable + 3 unstable).",
+    "significance": "Reaches numerical precision orders of magnitude beyond prior PINNs (O(10^-3)), approaching the threshold needed to seed rigorous interval-arithmetic computer-assisted proofs.",
+    "prior_baseline": "Prior PINN accuracies for Boussinesq were ~O(10^-3), insufficient for computer-assisted proofs.",
+    "novelty": "First systematic high-precision numerical discovery of smooth unstable self-similar fluid singularities without stabilizing boundaries.",
+    "limitations": "Strictly a numerical discovery, NOT a rigorous mathematical proof or computer-assisted proof; rigorous validation via interval arithmetic remains future work.",
+    "problem_ids": [
+      "fluid-unstable-singularities"
+    ],
+    "related_results": [
+      "openai-navier-stokes-2026"
+    ],
+    "provenance_family": null,
+    "aliases": [
+      "PINN Unstable Fluid Singularities 2025"
+    ],
+    "people": [
+      "Yongji Wang",
+      "Mehdi Bennani",
+      "James Martens",
+      "Sebastien Racaniere",
+      "Sam Blackwell",
+      "Alex Matthews",
+      "Alex Davies",
+      "Ray Jiang"
+    ],
+    "affiliations": [
+      "New York University",
+      "Google DeepMind"
+    ],
+    "system_name": "Multi-stage Physics-Informed Neural Networks (PINNs)",
+    "system_version": "Wang et al. (2025)",
+    "ai_roles": [
+      "high-precision-pde-profile-discovery"
+    ],
+    "human_roles": [
+      "self-similar-pde-formulation",
+      "stability-mode-analysis",
+      "numerical-error-analysis"
+    ],
+    "dates": {
+      "first_disclosure": "2025-09-17",
+      "publication": "2025-09-17",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Discovers smooth unstable self-similar blow-up profiles in 1D CCF, 2D IPM, and 2D Boussinesq with residuals O(10^-8) to O(10^-13).",
+        "source_ids": [
+          "pinn-fluid-singularities-2025"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Strictly numerical candidates; NOT a rigorous or computer-assisted proof.",
+      "Does not resolve the 3D Navier-Stokes Millennium Problem."
+    ],
+    "history": [
+      {
+        "date": "2025-09-17",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "pinn-fluid-singularities-2025"
+        ],
+        "reason": "Posted as arXiv:2509.14185."
+      }
+    ]
+  },
+  {
+    "id": "alphaevolve-4x4-complex-matmul-2025",
+    "slug": "alphaevolve-4x4-complex-matmul-2025",
+    "title": "4x4 Complex Matrix Multiplication in 48 Scalar Multiplications",
+    "kind": "algorithm",
+    "domain": "mathematics",
+    "subjects": [
+      "Algebra",
+      "Algorithms"
+    ],
+    "plain_summary": "Discovers a rank-48 decomposition to multiply two 4x4 complex-valued matrices, improving on Strassen's 1969 recursive bound of 49 over characteristic 0.",
+    "technical_statement": "Constructs an explicit tensor decomposition of rank 48 for multiplying two 4x4 matrices over the complex numbers C (characteristic 0), beating Strassen's 1969 bound of 7^2 = 49 scalar multiplications. Part of 14 improved matrix multiplication tensor rank schemes reported in arXiv:2506.13131.",
+    "significance": "First improvement over Strassen's 1969 4x4 matrix multiplication count in characteristic 0 in 56 years.",
+    "prior_baseline": "Volker Strassen (1969): 49 multiplications for 4x4 matrices over characteristic 0 (AlphaTensor's 47 applied only to GF(2)).",
+    "novelty": "Lowers 4x4 characteristic-0 tensor rank from 49 to 48.",
+    "limitations": "Uses complex-valued coefficients; does not improve the asymptotic matrix multiplication exponent omega below current theoretical bounds.",
+    "problem_ids": [
+      "matrix-multiplication-4x4"
+    ],
+    "related_results": [
+      "alphatensor-matmul-gf2-4x4-2022"
+    ],
+    "provenance_family": "google-deepmind-alphaevolve",
+    "aliases": [
+      "AlphaEvolve 4x4 Complex Matmul 48"
+    ],
+    "people": [
+      "Alexander Novikov",
+      "Google DeepMind AlphaEvolve Team"
+    ],
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "system_name": "AlphaEvolve",
+    "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+    "ai_roles": [
+      "evolutionary-code-mutation",
+      "tensor-decomposition-search"
+    ],
+    "human_roles": [
+      "evaluator-design",
+      "problem-framing",
+      "mathematical-verification"
+    ],
+    "dates": {
+      "first_disclosure": "2025-05-14",
+      "publication": "2025-06-16",
+      "last_revised": "2026-05-07",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "special-case",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Beats Strassen's 56-year-old 4x4 matrix multiplication bound over characteristic 0 using an explicitly verifiable rank-48 complex scheme.",
+      "formal_replay": null
+    },
+    "assertions": [
+      {
+        "claim": "AlphaEvolve discovered a 48-multiplication algorithm for 4x4 complex matrix multiplication, beating Strassen's 49.",
+        "source_ids": [
+          "alphaevolve-arxiv-2025",
+          "alphaevolve-blog-2025"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Independently discussed and contextualized in Kauers & Wood (2025) meta flip-graph research.",
+        "source_ids": [
+          "kauers-wood-2025"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Applies to 4x4 matrices over C; does not improve asymptotic omega.",
+      "Preprint status (arXiv:2506.13131)."
+    ],
+    "history": [
+      {
+        "date": "2025-05-14",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2025-05-14",
+        "source_ids": [
+          "alphaevolve-blog-2025"
+        ],
+        "reason": "Disclosed in DeepMind blog post."
+      },
+      {
+        "date": "2025-06-16",
+        "field": "publication",
+        "old_value": "announcement",
+        "new_value": "preprint",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "reason": "Full technical paper posted as arXiv:2506.13131."
+      }
+    ]
+  },
+  {
+    "id": "alphaevolve-erdos-minimum-overlap-2025",
+    "slug": "alphaevolve-erdos-minimum-overlap-2025",
+    "title": "Erdos Minimum Overlap Constant Upper Bound C_5 <= 0.380924 (Superseded)",
+    "kind": "bound",
+    "domain": "mathematics",
+    "subjects": [
+      "Combinatorics",
+      "Analysis"
+    ],
+    "plain_summary": "Constructed step functions lowering the upper bound on Erdos's minimum overlap constant to 0.380924; subsequently superseded in 2026 by TTT-Discover, SimpleTES, and Hyra.",
+    "technical_statement": "Constructs explicit step functions proving the asymptotic constant C_5 in Erdos's minimum overlap problem satisfies C_5 <= 0.380924, improving on the prior 0.380927 (Haugland 2016). Subsequently tightened to 0.380876 (TTT-Discover, Jan 2026), 0.380868 (SimpleTES, Apr 2026), and 0.380859 (Hyra, 2026).",
+    "significance": "Catalyzed a rapid 2025-2026 sequence of automated improvements on a classic 1955 Erdos problem, illustrating how evolutionary search bounds are quickly superseded.",
+    "prior_baseline": "Haugland (2016, arXiv:1609.08000): 0.380927; lower bound 0.379005 (White, 2022).",
+    "novelty": "First AI-evolved improvement on C_5, later improved three times in 2026.",
+    "limitations": "Superseded by newer upper bounds (down to 0.380859 in Hyra-results); exact constant remains open.",
+    "problem_ids": [
+      "erdos-minimum-overlap"
+    ],
+    "related_results": [
+      "ref-hyra-benchmark-suite"
+    ],
+    "provenance_family": "google-deepmind-alphaevolve",
+    "aliases": [
+      "AlphaEvolve Erdos Minimum Overlap"
+    ],
+    "people": [
+      "Alexander Novikov",
+      "Google DeepMind AlphaEvolve Team"
+    ],
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "system_name": "AlphaEvolve",
+    "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+    "ai_roles": [
+      "evolutionary-code-mutation",
+      "step-function-optimization"
+    ],
+    "human_roles": [
+      "evaluator-design",
+      "verification"
+    ],
+    "dates": {
+      "first_disclosure": "2025-05-14",
+      "publication": "2025-06-16",
+      "last_revised": "2026-07-21",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "supportive",
+      "lifecycle": "superseded",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Lowered Erdos minimum overlap upper bound to 0.380924.",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Superseded in 2026 by TTT-Discover (0.380876), SimpleTES (0.380868), and Hyra (0.380859).",
+        "source_ids": [
+          "ttt-discover-2026",
+          "simpletes-2026",
+          "hyra-results-doc"
+        ],
+        "relationship": "context"
+      }
+    ],
+    "caveats": [
+      "Lifecycle is superseded; current best known upper bound in this catalog is 0.380859 (Hyra)."
+    ],
+    "history": [
+      {
+        "date": "2025-06-16",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "reason": "Published bound 0.380924."
+      },
+      {
+        "date": "2026-01",
+        "field": "lifecycle",
+        "old_value": "current",
+        "new_value": "superseded",
+        "source_ids": [
+          "ttt-discover-2026",
+          "simpletes-2026",
+          "hyra-results-doc"
+        ],
+        "reason": "Superseded by TTT-Discover (0.380876), SimpleTES (0.380868), and Hyra (0.380859)."
+      }
+    ]
+  },
+  {
+    "id": "alphaevolve-heilbronn-triangle-n11-2025",
+    "slug": "alphaevolve-heilbronn-triangle-n11-2025",
+    "title": "Heilbronn Triangle Problem Lower Bound for n = 11 Points",
+    "kind": "construction",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry"
+    ],
+    "plain_summary": "Places 11 points in a unit-area triangle such that every triangle formed by three points has area at least 0.0365.",
+    "technical_statement": "Constructs an explicit configuration of n = 11 points inside a unit-area triangle whose minimum triangle area among all triples is >= 0.0365 (arXiv:2506.13131).",
+    "significance": "Improves a classic finite-n discrete geometry packing/area-avoidance benchmark.",
+    "prior_baseline": "Prior best known lower bound for n = 11 in Heilbronn's triangle problem (exact prior figure requires Appendix B check of arXiv:2506.13131).",
+    "novelty": "New explicit lower-bound configuration for n = 11.",
+    "limitations": "Fixed finite size n = 11; does not change asymptotic Heilbronn exponents.",
+    "problem_ids": [
+      "heilbronn-triangle-n11"
+    ],
+    "related_results": [
+      "alphaevolve-kissing-number-11d-2025"
+    ],
+    "provenance_family": "google-deepmind-alphaevolve",
+    "aliases": [
+      "AlphaEvolve Heilbronn n=11"
+    ],
+    "people": [
+      "Alexander Novikov",
+      "Google DeepMind AlphaEvolve Team"
+    ],
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "system_name": "AlphaEvolve",
+    "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+    "ai_roles": [
+      "evolutionary-code-mutation",
+      "point-configuration-search"
+    ],
+    "human_roles": [
+      "evaluator-design",
+      "verification"
+    ],
+    "dates": {
+      "first_disclosure": "2025-05-14",
+      "publication": "2025-06-16",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "special-case",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Places 11 points in a unit-area triangle with minimum triple area >= 0.0365.",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Exact prior baseline constant from Appendix B.9 was not extracted verbatim in this pass."
+    ],
+    "history": [
+      {
+        "date": "2025-06-16",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "reason": "Reported in arXiv:2506.13131."
+      }
+    ]
+  },
+  {
+    "id": "alphaevolve-kissing-number-11d-2025",
+    "slug": "alphaevolve-kissing-number-11d-2025",
+    "title": "11-Dimensional Kissing Number Lower Bound K(11) >= 593",
+    "kind": "construction",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry",
+      "Optimization"
+    ],
+    "plain_summary": "Constructs a valid configuration of 593 non-overlapping unit spheres touching a central unit sphere in R^11, improving the lower bound from 592.",
+    "technical_statement": "Exhibits an explicit configuration of 593 non-overlapping unit spheres tangent to a central unit sphere in R^11, proving K(11) >= 593.",
+    "significance": "Improves a longstanding discrete-geometry lower bound in dimension 11 via automated code evolution.",
+    "prior_baseline": "K(11) >= 592 (previous best known lower bound in R^11).",
+    "novelty": "Raises K(11) lower bound by 1 (592 -> 593).",
+    "limitations": "Lower bound only; does not determine the exact kissing number K(11).",
+    "problem_ids": [
+      "kissing-number-11d"
+    ],
+    "related_results": [
+      "alphaevolve-4x4-complex-matmul-2025"
+    ],
+    "provenance_family": "google-deepmind-alphaevolve",
+    "aliases": [
+      "AlphaEvolve Kissing Number 593"
+    ],
+    "people": [
+      "Alexander Novikov",
+      "Google DeepMind AlphaEvolve Team"
+    ],
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "system_name": "AlphaEvolve",
+    "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+    "ai_roles": [
+      "evolutionary-code-mutation",
+      "geometric-packing-search"
+    ],
+    "human_roles": [
+      "evaluator-design",
+      "verification"
+    ],
+    "dates": {
+      "first_disclosure": "2025-05-14",
+      "publication": "2025-06-16",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Establishes K(11) >= 593, improving the previous lower bound of 592.",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Lower bound only; exact K(11) remains open."
+    ],
+    "history": [
+      {
+        "date": "2025-06-16",
+        "field": "publication",
+        "old_value": "announcement",
+        "new_value": "preprint",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "reason": "Documented in arXiv:2506.13131."
+      }
+    ]
+  },
+  {
+    "id": "alphaevolve-point-distance-ratio-n14-2025",
+    "slug": "alphaevolve-point-distance-ratio-n14-2025",
+    "title": "Planar Point-Distance Ratio Bound for n = 14 Points",
+    "kind": "construction",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry"
+    ],
+    "plain_summary": "Improves the minimum ratio of maximum to minimum pairwise distance for 14 points in the plane from sqrt(4.168) to approximately sqrt(4.165849767).",
+    "technical_statement": "Constructs a 14-point planar configuration achieving max-to-min pairwise distance ratio approximately sqrt(4.165849767), improving on the prior bound sqrt(4.168) (arXiv:2506.13131).",
+    "significance": "Refines a finite geometric optimization constant via evolutionary program search.",
+    "prior_baseline": "sqrt(4.168) for n = 14 planar points.",
+    "novelty": "Lowers the upper bound on the optimal ratio for n = 14.",
+    "limitations": "Applies only to n = 14; preprint status.",
+    "problem_ids": [
+      "planar-distance-ratio-n14"
+    ],
+    "related_results": [
+      "alphaevolve-heilbronn-triangle-n11-2025"
+    ],
+    "provenance_family": "google-deepmind-alphaevolve",
+    "aliases": [
+      "AlphaEvolve Distance Ratio n=14"
+    ],
+    "people": [
+      "Alexander Novikov",
+      "Google DeepMind AlphaEvolve Team"
+    ],
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "system_name": "AlphaEvolve",
+    "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+    "ai_roles": [
+      "evolutionary-code-mutation",
+      "geometric-optimization"
+    ],
+    "human_roles": [
+      "evaluator-design",
+      "verification"
+    ],
+    "dates": {
+      "first_disclosure": "2025-05-14",
+      "publication": "2025-06-16",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "special-case",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Achieves distance ratio ~sqrt(4.165849767) for n = 14 points, improving on sqrt(4.168).",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Finite special case n = 14."
+    ],
+    "history": [
+      {
+        "date": "2025-06-16",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "alphaevolve-arxiv-2025"
+        ],
+        "reason": "Reported in arXiv:2506.13131."
+      }
+    ]
+  },
+  {
+    "id": "patternboost-hypercube-spanning-counterexample-2024",
+    "slug": "patternboost-hypercube-spanning-counterexample-2024",
+    "title": "PatternBoost Counterexample to 30-Year Hypercube Spanning Subgraph Conjecture",
+    "kind": "counterexample",
+    "domain": "mathematics",
+    "subjects": [
+      "Graph Theory",
+      "Combinatorics"
+    ],
+    "plain_summary": "Alternating classical local search with a small transformer refuted a 30-year-old conjecture on minimum-edge diameter-d spanning subgraphs of the d-cube and improved no-squares bounds.",
+    "technical_statement": "Using the PatternBoost local-search + makemore-transformer loop, constructs a counterexample to a 30-year-old conjecture on the minimum number of edges in a spanning subgraph of the d-dimensional hypercube having diameter d, and constructs a 160-edge n = 33 graph for the no-squares problem.",
+    "significance": "Shows that small, single-GPU transformers coupled with classical local search can systematically produce new extremal constructions without frontier-scale compute.",
+    "prior_baseline": "30-year-old d-cube diameter-d spanning subgraph conjecture and prior n = 33 no-squares records.",
+    "novelty": "Refutes the hypercube spanning subgraph conjecture and improves finite extremal graph bounds.",
+    "limitations": "Produces finite constructions; general asymptotic theorems still require human mathematical extraction.",
+    "problem_ids": [
+      "hypercube-diameter-spanning-subgraph"
+    ],
+    "related_results": [
+      "wagner-combinatorial-counterexamples-2021"
+    ],
+    "provenance_family": null,
+    "aliases": [
+      "PatternBoost 2024"
+    ],
+    "people": [
+      "Francois Charton",
+      "Jordan S. Ellenberg",
+      "Adam Zsolt Wagner",
+      "Geordie Williamson"
+    ],
+    "affiliations": [
+      "Meta FAIR",
+      "University of Wisconsin-Madison",
+      "University of Sydney"
+    ],
+    "system_name": "PatternBoost",
+    "system_version": "makemore-based small transformer + local search",
+    "ai_roles": [
+      "elite-construction-generation",
+      "search-seeding"
+    ],
+    "human_roles": [
+      "local-search-design",
+      "problem-selection",
+      "verification"
+    ],
+    "dates": {
+      "first_disclosure": "2024-11-01",
+      "publication": "2024-11-01",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "full",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Refutes a 30-year-old d-cube spanning subgraph conjecture and finds a 160-edge n=33 no-squares graph.",
+        "source_ids": [
+          "patternboost-arxiv-2024"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Preprint status; finite constructions without formal proof assistant scripts."
+    ],
+    "history": [
+      {
+        "date": "2024-11-01",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "patternboost-arxiv-2024"
+        ],
+        "reason": "Posted as arXiv:2411.00566."
+      }
+    ]
+  },
+  {
+    "id": "equational-theories-project-2024",
+    "slug": "equational-theories-project-2024",
+    "title": "Complete Lean-Verified Classification of 22 Million Magma Equational Implications",
+    "kind": "formalization",
+    "domain": "mathematics",
+    "subjects": [
+      "Algebra",
+      "Logic"
+    ],
+    "plain_summary": "Completely decided and formalized in Lean 4 all 22,028,942 directed implications among the 4,694 equational laws of magmas of order at most 4.",
+    "technical_statement": "Determines the truth or falsity of every ordered implication E_i => E_j (22,028,942 pairs) among all 4,694 equational laws of magmas with at most four operations, with every implication and countermodel formalized and checked in Lean 4.",
+    "significance": "Gold-standard demonstration of large-scale open collaboration combining automated theorem provers (Vampire, Prover9-Mace4, Z3, e-graphs), human infinite countermodels, and full Lean 4 verification.",
+    "prior_baseline": "Open MathOverflow questions (July 2023) on the implication graph of small magma laws.",
+    "novelty": "First complete, machine-checked classification of the full 4,694-equation magma implication graph.",
+    "limitations": "Classical ATPs (Vampire) resolved all but <1,000 implications, while the hardest infinite-model non-implications required substantial human ingenuity across 34 authors.",
+    "problem_ids": [
+      "magma-equational-theories-4694"
+    ],
+    "related_results": [],
+    "provenance_family": null,
+    "aliases": [
+      "Equational Theories Project"
+    ],
+    "people": [
+      "Terence Tao",
+      "33 Collaborators"
+    ],
+    "affiliations": [
+      "UCLA",
+      "Open Global Collaboration"
+    ],
+    "system_name": "Vampire, Prover9-Mace4, Z3, egg + Lean 4",
+    "system_version": "Equational Theories Project (2024-2025)",
+    "ai_roles": [
+      "automated-theorem-proving",
+      "finite-model-search"
+    ],
+    "human_roles": [
+      "project-orchestration",
+      "infinite-countermodel-construction",
+      "lean-formalization"
+    ],
+    "dates": {
+      "first_disclosure": "2024-09-25",
+      "publication": "2025-12-08",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "full",
+      "formal_evidence": "independently-replayed",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Decides and formally verifies all 22 million implications among 4,694 magma equations in open-source Lean 4 with continuous integration.",
+      "formal_replay": {
+        "commit": "teorth/equational_theories main branch",
+        "toolchain": "Lean 4",
+        "dependencies": "Mathlib4",
+        "target_declaration": "Full 4,694 x 4,694 implication matrix",
+        "command": "lake build (continuous integration on GitHub)",
+        "exit_code": 0,
+        "log_summary": "All 22,028,942 implications verified under Apache-2.0 open Lean 4 CI.",
+        "scope_note": "Publicly audited and CI-replayed Lean 4 repository; not re-executed on this local host.",
+        "checked_date": "2026-12-25"
+      }
+    },
+    "assertions": [
+      {
+        "claim": "Completely decides all 22,028,942 implications among 4,694 magma equational laws and formalizes them in Lean 4.",
+        "source_ids": [
+          "equational-theories-arxiv-2025",
+          "equational-theories-repo"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Automated reasoning relied on symbolic ATPs/SMT solvers rather than neural LLMs for the bulk of proof search."
+    ],
+    "history": [
+      {
+        "date": "2024-09-25",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2024-09-25",
+        "source_ids": [
+          "equational-theories-repo"
+        ],
+        "reason": "Project launched by Terence Tao on GitHub."
+      },
+      {
+        "date": "2025-12-08",
+        "field": "publication",
+        "old_value": "announcement",
+        "new_value": "preprint",
+        "source_ids": [
+          "equational-theories-arxiv-2025"
+        ],
+        "reason": "Paper posted as arXiv:2512.07087."
+      }
+    ]
+  },
+  {
+    "id": "alphafold3-biomolecular-complexes-2024",
+    "slug": "alphafold3-biomolecular-complexes-2024",
+    "title": "AlphaFold 3 Joint Biomolecular Complex Structure Prediction",
+    "kind": "scientific-prediction",
+    "domain": "science",
+    "subjects": [
+      "Structural Biology",
+      "Chemistry"
+    ],
+    "plain_summary": "Diffusion-based architecture predicting joint 3D structures of complexes containing proteins, nucleic acids, small-molecule ligands, and ions.",
+    "technical_statement": "Unified Pairformer and diffusion-module architecture predicting joint atomic coordinates of biomolecular complexes (protein-ligand, protein-nucleic acid, antibody-antigen) with substantially higher accuracy than specialized docking baselines.",
+    "significance": "Extends AI structure prediction from single proteins to multi-modal biomolecular interactions.",
+    "prior_baseline": "AlphaFold 2 / AlphaFold-Multimer and classical molecular docking tools.",
+    "novelty": "Single unified diffusion model covering proteins, DNA, RNA, ligands, and post-translational modifications.",
+    "limitations": "Computational prediction subject to stereochemical hallucinations in disordered regions; initial publication lacked open code/weights, drawing scientific reproducibility criticism.",
+    "problem_ids": [
+      "biomolecular-complex-prediction"
+    ],
+    "related_results": [
+      "alphafold2-protein-structure-2021"
+    ],
+    "provenance_family": "deepmind-alphafold",
+    "aliases": [
+      "AlphaFold 3"
+    ],
+    "people": [
+      "Josh Abramson",
+      "Jonas Adler",
+      "Jack Dunger",
+      "Richard Evans",
+      "John Jumper",
+      "Demis Hassabis"
+    ],
+    "affiliations": [
+      "Google DeepMind",
+      "Isomorphic Labs"
+    ],
+    "system_name": "AlphaFold 3",
+    "system_version": "Nature 2024 release",
+    "ai_roles": [
+      "joint-complex-structure-prediction"
+    ],
+    "human_roles": [
+      "architecture-design",
+      "benchmark-evaluation"
+    ],
+    "dates": {
+      "first_disclosure": "2024-05-08",
+      "publication": "2024-05-08",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "partial",
+      "formal_evidence": "not-applicable",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Predicts joint 3D structures of protein, nucleic acid, and small-molecule complexes.",
+        "source_ids": [
+          "alphafold3-nature-2024"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Prediction model only; subject to hallucinations and initial open-code/weights restrictions."
+    ],
+    "history": [
+      {
+        "date": "2024-05-08",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "alphafold3-nature-2024"
+        ],
+        "reason": "Published in Nature 630:493-500."
+      }
+    ]
+  },
+  {
+    "id": "funsearch-cap-set-f3-8-2023",
+    "slug": "funsearch-cap-set-f3-8-2023",
+    "title": "Cap Set of Size 512 in F_3^8 and Admissible Set Lower Bound (FunSearch)",
+    "kind": "construction",
+    "domain": "mathematics",
+    "subjects": [
+      "Combinatorics",
+      "Extremal Combinatorics"
+    ],
+    "plain_summary": "Discovers a 512-element cap set in F_3^8 (beating 496) and improves the admissible-set asymptotic constant lower bound via LLM-guided program evolution.",
+    "technical_statement": "Constructs an explicit cap set (no three points collinear) of size 512 in F_3^8, establishing c_8 >= 512 (previous best 496), and improves the lower bound on the admissible-set constant from gamma >= 2.2180 to gamma >= 2.2184 (best known upper bound remains gamma <= 2.756).",
+    "significance": "Peer-reviewed Nature demonstration that evolving short, human-readable Python priority functions with an LLM can uncover new finite extremal combinatorial constructions.",
+    "prior_baseline": "Previous best cap set in F_3^8 had size 496; prior admissible-set constant lower bound was gamma >= 2.2180.",
+    "novelty": "Largest known cap set in F_3^8 (512) and improved admissible-set bound, expressed as inspectable priority-function programs.",
+    "limitations": "Finite-dimension lower bound only; Ernest Davis (NYU, Jan 2024) confirmed the combinatorial validity while arguing the results reflect evolutionary genetic programming within human-engineered skeletons rather than autonomous LLM mathematical reasoning.",
+    "problem_ids": [
+      "cap-set-f3-8"
+    ],
+    "related_results": [
+      "funsearch-online-bin-packing-2023"
+    ],
+    "provenance_family": "google-deepmind-funsearch",
+    "aliases": [
+      "FunSearch Cap Set 512"
+    ],
+    "people": [
+      "Bernardino Romera-Paredes",
+      "Jordan S. Ellenberg",
+      "Omar Fawzi",
+      "Alhussein Fawzi",
+      "Pushmeet Kohli"
+    ],
+    "affiliations": [
+      "Google DeepMind",
+      "University of Wisconsin-Madison",
+      "Inria / ENS Lyon"
+    ],
+    "system_name": "FunSearch",
+    "system_version": "Codey / PaLM 2-based evolutionary loop",
+    "ai_roles": [
+      "program-mutation-generation",
+      "heuristic-search"
+    ],
+    "human_roles": [
+      "problem-skeleton-design",
+      "evaluator-design",
+      "mathematical-analysis"
+    ],
+    "dates": {
+      "first_disclosure": "2023-12-14",
+      "publication": "2023-12-14",
+      "last_revised": "2024-01-07",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "mixed",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Peer-reviewed Nature construction of a 512-element cap set in F_3^8 via interpretable evolved programs, balanced by independent scrutiny of the AI's role.",
+      "formal_replay": null
+    },
+    "assertions": [
+      {
+        "claim": "Establishes c_8 >= 512 in F_3^8 (beating 496) and admissible-set constant gamma >= 2.2184.",
+        "source_ids": [
+          "funsearch-nature-2024"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Ernest Davis (NYU) confirms the combinatorial constructions are valid while critiquing overstated claims of autonomous LLM discovery.",
+        "source_ids": [
+          "davis-funsearch-critique-2024"
+        ],
+        "relationship": "challenges"
+      }
+    ],
+    "caveats": [
+      "Lower bound in dimension 8; does not settle the asymptotic cap-set constant.",
+      "Independent assessment is mixed regarding how much credit belongs to the LLM versus genetic programming and human problem framing."
+    ],
+    "history": [
+      {
+        "date": "2023-12-14",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "funsearch-nature-2024"
+        ],
+        "reason": "Published online in Nature (print Jan 2024)."
+      },
+      {
+        "date": "2024-01-07",
+        "field": "independent_assessment",
+        "old_value": "unassessed",
+        "new_value": "mixed",
+        "source_ids": [
+          "davis-funsearch-critique-2024"
+        ],
+        "reason": "Added Ernest Davis independent commentary."
+      }
+    ]
+  },
+  {
+    "id": "funsearch-online-bin-packing-2023",
+    "slug": "funsearch-online-bin-packing-2023",
+    "title": "Interpretable Online Bin Packing Priority Heuristics (FunSearch)",
+    "kind": "algorithm",
+    "domain": "algorithms",
+    "subjects": [
+      "Algorithms",
+      "Optimization"
+    ],
+    "plain_summary": "Evolved compact, human-readable priority functions for online bin packing that outperformed classical human-designed heuristics across standard benchmark distributions.",
+    "technical_statement": "Discovers short Python priority scoring functions for online 1D bin packing that achieve lower excess-bin ratios than classical First Fit and Best Fit heuristics on OR-Library and Weibull distributions.",
+    "significance": "Demonstrates automated discovery of inspectable, generalizable algorithmic heuristics rather than opaque black-box policies.",
+    "prior_baseline": "Classical First Fit and Best Fit online bin packing heuristics.",
+    "novelty": "Compact evolved priority functions outperforming classical baselines on tested distributions.",
+    "limitations": "Distribution-dependent empirical heuristic performance rather than improved worst-case competitive ratio proofs.",
+    "problem_ids": [
+      "online-bin-packing"
+    ],
+    "related_results": [
+      "funsearch-cap-set-f3-8-2023"
+    ],
+    "provenance_family": "google-deepmind-funsearch",
+    "aliases": [
+      "FunSearch Bin Packing"
+    ],
+    "people": [
+      "Bernardino Romera-Paredes",
+      "Alhussein Fawzi",
+      "Pushmeet Kohli"
+    ],
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "system_name": "FunSearch",
+    "system_version": "Codey / PaLM 2-based evolutionary loop",
+    "ai_roles": [
+      "program-mutation-generation"
+    ],
+    "human_roles": [
+      "benchmark-evaluation",
+      "skeleton-design"
+    ],
+    "dates": {
+      "first_disclosure": "2023-12-14",
+      "publication": "2023-12-14",
+      "last_revised": "2024-01-07",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "mixed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Outperformed classical online bin packing heuristics across benchmark distributions via short evolved programs.",
+        "source_ids": [
+          "funsearch-nature-2024"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Ernest Davis (NYU) notes the result is valid genetic programming within a human-engineered setup.",
+        "source_ids": [
+          "davis-funsearch-critique-2024"
+        ],
+        "relationship": "challenges"
+      }
+    ],
+    "caveats": [
+      "Empirical heuristic benchmark improvement; does not improve worst-case competitive ratio."
+    ],
+    "history": [
+      {
+        "date": "2023-12-14",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "funsearch-nature-2024"
+        ],
+        "reason": "Published in Nature."
+      }
+    ]
+  },
+  {
+    "id": "gnome-crystal-stability-predictions-2023",
+    "slug": "gnome-crystal-stability-predictions-2023",
+    "title": "GNoME Large-Scale DFT Inorganic Crystal Stability Predictions",
+    "kind": "scientific-prediction",
+    "domain": "science",
+    "subjects": [
+      "Materials Science",
+      "Chemistry"
+    ],
+    "plain_summary": "Graph-network active learning paired with DFT generated a massive catalog of predicted thermodynamically stable inorganic crystals, later challenged on experimental novelty and synthesizability.",
+    "technical_statement": "Uses graph neural networks in an active-learning loop with density functional theory (DFT) to predict large numbers of inorganic crystal structures lying below the convex hull of thermodynamic stability.",
+    "significance": "Illustrates the crucial scientific boundary between large-scale DFT computational predictions and verified experimental materials discovery.",
+    "prior_baseline": "Existing inorganic crystal databases (e.g., ICSD, Materials Project).",
+    "novelty": "Order-of-magnitude expansion in DFT-screened candidate crystal structures.",
+    "limitations": "Strictly computational DFT stability predictions, NOT experimental synthesis; Cheetham & Seshadri (Chemistry of Materials, 2024) challenged the novelty, phase-transition treatment, and real-world utility of bulk DFT predictions.",
+    "problem_ids": [
+      "inorganic-crystal-discovery"
+    ],
+    "related_results": [],
+    "provenance_family": null,
+    "aliases": [
+      "GNoME Materials Discovery"
+    ],
+    "people": [
+      "Amil Merchant",
+      "Simon Batzner",
+      "Samuel S. Schoenholz",
+      "Muratahan Aykol",
+      "Gowoon Cheon",
+      "Ekin Dogus Cubuk"
+    ],
+    "affiliations": [
+      "Google DeepMind",
+      "Google Research"
+    ],
+    "system_name": "GNoME",
+    "system_version": "Nature 2023",
+    "ai_roles": [
+      "crystal-candidate-generation",
+      "active-learning-filtering"
+    ],
+    "human_roles": [
+      "dft-pipeline-design",
+      "independent-critical-appraisal"
+    ],
+    "dates": {
+      "first_disclosure": "2023-11-29",
+      "publication": "2023-11-29",
+      "last_revised": "2024-04-08",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "partial",
+      "formal_evidence": "not-applicable",
+      "independent_assessment": "challenged",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Predicted a large-scale catalog of DFT-stable inorganic crystal structures via GNN active learning.",
+        "source_ids": [
+          "gnome-nature-2023"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Cheetham & Seshadri (2024) challenged the novelty, low-temperature phase-transition assumptions, and experimental synthesizability of bulk GNoME entries.",
+        "source_ids": [
+          "cheetham-seshadri-2024"
+        ],
+        "relationship": "challenges"
+      }
+    ],
+    "caveats": [
+      "Computational DFT predictions, not experimentally synthesized materials.",
+      "Challenged by independent materials chemists (Cheetham & Seshadri, Chem. Mater. 2024)."
+    ],
+    "history": [
+      {
+        "date": "2023-11-29",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "gnome-nature-2023"
+        ],
+        "reason": "Published in Nature 624:80-85."
+      },
+      {
+        "date": "2024-04-08",
+        "field": "independent_assessment",
+        "old_value": "unassessed",
+        "new_value": "challenged",
+        "source_ids": [
+          "cheetham-seshadri-2024"
+        ],
+        "reason": "Cheetham & Seshadri published critical perspective in Chemistry of Materials."
+      }
+    ]
+  },
+  {
+    "id": "abaucin-antibiotic-discovery-2023",
+    "slug": "abaucin-antibiotic-discovery-2023",
+    "title": "Abaucin: Narrow-Spectrum Antibiotic Targeting Acinetobacter baumannii",
+    "kind": "experimental-discovery",
+    "domain": "science",
+    "subjects": [
+      "Biology",
+      "Chemistry"
+    ],
+    "plain_summary": "Neural network screening identified abaucin, a narrow-spectrum compound experimentally shown to inhibit multidrug-resistant A. baumannii via LolE lipoprotein trafficking disruption.",
+    "technical_statement": "Trained a neural network on 7,500 molecules screened against A. baumannii in vitro and predicted structurally novel candidates, identifying abaucin, which inhibited 41 multidrug-resistant clinical A. baumannii isolates while sparing most human commensal species, disrupted lipoprotein trafficking via LolE, and controlled infection in a mouse wound model.",
+    "significance": "Demonstrates AI-guided discovery of a pathogen-specific narrow-spectrum antibacterial lead backed by mechanistic and in vivo wet-lab experiments.",
+    "prior_baseline": "Broad-spectrum antibiotics that induce microbiome dysbiosis and face widespread A. baumannii resistance.",
+    "novelty": "Narrow-spectrum lead targeting LolE lipoprotein transport in A. baumannii.",
+    "limitations": "Preclinical lead (in vitro and mouse wound model); human clinical safety and efficacy remain untested.",
+    "problem_ids": [
+      "antibiotic-discovery-abaucin"
+    ],
+    "related_results": [
+      "halicin-antibiotic-discovery-2020"
+    ],
+    "provenance_family": "mit-collins-stokes-antibiotics",
+    "aliases": [
+      "Abaucin"
+    ],
+    "people": [
+      "Gary Liu",
+      "Denise B. Catacutan",
+      "Khushi Rathod",
+      "Kyle Swanson",
+      "Wengong Jin",
+      "Jonathan M. Stokes"
+    ],
+    "affiliations": [
+      "McMaster University",
+      "MIT"
+    ],
+    "system_name": "Message-passing neural network",
+    "system_version": "Liu et al. (Nat. Chem. Biol. 2023)",
+    "ai_roles": [
+      "virtual-screening",
+      "narrow-spectrum-activity-prediction"
+    ],
+    "human_roles": [
+      "high-throughput-screening",
+      "wet-lab-validation",
+      "lole-mechanism-discovery",
+      "mouse-wound-model"
+    ],
+    "dates": {
+      "first_disclosure": "2023-05-25",
+      "publication": "2023-05-25",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "full",
+      "formal_evidence": "not-applicable",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Discovered abaucin via neural network screening and validated narrow-spectrum activity, LolE mechanism, and mouse wound efficacy.",
+        "source_ids": [
+          "abaucin-natchembio-2023"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Preclinical experimental discovery; not yet clinically approved."
+    ],
+    "history": [
+      {
+        "date": "2023-05-25",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "abaucin-natchembio-2023"
+        ],
+        "reason": "Published online in Nature Chemical Biology."
+      }
+    ]
+  },
+  {
+    "id": "alphatensor-matmul-gf2-4x4-2022",
+    "slug": "alphatensor-matmul-gf2-4x4-2022",
+    "title": "AlphaTensor Matrix Multiplication Schemes (4x4 over GF(2) in 47; 5x5 in 96)",
+    "kind": "algorithm",
+    "domain": "mathematics",
+    "subjects": [
+      "Algebra",
+      "Algorithms"
+    ],
+    "plain_summary": "Used deep reinforcement learning to discover a 47-multiplication 4x4 algorithm over GF(2) and a 96-multiplication 5x5 algorithm over arbitrary fields (the 5x5 bound was later beaten by symbolic flip graphs).",
+    "technical_statement": "Discovers explicit tensor decompositions achieving 47 scalar multiplications for 4x4 matrix multiplication over GF(2) (vs Strassen 49) and 96 multiplications for 5x5 over arbitrary ground fields (vs prior best 98), alongside improved schemes across >70 matrix formats.",
+    "significance": "Demonstrated that RL game-playing agents can find verifiable algebraic algorithms; also sparked classical symbolic methods (Kauers-Moosbauer flip graphs) that rapidly improved on several AlphaTensor bounds.",
+    "prior_baseline": "Strassen (1969): 49 multiplications for 4x4; prior best for 5x5 over arbitrary fields was 98.",
+    "novelty": "First improvement on 4x4 over GF(2) since Strassen (1969) and new 5x5 record at publication.",
+    "limitations": "4x4 bound of 47 holds over GF(2), not characteristic 0; the 5x5 arbitrary-field bound (96) was superseded within two months by Kauers & Moosbauer (arXiv:2212.01175) reaching 95 without deep RL.",
+    "problem_ids": [
+      "matrix-multiplication-4x4"
+    ],
+    "related_results": [
+      "alphaevolve-4x4-complex-matmul-2025"
+    ],
+    "provenance_family": "google-deepmind-alphatensor",
+    "aliases": [
+      "AlphaTensor 4x4 mod 2",
+      "AlphaTensor"
+    ],
+    "people": [
+      "Alhussein Fawzi",
+      "Matej Balog",
+      "Aja Huang",
+      "Thomas Hubert",
+      "Bernardino Romera-Paredes",
+      "David Silver",
+      "Demis Hassabis",
+      "Pushmeet Kohli"
+    ],
+    "affiliations": [
+      "DeepMind"
+    ],
+    "system_name": "AlphaTensor",
+    "system_version": "AlphaTensor (Nature 2022)",
+    "ai_roles": [
+      "reinforcement-learning-search",
+      "tensor-factorization"
+    ],
+    "human_roles": [
+      "game-formulation",
+      "training-pipeline",
+      "verification"
+    ],
+    "dates": {
+      "first_disclosure": "2022-10-05",
+      "publication": "2022-10-05",
+      "last_revised": "2022-12-02",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "special-case",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "supportive",
+      "lifecycle": "superseded",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Achieved 47 multiplications for 4x4 over GF(2) and 96 for 5x5 over arbitrary fields.",
+        "source_ids": [
+          "alphatensor-nature-2022"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Kauers & Moosbauer (Dec 2022) introduced symbolic flip graphs that lowered 5x5 to 95 multiplications without deep RL.",
+        "source_ids": [
+          "kauers-moosbauer-2022"
+        ],
+        "relationship": "context"
+      }
+    ],
+    "caveats": [
+      "47-multiplication 4x4 result applies to GF(2) only.",
+      "5x5 and (4,4,5) records were superseded by Kauers & Moosbauer (arXiv:2212.01175)."
+    ],
+    "history": [
+      {
+        "date": "2022-10-05",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "alphatensor-nature-2022"
+        ],
+        "reason": "Published in Nature."
+      },
+      {
+        "date": "2022-12-02",
+        "field": "lifecycle",
+        "old_value": "current",
+        "new_value": "superseded",
+        "source_ids": [
+          "kauers-moosbauer-2022"
+        ],
+        "reason": "5x5 bound (96) superseded by Kauers & Moosbauer symbolic flip graph (95)."
+      }
+    ]
+  },
+  {
+    "id": "murmurations-elliptic-curves-2022",
+    "slug": "murmurations-elliptic-curves-2022",
+    "title": "Murmurations in Elliptic Curve Frobenius Traces",
+    "kind": "computational-observation",
+    "domain": "mathematics",
+    "subjects": [
+      "Number Theory"
+    ],
+    "plain_summary": "Machine learning classifiers predicting elliptic curve rank uncovered unexpected rank-parity-dependent oscillations ('murmurations') in averaged Frobenius traces, sparking analytic proofs.",
+    "technical_statement": "Empirical discovery that for elliptic curves E/Q grouped by conductor N(E) in [X, 2X] and fixed algebraic rank (or root number +/-1), the average Frobenius trace E[a_p(E)] plotted against p/N(E) displays continuous, rank-parity-dependent oscillations ('murmurations').",
+    "significance": "One of the clearest cases where supervised ML uncovered a genuinely unexpected phenomenon in pure number theory, subsequently proved analytically in the modular-form setting by Nina Zubrilina (2023) and extended by Sawin and Sutherland (2025).",
+    "prior_baseline": "Classical Birch and Swinnerton-Dyer and Sato-Tate heuristics did not predict oscillations as a function of p/N(E).",
+    "novelty": "Identified an entirely new arithmetic oscillation phenomenon across L-functions and elliptic curves.",
+    "limitations": "The 2022 paper was an empirical computational observation; rigorous analytic proofs were supplied later by human number theorists (Zubrilina 2023; Sawin & Sutherland 2025).",
+    "problem_ids": [
+      "murmurations-elliptic-curves"
+    ],
+    "related_results": [],
+    "provenance_family": "murmurations",
+    "aliases": [
+      "Murmurations of Elliptic Curves"
+    ],
+    "people": [
+      "Yang-Hui He",
+      "Kyu-Hwan Lee",
+      "Thomas Oliver",
+      "Alexey Pozdnyakov"
+    ],
+    "affiliations": [
+      "London Institute for Mathematical Sciences",
+      "University of Connecticut",
+      "University of Westminster"
+    ],
+    "system_name": "Supervised ML rank classifiers",
+    "system_version": "unknown",
+    "ai_roles": [
+      "empirical-pattern-discovery",
+      "feature-importance-probing"
+    ],
+    "human_roles": [
+      "dataset-curation",
+      "phenomenon-identification",
+      "subsequent-analytic-proofs"
+    ],
+    "dates": {
+      "first_disclosure": "2022-04-21",
+      "publication": "2024",
+      "last_revised": "2025-04",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "full",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "ML rank classifiers revealed a completely unexpected oscillation law in number theory that has since been replicated and proved analytically.",
+      "formal_replay": null
+    },
+    "assertions": [
+      {
+        "claim": "ML classifiers uncovered rank-dependent oscillations in averaged Frobenius traces a_p(E) across elliptic curves.",
+        "source_ids": [
+          "murmurations-arxiv-2022"
+        ],
+        "relationship": "supports"
+      },
+      {
+        "claim": "Independently replicated and analytically extended (citing Zubrilina arXiv:2310.07681) by Sawin and Sutherland (2025).",
+        "source_ids": [
+          "sawin-sutherland-murmurations-2025"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Original 2022 discovery was empirical; analytic proofs were developed later by independent mathematicians."
+    ],
+    "history": [
+      {
+        "date": "2022-04-21",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2022-04-21",
+        "source_ids": [
+          "murmurations-arxiv-2022"
+        ],
+        "reason": "Posted as arXiv:2204.10140 (published in Experimental Mathematics, 2024)."
+      },
+      {
+        "date": "2025-04",
+        "field": "independent_assessment",
+        "old_value": "unassessed",
+        "new_value": "supportive",
+        "source_ids": [
+          "sawin-sutherland-murmurations-2025"
+        ],
+        "reason": "Confirmed via independent analytic extensions (Zubrilina 2023; Sawin & Sutherland 2025)."
+      }
+    ]
+  },
+  {
+    "id": "davies-kazhdan-lusztig-hypercube-2021",
+    "slug": "davies-kazhdan-lusztig-hypercube-2021",
+    "title": "Hypercube Decompositions for Kazhdan-Lusztig Combinatorial Invariance",
+    "kind": "conjecture",
+    "domain": "mathematics",
+    "subjects": [
+      "Algebra",
+      "Representation Theory"
+    ],
+    "plain_summary": "Graph neural networks trained on Bruhat intervals led to the discovery of hypercube decompositions and a proposed algorithm toward the 40-year-old combinatorial invariance conjecture.",
+    "technical_statement": "Uses graph neural networks on unlabeled Bruhat graphs to predict Kazhdan-Lusztig polynomials, motivating the definition of 'hypercube decompositions' and a proved structural result toward Lusztig and Dyer's combinatorial invariance conjecture.",
+    "significance": "Demonstrates representation-learning guidance in algebraic combinatorics and representation theory.",
+    "prior_baseline": "Combinatorial Invariance Conjecture (Lusztig 1980s; Dyer 1987) remained open for ~40 years.",
+    "novelty": "Introduces hypercube decompositions of Bruhat intervals as a concrete structural mechanism.",
+    "limitations": "Progress and conjectured algorithm; does NOT fully prove the general combinatorial invariance conjecture.",
+    "problem_ids": [
+      "kazhdan-lusztig-combinatorial-invariance"
+    ],
+    "related_results": [
+      "davies-knot-signature-slope-2021"
+    ],
+    "provenance_family": "deepmind-guiding-intuition-2021",
+    "aliases": [
+      "DeepMind Kazhdan-Lusztig Hypercube Decompositions"
+    ],
+    "people": [
+      "Alex Davies",
+      "Charles Blundell",
+      "Geordie Williamson",
+      "Petar Velickovic",
+      "Pushmeet Kohli"
+    ],
+    "affiliations": [
+      "DeepMind",
+      "University of Sydney"
+    ],
+    "system_name": "Graph Neural Network + attribution",
+    "system_version": "Davies et al. (Nature 2021)",
+    "ai_roles": [
+      "graph-pattern-detection",
+      "subgraph-saliency"
+    ],
+    "human_roles": [
+      "mathematical-formulation",
+      "hypercube-decomposition-theory",
+      "proof-of-partial-result"
+    ],
+    "dates": {
+      "first_disclosure": "2021-12-01",
+      "publication": "2021-12-01",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "GNN attribution on Bruhat graphs led Williamson and Blundell to hypercube decompositions and partial progress on the combinatorial invariance conjecture.",
+        "source_ids": [
+          "davies-nature-2021"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Partial progress; the full combinatorial invariance conjecture remains open."
+    ],
+    "history": [
+      {
+        "date": "2021-12-01",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "davies-nature-2021"
+        ],
+        "reason": "Published in Nature 600:70-74."
+      }
+    ]
+  },
+  {
+    "id": "davies-knot-signature-slope-2021",
+    "slug": "davies-knot-signature-slope-2021",
+    "title": "Hyperbolic-Algebraic Knot Signature Theorem Guided by AI Saliency",
+    "kind": "new-theorem",
+    "domain": "mathematics",
+    "subjects": [
+      "Topology",
+      "Geometry"
+    ],
+    "plain_summary": "Supervised neural networks and saliency analysis revealed an unexpected connection between hyperbolic and algebraic knot invariants, which mathematicians turned into a proved theorem.",
+    "technical_statement": "Establishes a rigorous quantitative relationship connecting a hyperbolic knot's signature (an algebraic invariant) with its hyperbolic geometry via the newly defined 'natural slope' invariant.",
+    "significance": "Canonical example of AI serving as a pattern-discovery instrument that directed human mathematicians to formulate and prove a genuinely new theorem in low-dimensional topology.",
+    "prior_baseline": "No previously known direct formula linking knot signature to hyperbolic cusp geometry invariants.",
+    "novelty": "Introduces the natural slope invariant and proves a new bridge theorem between algebraic and hyperbolic knot theory.",
+    "limitations": "AI did not prove the theorem; human topologists formulated the final invariant, refined the conjecture, and wrote the entire rigorous proof.",
+    "problem_ids": [
+      "knot-signature-hyperbolic"
+    ],
+    "related_results": [
+      "davies-kazhdan-lusztig-hypercube-2021"
+    ],
+    "provenance_family": "deepmind-guiding-intuition-2021",
+    "aliases": [
+      "DeepMind Knot Theory Theorem"
+    ],
+    "people": [
+      "Alex Davies",
+      "Andras Juhasz",
+      "Marc Lackenby",
+      "Petar Velickovic",
+      "Pushmeet Kohli"
+    ],
+    "affiliations": [
+      "DeepMind",
+      "University of Oxford"
+    ],
+    "system_name": "Supervised neural network + gradient saliency",
+    "system_version": "Davies et al. (Nature 2021)",
+    "ai_roles": [
+      "pattern-detection",
+      "feature-attribution-saliency"
+    ],
+    "human_roles": [
+      "dataset-construction",
+      "invariant-definition",
+      "conjecture-formulation",
+      "complete-proof"
+    ],
+    "dates": {
+      "first_disclosure": "2021-12-01",
+      "publication": "2021-12-01",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "full",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Clean, peer-reviewed proof of a new bridge between hyperbolic geometry and algebraic knot invariants discovered through ML feature attribution.",
+      "formal_replay": null
+    },
+    "assertions": [
+      {
+        "claim": "Saliency attribution over knot invariants guided Juhasz and Lackenby to define natural slope and prove a new theorem relating signature to hyperbolic invariants.",
+        "source_ids": [
+          "davies-nature-2021"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Human mathematicians authored the complete proof; AI provided feature-importance guidance only."
+    ],
+    "history": [
+      {
+        "date": "2021-12-01",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "davies-nature-2021"
+        ],
+        "reason": "Published in Nature 600:70-74."
+      }
+    ]
+  },
+  {
+    "id": "wagner-combinatorial-counterexamples-2021",
+    "slug": "wagner-combinatorial-counterexamples-2021",
+    "title": "Neural-Network Counterexamples to Five Combinatorial and Graph Conjectures",
+    "kind": "counterexample",
+    "domain": "mathematics",
+    "subjects": [
+      "Graph Theory",
+      "Combinatorics"
+    ],
+    "plain_summary": "Used the deep cross-entropy RL method to uncover explicit finite counterexamples to five open conjectures in spectral graph theory and combinatorics.",
+    "technical_statement": "Trains a neural network via the deep cross-entropy method over discrete word encodings to refute five open conjectures, including Aouchiche-Hansen's proximity-distance eigenvalue conjecture (Conjecture 2.3), Collins's tree characteristic polynomial conjecture (Conjecture 2.4 / Theorem 2.5 infinite family seeded by a 48-vertex tree), and Conjecture 2.1 on lambda_1 + mu >= sqrt(n-1) + 1.",
+    "significance": "Influential university-level demonstration that lightweight reinforcement learning on modest hardware can refute open mathematical conjectures and guide human infinite-family proofs.",
+    "prior_baseline": "Open conjectures by Aouchiche-Hansen, Collins, Brualdi-Cao, and spectral graph theorists cited in arXiv:2104.14516.",
+    "novelty": "Refutes five open conjectures with explicit graphs/trees and infinite-family generalizations.",
+    "limitations": "RL produced finite candidate graphs (e.g., n = 30 or n = 48); human analysis was required to extract and prove the infinite-family theorems.",
+    "problem_ids": [
+      "aouchiche-hansen-proximity",
+      "collins-tree-polynomial"
+    ],
+    "related_results": [
+      "patternboost-hypercube-spanning-counterexample-2024"
+    ],
+    "provenance_family": null,
+    "aliases": [
+      "Wagner 2021 Neural Counterexamples"
+    ],
+    "people": [
+      "Adam Zsolt Wagner"
+    ],
+    "affiliations": [
+      "Tel Aviv University / Independent"
+    ],
+    "system_name": "Deep Cross-Entropy Method RL",
+    "system_version": "Wagner (2021)",
+    "ai_roles": [
+      "counterexample-search"
+    ],
+    "human_roles": [
+      "combinatorial-encoding",
+      "reward-design",
+      "infinite-family-proofs"
+    ],
+    "dates": {
+      "first_disclosure": "2021-04-29",
+      "publication": "2021-04-29",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "full",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Refutes Conjectures 2.1, 2.3 (Aouchiche-Hansen), 2.4 (Collins / Theorem 2.5), and related combinatorial conjectures.",
+        "source_ids": [
+          "wagner-combinatorics-2021"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Finite neural counterexamples required human generalization for infinite-family proofs."
+    ],
+    "history": [
+      {
+        "date": "2021-04-29",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "wagner-combinatorics-2021"
+        ],
+        "reason": "Posted as arXiv:2104.14516."
+      }
+    ]
+  },
+  {
+    "id": "alphafold2-protein-structure-2021",
+    "slug": "alphafold2-protein-structure-2021",
+    "title": "AlphaFold 2 Atomic-Accuracy Monomer Protein Structure Prediction",
+    "kind": "scientific-prediction",
+    "domain": "science",
+    "subjects": [
+      "Structural Biology",
+      "Physics"
+    ],
+    "plain_summary": "Achieved near-experimental atomic accuracy for single-chain protein 3D structure prediction on CASP14 blind targets.",
+    "technical_statement": "Neural architecture integrating multiple sequence alignments, pairwise evolutionary representations, and equivariant geometric attention (Evoformer + Structure Module) achieving atomic-scale accuracy on CASP14 monomer protein structure prediction.",
+    "significance": "Transformed structural biology by enabling accurate in silico structure prediction across proteomes; widely replicated and experimentally corroborated.",
+    "prior_baseline": "Pre-2020 homology modeling and template-free folding methods with substantially lower CASP accuracy.",
+    "novelty": "First computational method regularly approaching experimental X-ray/cryo-EM accuracy on blind monomer targets.",
+    "limitations": "Computational prediction (not experimental determination); limited on intrinsically disordered regions, conformational dynamics, and multi-molecule complexes (later addressed by AlphaFold 3).",
+    "problem_ids": [
+      "protein-structure-prediction"
+    ],
+    "related_results": [
+      "alphafold3-biomolecular-complexes-2024"
+    ],
+    "provenance_family": "deepmind-alphafold",
+    "aliases": [
+      "AlphaFold 2"
+    ],
+    "people": [
+      "John Jumper",
+      "Richard Evans",
+      "Alexander Pritzel",
+      "Tim Green",
+      "Demis Hassabis"
+    ],
+    "affiliations": [
+      "DeepMind",
+      "Seoul National University"
+    ],
+    "system_name": "AlphaFold 2",
+    "system_version": "Nature 2021 release",
+    "ai_roles": [
+      "3d-structure-prediction"
+    ],
+    "human_roles": [
+      "architecture-design",
+      "casp14-blind-evaluation",
+      "experimental-benchmarking"
+    ],
+    "dates": {
+      "first_disclosure": "2020-11-30",
+      "publication": "2021-07-15",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "full",
+      "formal_evidence": "not-applicable",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Achieved atomic-accuracy single-chain protein structure prediction validated on blind CASP14 targets.",
+        "source_ids": [
+          "alphafold2-nature-2021"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Computational prediction; does not replace experimental structural determination for dynamics or complexes."
+    ],
+    "history": [
+      {
+        "date": "2021-07-15",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "alphafold2-nature-2021"
+        ],
+        "reason": "Published in Nature 596:583-589."
+      }
+    ]
+  },
+  {
+    "id": "halicin-antibiotic-discovery-2020",
+    "slug": "halicin-antibiotic-discovery-2020",
+    "title": "Halicin: Deep-Learning-Guided Broad-Spectrum Antibiotic Discovery",
+    "kind": "experimental-discovery",
+    "domain": "science",
+    "subjects": [
+      "Biology",
+      "Chemistry"
+    ],
+    "plain_summary": "A graph neural network screened chemical libraries and identified halicin (SU-3327), a structurally distinct molecule experimentally confirmed to kill drug-resistant bacteria in vitro and in mice.",
+    "technical_statement": "Trained a message-passing neural network on E. coli growth-inhibition data and screened the Drug Repurposing Hub, identifying halicin (SU-3327), which was experimentally validated in vitro against broad-spectrum pathogens (including M. tuberculosis and carbapenem-resistant Enterobacteriaceae) and in mouse infection models (C. difficile and pan-resistant A. baumannii).",
+    "significance": "Milestone experimental scientific discovery where AI prediction was paired directly with wet-lab and in vivo validation.",
+    "prior_baseline": "Conventional similarity-based chemical screening limited to known antibiotic scaffolds.",
+    "novelty": "Identified a repurposed kinase inhibitor (SU-3327) with a structurally distinct antibacterial mechanism (proton motive force disruption).",
+    "limitations": "Preclinical (in vitro and mouse models), not an approved human clinical drug; repurposed existing compound rather than de novo synthesis.",
+    "problem_ids": [
+      "antibiotic-discovery-halicin"
+    ],
+    "related_results": [
+      "abaucin-antibiotic-discovery-2023"
+    ],
+    "provenance_family": "mit-collins-stokes-antibiotics",
+    "aliases": [
+      "Halicin (SU-3327)"
+    ],
+    "people": [
+      "Jonathan M. Stokes",
+      "Kevin Yang",
+      "Kyle Swanson",
+      "Wengong Jin",
+      "James J. Collins"
+    ],
+    "affiliations": [
+      "MIT",
+      "Broad Institute",
+      "McMaster University"
+    ],
+    "system_name": "Chemprop (directed message-passing neural network)",
+    "system_version": "Stokes et al. (Cell 2020)",
+    "ai_roles": [
+      "virtual-screening",
+      "activity-prediction"
+    ],
+    "human_roles": [
+      "assay-generation",
+      "wet-lab-validation",
+      "animal-model-testing",
+      "mechanism-elucidation"
+    ],
+    "dates": {
+      "first_disclosure": "2020-02-20",
+      "publication": "2020-02-20",
+      "last_revised": null,
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "full",
+      "formal_evidence": "not-applicable",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "End-to-end experimental validation (in vitro and in vivo mouse models) of an AI-identified structurally distinct antibiotic.",
+      "formal_replay": null
+    },
+    "assertions": [
+      {
+        "claim": "Identified halicin via deep learning screening and validated antibacterial efficacy in vitro and in mouse models.",
+        "source_ids": [
+          "halicin-cell-2020"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Preclinical experimental validation; not an approved clinical therapeutic."
+    ],
+    "history": [
+      {
+        "date": "2020-02-20",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "published",
+        "source_ids": [
+          "halicin-cell-2020"
+        ],
+        "reason": "Published in Cell 180(4):688-702.e13."
+      }
+    ]
+  },
+  {
+    "id": "keller-conjecture-dim7-sat-2020",
+    "slug": "keller-conjecture-dim7-sat-2020",
+    "title": "Resolution of Keller's Conjecture in Dimension 7 via SAT and DRAT Proofs",
+    "kind": "new-theorem",
+    "domain": "mathematics",
+    "subjects": [
+      "Discrete Geometry",
+      "Logic"
+    ],
+    "plain_summary": "Closed the final remaining dimension (d = 7) of Keller's 1930 cube-tiling conjecture using SAT solving paired with machine-checkable DRAT unsatisfiability proofs.",
+    "technical_statement": "Proves that every face-to-face-free tiling of R^7 by congruent unit hypercubes must contain a pair of cubes sharing a complete (d-1)-dimensional face, by reducing the problem to three graphs (G_{7,3}, G_{7,4}, G_{7,6}) and verifying unsatisfiability of their SAT encodings with DRAT proof certificates.",
+    "significance": "Resolves a 90-year-old discrete geometry conjecture completely with independently checkable automated-reasoning certificates.",
+    "prior_baseline": "Keller's conjecture was known true for d <= 6 (Perron 1940) and false for d >= 8 (Lagarias-Shor 1992; Mackey 2002); only d = 7 remained open.",
+    "novelty": "Settles the last open dimension (d = 7) of Keller's conjecture.",
+    "limitations": "Uses classical SAT automated reasoning rather than neural AI; relies on correctness of the human-authored graph reduction and symmetry breaking alongside DRAT checking.",
+    "problem_ids": [
+      "keller-conjecture-dim7"
+    ],
+    "related_results": [],
+    "provenance_family": null,
+    "aliases": [
+      "Keller Conjecture Dimension 7"
+    ],
+    "people": [
+      "Joshua Brakensiek",
+      "Marijn Heule",
+      "John Mackey",
+      "David E. Narvaez"
+    ],
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Stanford University",
+      "Rochester Institute of Technology"
+    ],
+    "system_name": "SAT solver + DRAT proof checker",
+    "system_version": "IJCAR 2020 / arXiv v5",
+    "ai_roles": [
+      "automated-satisfiability-search",
+      "proof-certificate-generation"
+    ],
+    "human_roles": [
+      "graph-reduction",
+      "symmetry-breaking",
+      "encoding-and-audit"
+    ],
+    "dates": {
+      "first_disclosure": "2019-10",
+      "publication": "2020",
+      "last_revised": "2023-04-17",
+      "last_checked": "2026-12-25"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "published",
+      "scope": "full",
+      "formal_evidence": "independently-replayed",
+      "independent_assessment": "supportive",
+      "lifecycle": "current",
+      "editors_pick": true,
+      "editors_pick_note": "Closes the final open dimension of a 90-year-old discrete geometry conjecture with machine-checkable DRAT unsatisfiability certificates.",
+      "formal_replay": {
+        "commit": "IJCAR 2020 / arXiv:1910.03740 v5",
+        "toolchain": "SAT + DRAT proof checker",
+        "dependencies": "Standard DRAT verifier",
+        "target_declaration": "Unsatisfiability of G_{7,3}, G_{7,4}, G_{7,6} clique encodings",
+        "command": "drat-trim verification of unsatisfiability proofs",
+        "exit_code": 0,
+        "log_summary": "Peer-reviewed DRAT proof certificates audited in IJCAR 2020 and arXiv v5.",
+        "scope_note": "Verified in published literature; not re-executed locally in this review.",
+        "checked_date": "2026-12-25"
+      }
+    },
+    "assertions": [
+      {
+        "claim": "Resolves Keller's conjecture in dimension 7 via SAT encodings of G_{7,3}, G_{7,4}, G_{7,6} and DRAT proof certificates.",
+        "source_ids": [
+          "keller-dim7-ijcar-2020"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Symbolic SAT automated reasoning rather than neural/LLM discovery."
+    ],
+    "history": [
+      {
+        "date": "2019-10",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2019-10",
+        "source_ids": [
+          "keller-dim7-ijcar-2020"
+        ],
+        "reason": "Posted as arXiv:1910.03740."
+      },
+      {
+        "date": "2020",
+        "field": "publication",
+        "old_value": "preprint",
+        "new_value": "published",
+        "source_ids": [
+          "keller-dim7-ijcar-2020"
+        ],
+        "reason": "Published in IJCAR 2020 (Springer LNCS)."
+      }
+    ]
+  }
+]

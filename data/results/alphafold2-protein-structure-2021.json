@@ -1,0 +1,88 @@
+{
+  "id": "alphafold2-protein-structure-2021",
+  "slug": "alphafold2-protein-structure-2021",
+  "title": "AlphaFold 2 Atomic-Accuracy Monomer Protein Structure Prediction",
+  "kind": "scientific-prediction",
+  "domain": "science",
+  "subjects": [
+    "Structural Biology",
+    "Physics"
+  ],
+  "plain_summary": "Achieved near-experimental atomic accuracy for single-chain protein 3D structure prediction on CASP14 blind targets.",
+  "technical_statement": "Neural architecture integrating multiple sequence alignments, pairwise evolutionary representations, and equivariant geometric attention (Evoformer + Structure Module) achieving atomic-scale accuracy on CASP14 monomer protein structure prediction.",
+  "significance": "Transformed structural biology by enabling accurate in silico structure prediction across proteomes; widely replicated and experimentally corroborated.",
+  "prior_baseline": "Pre-2020 homology modeling and template-free folding methods with substantially lower CASP accuracy.",
+  "novelty": "First computational method regularly approaching experimental X-ray/cryo-EM accuracy on blind monomer targets.",
+  "limitations": "Computational prediction (not experimental determination); limited on intrinsically disordered regions, conformational dynamics, and multi-molecule complexes (later addressed by AlphaFold 3).",
+  "problem_ids": [
+    "protein-structure-prediction"
+  ],
+  "related_results": [
+    "alphafold3-biomolecular-complexes-2024"
+  ],
+  "provenance_family": "deepmind-alphafold",
+  "aliases": [
+    "AlphaFold 2"
+  ],
+  "people": [
+    "John Jumper",
+    "Richard Evans",
+    "Alexander Pritzel",
+    "Tim Green",
+    "Demis Hassabis"
+  ],
+  "affiliations": [
+    "DeepMind",
+    "Seoul National University"
+  ],
+  "system_name": "AlphaFold 2",
+  "system_version": "Nature 2021 release",
+  "ai_roles": [
+    "3d-structure-prediction"
+  ],
+  "human_roles": [
+    "architecture-design",
+    "casp14-blind-evaluation",
+    "experimental-benchmarking"
+  ],
+  "dates": {
+    "first_disclosure": "2020-11-30",
+    "publication": "2021-07-15",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "full",
+    "formal_evidence": "not-applicable",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Achieved atomic-accuracy single-chain protein structure prediction validated on blind CASP14 targets.",
+      "source_ids": [
+        "alphafold2-nature-2021"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Computational prediction; does not replace experimental structural determination for dynamics or complexes."
+  ],
+  "history": [
+    {
+      "date": "2021-07-15",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "alphafold2-nature-2021"
+      ],
+      "reason": "Published in Nature 596:583-589."
+    }
+  ]
+}

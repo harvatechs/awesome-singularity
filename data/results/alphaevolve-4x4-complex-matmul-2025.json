@@ -1,0 +1,105 @@
+{
+  "id": "alphaevolve-4x4-complex-matmul-2025",
+  "slug": "alphaevolve-4x4-complex-matmul-2025",
+  "title": "4x4 Complex Matrix Multiplication in 48 Scalar Multiplications",
+  "kind": "algorithm",
+  "domain": "mathematics",
+  "subjects": [
+    "Algebra",
+    "Algorithms"
+  ],
+  "plain_summary": "Discovers a rank-48 decomposition to multiply two 4x4 complex-valued matrices, improving on Strassen's 1969 recursive bound of 49 over characteristic 0.",
+  "technical_statement": "Constructs an explicit tensor decomposition of rank 48 for multiplying two 4x4 matrices over the complex numbers C (characteristic 0), beating Strassen's 1969 bound of 7^2 = 49 scalar multiplications. Part of 14 improved matrix multiplication tensor rank schemes reported in arXiv:2506.13131.",
+  "significance": "First improvement over Strassen's 1969 4x4 matrix multiplication count in characteristic 0 in 56 years.",
+  "prior_baseline": "Volker Strassen (1969): 49 multiplications for 4x4 matrices over characteristic 0 (AlphaTensor's 47 applied only to GF(2)).",
+  "novelty": "Lowers 4x4 characteristic-0 tensor rank from 49 to 48.",
+  "limitations": "Uses complex-valued coefficients; does not improve the asymptotic matrix multiplication exponent omega below current theoretical bounds.",
+  "problem_ids": [
+    "matrix-multiplication-4x4"
+  ],
+  "related_results": [
+    "alphatensor-matmul-gf2-4x4-2022"
+  ],
+  "provenance_family": "google-deepmind-alphaevolve",
+  "aliases": [
+    "AlphaEvolve 4x4 Complex Matmul 48"
+  ],
+  "people": [
+    "Alexander Novikov",
+    "Google DeepMind AlphaEvolve Team"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "AlphaEvolve",
+  "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+  "ai_roles": [
+    "evolutionary-code-mutation",
+    "tensor-decomposition-search"
+  ],
+  "human_roles": [
+    "evaluator-design",
+    "problem-framing",
+    "mathematical-verification"
+  ],
+  "dates": {
+    "first_disclosure": "2025-05-14",
+    "publication": "2025-06-16",
+    "last_revised": "2026-05-07",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "special-case",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Beats Strassen's 56-year-old 4x4 matrix multiplication bound over characteristic 0 using an explicitly verifiable rank-48 complex scheme.",
+    "formal_replay": null
+  },
+  "assertions": [
+    {
+      "claim": "AlphaEvolve discovered a 48-multiplication algorithm for 4x4 complex matrix multiplication, beating Strassen's 49.",
+      "source_ids": [
+        "alphaevolve-arxiv-2025",
+        "alphaevolve-blog-2025"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Independently discussed and contextualized in Kauers & Wood (2025) meta flip-graph research.",
+      "source_ids": [
+        "kauers-wood-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Applies to 4x4 matrices over C; does not improve asymptotic omega.",
+    "Preprint status (arXiv:2506.13131)."
+  ],
+  "history": [
+    {
+      "date": "2025-05-14",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2025-05-14",
+      "source_ids": [
+        "alphaevolve-blog-2025"
+      ],
+      "reason": "Disclosed in DeepMind blog post."
+    },
+    {
+      "date": "2025-06-16",
+      "field": "publication",
+      "old_value": "announcement",
+      "new_value": "preprint",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "reason": "Full technical paper posted as arXiv:2506.13131."
+    }
+  ]
+}

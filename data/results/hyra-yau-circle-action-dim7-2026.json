@@ -1,0 +1,84 @@
+{
+  "id": "hyra-yau-circle-action-dim7-2026",
+  "slug": "hyra-yau-circle-action-dim7-2026",
+  "title": "Counterexample to Unrestricted Yau Circle-Action Conjecture in Dimension 7",
+  "kind": "counterexample",
+  "domain": "mathematics",
+  "subjects": [
+    "Geometry",
+    "Topology"
+  ],
+  "plain_summary": "Constructs a 7-dimensional counterexample with nontrivial fundamental group to the unrestricted form of Yau's smooth circle-action conjecture.",
+  "technical_statement": "Constructs a 7-dimensional manifold with fundamental group pi_1 isomorphic to (Z/6)^2 serving as a counterexample to the unrestricted form of S.-T. Yau's circle-action conjecture (1993 / 2013). The simply connected version remains open.",
+  "significance": "Clarifies the exact topological hypotheses required for Yau's circle-action conjecture by ruling out the unrestricted non-simply-connected formulation.",
+  "prior_baseline": "S.-T. Yau, Open problems in geometry (Proc. Sympos. Pure Math. 54, 1993) and Notices of the ICCM (2013).",
+  "novelty": "Explicit 7-dimensional counterexample to the unrestricted version.",
+  "limitations": "Explicitly has pi_1 isomorphic to (Z/6)^2; does NOT resolve the simply connected version of Yau's conjecture. Unrefereed first-party manuscript.",
+  "problem_ids": [
+    "yau-circle-action-conjecture"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Yau Circle-Action Counterexample"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 2.0",
+  "ai_roles": [
+    "autonomous-counterexample-search"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-11-02",
+    "publication": "2026-11-02",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Hyra 2.0 reports a 7-dimensional counterexample with pi_1 = (Z/6)^2 to the unrestricted Yau circle-action conjecture, explicitly noting the simply connected version remains open.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Applies only to the unrestricted form; the simply connected conjecture remains open.",
+    "First-party manuscript awaiting independent peer review."
+  ],
+  "history": [
+    {
+      "date": "2026-11-02",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-11-02",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Released with Hyra 2.0."
+    }
+  ]
+}

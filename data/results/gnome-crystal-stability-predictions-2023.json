@@ -1,0 +1,105 @@
+{
+  "id": "gnome-crystal-stability-predictions-2023",
+  "slug": "gnome-crystal-stability-predictions-2023",
+  "title": "GNoME Large-Scale DFT Inorganic Crystal Stability Predictions",
+  "kind": "scientific-prediction",
+  "domain": "science",
+  "subjects": [
+    "Materials Science",
+    "Chemistry"
+  ],
+  "plain_summary": "Graph-network active learning paired with DFT generated a massive catalog of predicted thermodynamically stable inorganic crystals, later challenged on experimental novelty and synthesizability.",
+  "technical_statement": "Uses graph neural networks in an active-learning loop with density functional theory (DFT) to predict large numbers of inorganic crystal structures lying below the convex hull of thermodynamic stability.",
+  "significance": "Illustrates the crucial scientific boundary between large-scale DFT computational predictions and verified experimental materials discovery.",
+  "prior_baseline": "Existing inorganic crystal databases (e.g., ICSD, Materials Project).",
+  "novelty": "Order-of-magnitude expansion in DFT-screened candidate crystal structures.",
+  "limitations": "Strictly computational DFT stability predictions, NOT experimental synthesis; Cheetham & Seshadri (Chemistry of Materials, 2024) challenged the novelty, phase-transition treatment, and real-world utility of bulk DFT predictions.",
+  "problem_ids": [
+    "inorganic-crystal-discovery"
+  ],
+  "related_results": [],
+  "provenance_family": null,
+  "aliases": [
+    "GNoME Materials Discovery"
+  ],
+  "people": [
+    "Amil Merchant",
+    "Simon Batzner",
+    "Samuel S. Schoenholz",
+    "Muratahan Aykol",
+    "Gowoon Cheon",
+    "Ekin Dogus Cubuk"
+  ],
+  "affiliations": [
+    "Google DeepMind",
+    "Google Research"
+  ],
+  "system_name": "GNoME",
+  "system_version": "Nature 2023",
+  "ai_roles": [
+    "crystal-candidate-generation",
+    "active-learning-filtering"
+  ],
+  "human_roles": [
+    "dft-pipeline-design",
+    "independent-critical-appraisal"
+  ],
+  "dates": {
+    "first_disclosure": "2023-11-29",
+    "publication": "2023-11-29",
+    "last_revised": "2024-04-08",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "partial",
+    "formal_evidence": "not-applicable",
+    "independent_assessment": "challenged",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Predicted a large-scale catalog of DFT-stable inorganic crystal structures via GNN active learning.",
+      "source_ids": [
+        "gnome-nature-2023"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Cheetham & Seshadri (2024) challenged the novelty, low-temperature phase-transition assumptions, and experimental synthesizability of bulk GNoME entries.",
+      "source_ids": [
+        "cheetham-seshadri-2024"
+      ],
+      "relationship": "challenges"
+    }
+  ],
+  "caveats": [
+    "Computational DFT predictions, not experimentally synthesized materials.",
+    "Challenged by independent materials chemists (Cheetham & Seshadri, Chem. Mater. 2024)."
+  ],
+  "history": [
+    {
+      "date": "2023-11-29",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "gnome-nature-2023"
+      ],
+      "reason": "Published in Nature 624:80-85."
+    },
+    {
+      "date": "2024-04-08",
+      "field": "independent_assessment",
+      "old_value": "unassessed",
+      "new_value": "challenged",
+      "source_ids": [
+        "cheetham-seshadri-2024"
+      ],
+      "reason": "Cheetham & Seshadri published critical perspective in Chemistry of Materials."
+    }
+  ]
+}

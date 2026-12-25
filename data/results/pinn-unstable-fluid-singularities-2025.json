@@ -1,0 +1,92 @@
+{
+  "id": "pinn-unstable-fluid-singularities-2025",
+  "slug": "pinn-unstable-fluid-singularities-2025",
+  "title": "High-Precision Numerical Discovery of Unstable Self-Similar Fluid Singularities",
+  "kind": "computational-observation",
+  "domain": "mathematics",
+  "subjects": [
+    "PDEs",
+    "Analysis"
+  ],
+  "plain_summary": "Multi-stage physics-informed neural networks discovered new families of smooth unstable self-similar finite-time blow-up profiles in 1D CCF, 2D IPM, and 2D Boussinesq fluid models.",
+  "technical_statement": "Reformulates incompressible fluid PDEs in self-similar coordinates with scaling parameter lambda and uses multi-stage PINNs to obtain smooth unstable self-similar blow-up candidates with residuals O(10^-13) for 1D Cordoba-Cordoba-Fontelos (raising critical dissipative threshold to alpha <= 1/(1+lambda^2) ~ 0.68), O(10^-11) to O(10^-8) for 2D Incompressible Porous Media (stable + 3 unstable), and O(10^-8) for 2D Boussinesq (stable + 3 unstable).",
+  "significance": "Reaches numerical precision orders of magnitude beyond prior PINNs (O(10^-3)), approaching the threshold needed to seed rigorous interval-arithmetic computer-assisted proofs.",
+  "prior_baseline": "Prior PINN accuracies for Boussinesq were ~O(10^-3), insufficient for computer-assisted proofs.",
+  "novelty": "First systematic high-precision numerical discovery of smooth unstable self-similar fluid singularities without stabilizing boundaries.",
+  "limitations": "Strictly a numerical discovery, NOT a rigorous mathematical proof or computer-assisted proof; rigorous validation via interval arithmetic remains future work.",
+  "problem_ids": [
+    "fluid-unstable-singularities"
+  ],
+  "related_results": [
+    "openai-navier-stokes-2026"
+  ],
+  "provenance_family": null,
+  "aliases": [
+    "PINN Unstable Fluid Singularities 2025"
+  ],
+  "people": [
+    "Yongji Wang",
+    "Mehdi Bennani",
+    "James Martens",
+    "Sebastien Racaniere",
+    "Sam Blackwell",
+    "Alex Matthews",
+    "Alex Davies",
+    "Ray Jiang"
+  ],
+  "affiliations": [
+    "New York University",
+    "Google DeepMind"
+  ],
+  "system_name": "Multi-stage Physics-Informed Neural Networks (PINNs)",
+  "system_version": "Wang et al. (2025)",
+  "ai_roles": [
+    "high-precision-pde-profile-discovery"
+  ],
+  "human_roles": [
+    "self-similar-pde-formulation",
+    "stability-mode-analysis",
+    "numerical-error-analysis"
+  ],
+  "dates": {
+    "first_disclosure": "2025-09-17",
+    "publication": "2025-09-17",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Discovers smooth unstable self-similar blow-up profiles in 1D CCF, 2D IPM, and 2D Boussinesq with residuals O(10^-8) to O(10^-13).",
+      "source_ids": [
+        "pinn-fluid-singularities-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Strictly numerical candidates; NOT a rigorous or computer-assisted proof.",
+    "Does not resolve the 3D Navier-Stokes Millennium Problem."
+  ],
+  "history": [
+    {
+      "date": "2025-09-17",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "pinn-fluid-singularities-2025"
+      ],
+      "reason": "Posted as arXiv:2509.14185."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "hyra-partial-hadamard-exponent-2026",
+  "slug": "hyra-partial-hadamard-exponent-2026",
+  "title": "Reduced Critical Counting Exponent for Partial Hadamard Matrices",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Combinatorics",
+    "Linear Algebra"
+  ],
+  "plain_summary": "Lowers the critical counting exponent for partial Hadamard matrices from 3 to 2.",
+  "technical_statement": "Reduces the critical counting exponent for partial Hadamard matrices from 3 (D. Davis, 2026, arXiv:2603.30013) to 2.",
+  "significance": "Tightens the asymptotic regime for counting partial Hadamard matrices.",
+  "prior_baseline": "D. Davis, Counting Partial Hadamard Matrices in the Cubic Regime (arXiv:2603.30013, 2026), critical exponent 3.",
+  "novelty": "Lowers exponent from cubic (3) to quadratic (2).",
+  "limitations": "First-party manuscript in Hyra-results; independent refereeing not yet recorded.",
+  "problem_ids": [
+    "partial-hadamard-counting"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Partial Hadamard Exponent 2"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "autonomous-proof-search"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-08-19",
+    "publication": "2026-08-19",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Lowers the critical counting exponent for partial Hadamard matrices from 3 (Davis 2026) to 2.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "First-party unrefereed manuscript."
+  ],
+  "history": [
+    {
+      "date": "2026-08-19",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-08-19",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Published in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

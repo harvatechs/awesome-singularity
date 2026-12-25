@@ -1,0 +1,84 @@
+{
+  "id": "hyra-sum-difference-exponent-2026",
+  "slug": "hyra-sum-difference-exponent-2026",
+  "title": "Sum-Difference Exponent Supremum Settled at 2 (Hyra)",
+  "kind": "new-theorem",
+  "domain": "mathematics",
+  "subjects": [
+    "Combinatorics",
+    "Additive Combinatorics"
+  ],
+  "plain_summary": "Settles the optimal sum-versus-difference exponent problem comparing |A+A| and |A-A|, proving the supremum is exactly 2 and is never attained.",
+  "technical_statement": "For finite sets A, the sum-versus-difference exponent C(A) = log(|A+A|/|A|) / log(|A-A|/|A|) has supremum equal to 2, and this supremum is never attained by any finite set.",
+  "significance": "Resolves an open additive combinatorics extremum question previously tracked through incremental lower-bound records (e.g., SimpleTES 1.14489, Hyra finite construction 1.21079).",
+  "prior_baseline": "Open problem; prior computational search benchmarks tracked finite-set lower bounds up to 1.14489 (SimpleTES, arXiv:2604.19341).",
+  "novelty": "Moves from finite-set lower-bound search to an exact asymptotic theorem determining the supremum (2) and non-attainment.",
+  "limitations": "First-party manuscript and proof artifact in Tencent-Hunyuan/Hyra-results; independent peer review is not yet documented.",
+  "problem_ids": [
+    "sum-difference-exponent"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Sum-Difference Exponent"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "autonomous-proof-search",
+    "conjecture-resolution"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "repository-curation"
+  ],
+  "dates": {
+    "first_disclosure": "2026-07-29",
+    "publication": "2026-07-29",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "full",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Hyra-results reports settling the sum-difference exponent problem with supremum exactly 2, never attained, with linked proof and arXiv artifact.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "First-party originator artifact; independent mathematical refereeing has not been verified in this pass."
+  ],
+  "history": [
+    {
+      "date": "2026-07-29",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-07-29",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Announced and published in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

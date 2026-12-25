@@ -1,0 +1,89 @@
+{
+  "id": "davies-kazhdan-lusztig-hypercube-2021",
+  "slug": "davies-kazhdan-lusztig-hypercube-2021",
+  "title": "Hypercube Decompositions for Kazhdan-Lusztig Combinatorial Invariance",
+  "kind": "conjecture",
+  "domain": "mathematics",
+  "subjects": [
+    "Algebra",
+    "Representation Theory"
+  ],
+  "plain_summary": "Graph neural networks trained on Bruhat intervals led to the discovery of hypercube decompositions and a proposed algorithm toward the 40-year-old combinatorial invariance conjecture.",
+  "technical_statement": "Uses graph neural networks on unlabeled Bruhat graphs to predict Kazhdan-Lusztig polynomials, motivating the definition of 'hypercube decompositions' and a proved structural result toward Lusztig and Dyer's combinatorial invariance conjecture.",
+  "significance": "Demonstrates representation-learning guidance in algebraic combinatorics and representation theory.",
+  "prior_baseline": "Combinatorial Invariance Conjecture (Lusztig 1980s; Dyer 1987) remained open for ~40 years.",
+  "novelty": "Introduces hypercube decompositions of Bruhat intervals as a concrete structural mechanism.",
+  "limitations": "Progress and conjectured algorithm; does NOT fully prove the general combinatorial invariance conjecture.",
+  "problem_ids": [
+    "kazhdan-lusztig-combinatorial-invariance"
+  ],
+  "related_results": [
+    "davies-knot-signature-slope-2021"
+  ],
+  "provenance_family": "deepmind-guiding-intuition-2021",
+  "aliases": [
+    "DeepMind Kazhdan-Lusztig Hypercube Decompositions"
+  ],
+  "people": [
+    "Alex Davies",
+    "Charles Blundell",
+    "Geordie Williamson",
+    "Petar Velickovic",
+    "Pushmeet Kohli"
+  ],
+  "affiliations": [
+    "DeepMind",
+    "University of Sydney"
+  ],
+  "system_name": "Graph Neural Network + attribution",
+  "system_version": "Davies et al. (Nature 2021)",
+  "ai_roles": [
+    "graph-pattern-detection",
+    "subgraph-saliency"
+  ],
+  "human_roles": [
+    "mathematical-formulation",
+    "hypercube-decomposition-theory",
+    "proof-of-partial-result"
+  ],
+  "dates": {
+    "first_disclosure": "2021-12-01",
+    "publication": "2021-12-01",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "GNN attribution on Bruhat graphs led Williamson and Blundell to hypercube decompositions and partial progress on the combinatorial invariance conjecture.",
+      "source_ids": [
+        "davies-nature-2021"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Partial progress; the full combinatorial invariance conjecture remains open."
+  ],
+  "history": [
+    {
+      "date": "2021-12-01",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "davies-nature-2021"
+      ],
+      "reason": "Published in Nature 600:70-74."
+    }
+  ]
+}

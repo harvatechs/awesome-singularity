@@ -1,0 +1,83 @@
+{
+  "id": "alphaevolve-heilbronn-triangle-n11-2025",
+  "slug": "alphaevolve-heilbronn-triangle-n11-2025",
+  "title": "Heilbronn Triangle Problem Lower Bound for n = 11 Points",
+  "kind": "construction",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry"
+  ],
+  "plain_summary": "Places 11 points in a unit-area triangle such that every triangle formed by three points has area at least 0.0365.",
+  "technical_statement": "Constructs an explicit configuration of n = 11 points inside a unit-area triangle whose minimum triangle area among all triples is >= 0.0365 (arXiv:2506.13131).",
+  "significance": "Improves a classic finite-n discrete geometry packing/area-avoidance benchmark.",
+  "prior_baseline": "Prior best known lower bound for n = 11 in Heilbronn's triangle problem (exact prior figure requires Appendix B check of arXiv:2506.13131).",
+  "novelty": "New explicit lower-bound configuration for n = 11.",
+  "limitations": "Fixed finite size n = 11; does not change asymptotic Heilbronn exponents.",
+  "problem_ids": [
+    "heilbronn-triangle-n11"
+  ],
+  "related_results": [
+    "alphaevolve-kissing-number-11d-2025"
+  ],
+  "provenance_family": "google-deepmind-alphaevolve",
+  "aliases": [
+    "AlphaEvolve Heilbronn n=11"
+  ],
+  "people": [
+    "Alexander Novikov",
+    "Google DeepMind AlphaEvolve Team"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "AlphaEvolve",
+  "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+  "ai_roles": [
+    "evolutionary-code-mutation",
+    "point-configuration-search"
+  ],
+  "human_roles": [
+    "evaluator-design",
+    "verification"
+  ],
+  "dates": {
+    "first_disclosure": "2025-05-14",
+    "publication": "2025-06-16",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "special-case",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Places 11 points in a unit-area triangle with minimum triple area >= 0.0365.",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Exact prior baseline constant from Appendix B.9 was not extracted verbatim in this pass."
+  ],
+  "history": [
+    {
+      "date": "2025-06-16",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "reason": "Reported in arXiv:2506.13131."
+    }
+  ]
+}

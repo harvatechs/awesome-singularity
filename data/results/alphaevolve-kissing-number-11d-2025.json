@@ -1,0 +1,84 @@
+{
+  "id": "alphaevolve-kissing-number-11d-2025",
+  "slug": "alphaevolve-kissing-number-11d-2025",
+  "title": "11-Dimensional Kissing Number Lower Bound K(11) >= 593",
+  "kind": "construction",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry",
+    "Optimization"
+  ],
+  "plain_summary": "Constructs a valid configuration of 593 non-overlapping unit spheres touching a central unit sphere in R^11, improving the lower bound from 592.",
+  "technical_statement": "Exhibits an explicit configuration of 593 non-overlapping unit spheres tangent to a central unit sphere in R^11, proving K(11) >= 593.",
+  "significance": "Improves a longstanding discrete-geometry lower bound in dimension 11 via automated code evolution.",
+  "prior_baseline": "K(11) >= 592 (previous best known lower bound in R^11).",
+  "novelty": "Raises K(11) lower bound by 1 (592 -> 593).",
+  "limitations": "Lower bound only; does not determine the exact kissing number K(11).",
+  "problem_ids": [
+    "kissing-number-11d"
+  ],
+  "related_results": [
+    "alphaevolve-4x4-complex-matmul-2025"
+  ],
+  "provenance_family": "google-deepmind-alphaevolve",
+  "aliases": [
+    "AlphaEvolve Kissing Number 593"
+  ],
+  "people": [
+    "Alexander Novikov",
+    "Google DeepMind AlphaEvolve Team"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "AlphaEvolve",
+  "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+  "ai_roles": [
+    "evolutionary-code-mutation",
+    "geometric-packing-search"
+  ],
+  "human_roles": [
+    "evaluator-design",
+    "verification"
+  ],
+  "dates": {
+    "first_disclosure": "2025-05-14",
+    "publication": "2025-06-16",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Establishes K(11) >= 593, improving the previous lower bound of 592.",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Lower bound only; exact K(11) remains open."
+  ],
+  "history": [
+    {
+      "date": "2025-06-16",
+      "field": "publication",
+      "old_value": "announcement",
+      "new_value": "preprint",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "reason": "Documented in arXiv:2506.13131."
+    }
+  ]
+}

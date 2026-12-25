@@ -1,0 +1,86 @@
+{
+  "id": "hyqec-non-css-stabilizer-distances-2026",
+  "slug": "hyqec-non-css-stabilizer-distances-2026",
+  "title": "Exact Distance Certification for 165 Non-CSS Quantum Stabilizer Codes (hyqec)",
+  "kind": "algorithm",
+  "domain": "algorithms",
+  "subjects": [
+    "Quantum Computing",
+    "Automated Reasoning",
+    "Algorithms"
+  ],
+  "plain_summary": "Proves the exact Pauli-weight minimum distance for 165 of 184 non-CSS stabilizer codes on the qldpc-challenge board (previously 0 exact distances certified), including [[452,115,18]].",
+  "technical_statement": "Using the hyqec prover and independent checker on the 2026-10-16 qldpc-challenge snapshot (184 general non-CSS stabilizer codes previously listed with upper bounds d <= only), certifies exact distances for 165 codes: 122 via SAT proofs checked by drat-trim, 1 ([[452,115,18]], 124.6B search nodes) via an independently re-executed branch-and-bound coverage certificate, and 42 via prover-only branch-and-bound search records.",
+  "significance": "Substantially advances exact quantum error-correcting code distance certification with transparent separation of independently checked vs. prover-only certificates.",
+  "prior_baseline": "0 of 184 non-CSS codes on github.com/unitaryfoundation/qldpc-challenge had exact distance proven (upper bounds only as of 2026-10-27).",
+  "novelty": "First exact distance certifications for 165 board codes, including 122 DRAT-checked SAT proofs.",
+  "limitations": "42 of the 165 codes have branch-and-bound records that only the same prover can currently re-run; the CNF encoding for the 122 SAT proofs is hyqec's own.",
+  "problem_ids": [
+    "qldpc-non-css-exact-distance"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "hyqec 165 Non-CSS Codes"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra 2.0 -> hyqec",
+  "system_version": "hyqec (Nov 2026)",
+  "ai_roles": [
+    "tool-synthesis",
+    "prover-and-checker-design"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "release-curation"
+  ],
+  "dates": {
+    "first_disclosure": "2026-11-03",
+    "publication": "2026-11-03",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "author-checked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Certifies exact distance for 165/184 non-CSS codes on qldpc-challenge (122 drat-trim, 1 independently re-executed B&B for [[452,115,18]], 42 prover-only).",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Only 123 of 165 certificates have independent checker/drat-trim replay; 42 remain prover-only.",
+    "CNF encoding correctness for the 122 SAT instances relies on hyqec's encoder."
+  ],
+  "history": [
+    {
+      "date": "2026-11-03",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-11-03",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Released hyqec in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

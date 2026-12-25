@@ -1,0 +1,101 @@
+[
+  {
+    "id": "openai-math",
+    "title": "OpenAI mathematics repository (openai/math, commit 25d68c0)",
+    "url": "https://github.com/openai/math",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Bulk repository contains 756 unrefereed manuscripts across 381 families (~42% formalized); individual families require per-claim baseline, duplication, and formalization audits.",
+    "next": "Triage top high-impact families (e.g. 001, 002, 017, 087, 382, 385, 386) individually against prior literature and Comparator scope.",
+    "related_result_id": null,
+    "source_ids": [
+      "openai-math-repo"
+    ]
+  },
+  {
+    "id": "navier-stokes",
+    "title": "OpenAI Forced 3D Navier-Stokes Blowup Claim (Alternatives C & D)",
+    "url": "https://openai.com/index/navier-stokes-solution/",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Unrefereed manuscript; Bastounis, Circelli, and Hansen (arXiv:2610.08144) documented semantic mismatches between NL PDF and Lean commit f9e8bc5; Clay review pending; priority dispute active.",
+    "next": "Track peer-review outcome, independent Lean replay of commit f9e8bc5, and resolution of Lemma 8.6 / 10.5 correspondence.",
+    "related_result_id": "openai-navier-stokes-2026",
+    "source_ids": [
+      "openai-navier-stokes-blog",
+      "openai-navier-stokes-pdf",
+      "openai-navier-stokes-lean",
+      "bastounis-navier-stokes-critique-2026",
+      "clay-navier-stokes-news-2026"
+    ]
+  },
+  {
+    "id": "arithmetic-tensor-geometry",
+    "title": "Arithmetic tensor geometry (OpenAI Family 382)",
+    "url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Accessible at commit 25d68c0 (date discrepancy: folder Dec 11, main.tex Dec 9, commit Dec 12), but lean/docs/382.md explicitly excludes general tensor bounds from Comparator; unrefereed.",
+    "next": "Audit the 7 companion Family 382 papers, verify primary Andrew Sutherland / Michael Rubinstein Lean replay logs, and compare against Tokuhiro Eto (arXiv:2612.39031).",
+    "related_result_id": "openai-arithmetic-tensor-geometry-2026",
+    "source_ids": [
+      "openai-atg-preprint",
+      "eto-atg-analysis-2026"
+    ]
+  },
+  {
+    "id": "erdos-401-collaborative",
+    "title": "Erdos Problem #401 Collaborative Human + AI Solution",
+    "url": "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Logged on teorth/erdosproblems AI wiki (Jan 10-11, 2026; Alexeev, Barreto, Leeham, Sothanaphan, Aristotle, GPT), but exact theorem statement and AI-vs-human credit split not yet verified from primary Lean file.",
+    "next": "Read the primary Lean file and erdosproblems.com/401 statement to confirm scope and attribution before promoting to catalog.",
+    "related_result_id": null,
+    "source_ids": [
+      "tao-erdos-ai-wiki"
+    ]
+  },
+  {
+    "id": "openai-bsd-2026",
+    "title": "OpenAI Birch and Swinnerton-Dyer Rank Equality Claim (Family 386)",
+    "url": "https://github.com/openai/math",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Flagged in MathWorld Dec 2026 and openai/math history.md (commit 25d68c0, Dec 19, 2026); primary manuscript and Sutherland Lean replay not yet directly audited.",
+    "next": "Inspect Family 386 manuscript and Lean files at commit 25d68c0 and verify independent replay logs.",
+    "related_result_id": null,
+    "source_ids": [
+      "openai-math-repo",
+      "mathworld-millennium-2026"
+    ]
+  },
+  {
+    "id": "alpoge-riemann-2026",
+    "title": "Alpoge / Claude Riemann Hypothesis Lean Proof Claim (Nov 2026)",
+    "url": "https://mathworld.wolfram.com/MillenniumPrizeProblems.html",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Reported in MathWorld Dec 2026 summary (Nov 20, 2026 release); primary repository, paper, and Lean/Mathlib community verification logs not yet directly inspected.",
+    "next": "Locate and inspect primary Alpoge repository, statement equivalence, axioms used, and Mathlib verification logs.",
+    "related_result_id": null,
+    "source_ids": [
+      "mathworld-millennium-2026",
+      "clay-riemann"
+    ]
+  },
+  {
+    "id": "openai-yang-mills-wightman-2026",
+    "title": "OpenAI Yang-Mills Wightman Construction Assessment (Nov 2026)",
+    "url": "https://mathworld.wolfram.com/MillenniumPrizeProblems.html",
+    "status": "queue",
+    "checked_date": "2026-12-25",
+    "blocker": "Reported in MathWorld Dec 2026 summary (Yang-Mills Group Nov 10, 2026 assessment; positive mass gap remains open); primary assessment report not yet inspected.",
+    "next": "Locate primary Yang-Mills Group report and OpenAI Lean submission to verify exact axioms and scope.",
+    "related_result_id": null,
+    "source_ids": [
+      "mathworld-millennium-2026",
+      "clay-yang-mills"
+    ]
+  }
+]

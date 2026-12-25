@@ -1,0 +1,78 @@
+{
+  "id": "ref-gemini-deep-think-imo-2025",
+  "slug": "ref-gemini-deep-think-imo-2025",
+  "title": "Gemini Deep Think (IMO 2025 End-to-End Gold-Medal Standard)",
+  "kind": "system-benchmark",
+  "domain": "systems",
+  "subjects": [
+    "Automated Reasoning"
+  ],
+  "plain_summary": "Achieved 35/42 (gold-medal standard) operating end-to-end in natural language within the 4.5-hour limit at IMO 2025. Reference benchmark only.",
+  "technical_statement": "Scored 35/42 on IMO 2025 problems operating end-to-end in natural language within official time limits, graded by official IMO coordinators (IMO board noted review covered answers only, not underlying model process).",
+  "significance": "Milestone in natural-language Olympiad problem solving without manual Lean translation.",
+  "prior_baseline": "IMO 2024 AlphaProof + AlphaGeometry 2 scored 28/42 (silver-medal level) with manual formalization.",
+  "novelty": "End-to-end natural-language gold-medal standard score under contest time constraints.",
+  "limitations": "Contest benchmark only; excluded from discovery counts.",
+  "problem_ids": [],
+  "related_results": [
+    "ref-alphaproof"
+  ],
+  "provenance_family": "google-deepmind-olympiad",
+  "aliases": [
+    "Gemini Deep Think IMO 2025"
+  ],
+  "people": [
+    "Google DeepMind"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "Gemini with Deep Think",
+  "system_version": "IMO 2025 advanced version",
+  "ai_roles": [
+    "natural-language-proof-generation"
+  ],
+  "human_roles": [
+    "official-imo-grading"
+  ],
+  "dates": {
+    "first_disclosure": "2025-07-21",
+    "publication": "2025-07-21",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "reference",
+    "publication": "announcement",
+    "scope": "context",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Achieved 35/42 (gold-medal standard) on IMO 2025 in natural language within the 4.5-hour limit.",
+      "source_ids": [
+        "gemini-deep-think-imo-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Contest score only; excluded from discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2025-07-21",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2025-07-21",
+      "source_ids": [
+        "gemini-deep-think-imo-2025"
+      ],
+      "reason": "Announced by Google DeepMind."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+name: Report a Correction or Status Change
+description: Report an erratum, proof gap, prior-art rediscovery, superseding bound, withdrawal, or official problem status change.
+title: "[Correction]: "
+labels: ["correction", "needs-review"]
+body:
+  - type: input
+    id: record_id
+    attributes:
+      label: Affected Record ID or Problem ID
+      placeholder: "e.g. openai-navier-stokes-2026 or millennium-navier-stokes"
+    validations:
+      required: true
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: Type of Update
+      options:
+        - Proof gap / critique / erratum
+        - Prior-art rediscovery / duplicate
+        - Superseded bound or construction
+        - Independent formalization or replay
+        - Withdrawal or retraction
+        - Official authority status change (e.g. Clay)
+        - Attribution or quantifier correction
+    validations:
+      required: true
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Primary Evidence URL (HTTPS)
+      description: Direct link to the critique, erratum, replay log, prior publication, or authority statement.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Exact Correction Details
+      description: Explain what is currently inaccurate or outdated and specify the exact field(s) to update.
+    validations:
+      required: true
+  - type: textarea
+    id: coi
+    attributes:
+      label: Conflicts of Interest
+      description: Disclose any relevant affiliation or state "None".
+    validations:
+      required: true

@@ -1,0 +1,69 @@
+{
+  "id": "millennium-navier-stokes",
+  "title": "Navier-Stokes Existence and Smoothness",
+  "program": "millennium-prize",
+  "official_url": "https://www.claymath.org/millennium/navier-stokes-equation/",
+  "describers": [
+    "Charles L. Fefferman"
+  ],
+  "official_status": "active",
+  "official_status_wording": "Active (Clay notices 2026-09-11 and 2026-12-23 state review is deliberately unhurried; no prize resolution)",
+  "prize_status": "unclaimed",
+  "prize_award_note": "No prize awarded. OpenAI explicitly stated it does not intend to claim the Millennium Prize for its Sept 2026 forced blowup manuscript.",
+  "authority_checked_date": "2026-12-25",
+  "official_statement_summary": "Asks to prove either global existence and smoothness (A, B; unforced) or finite-time breakdown (C, D; with smooth compactly supported external force) of 3D incompressible Navier-Stokes solutions on R^3 or T^3.",
+  "ai_contribution_summary": "OpenAI (2026-09-08) posted an unrefereed manuscript and Lean 4 artifact claiming forced finite-time blowup (alternatives C and D; unforced A and B remain open). Kept in review queue; semantic correspondence between NL PDF and Lean artifact is challenged by Bastounis, Circelli, and Hansen (arXiv:2610.08144).",
+  "linked_results": [
+    "openai-navier-stokes-2026"
+  ],
+  "linked_queue_ids": [
+    "navier-stokes"
+  ],
+  "source_ids": [
+    "clay-millennium-index",
+    "clay-navier-stokes",
+    "clay-navier-stokes-news-2026",
+    "clay-rules",
+    "openai-navier-stokes-blog",
+    "bastounis-navier-stokes-critique-2026"
+  ],
+  "history": [
+    {
+      "date": "2000-05-24",
+      "note": "Announced by Clay Mathematics Institute as a Millennium Prize Problem.",
+      "source_ids": [
+        "clay-millennium-index"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "note": "OpenAI released unrefereed forced 3D Navier-Stokes blowup manuscript (C, D) and Lean 4 artifact.",
+      "source_ids": [
+        "openai-navier-stokes-blog",
+        "openai-navier-stokes-pdf"
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "note": "Clay Mathematics Institute published official notice reiterating deliberate, unhurried community review.",
+      "source_ids": [
+        "clay-navier-stokes-news-2026"
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "note": "Bastounis, Circelli, and Hansen (arXiv:2610.08144) documented semantic mismatches between NL PDF and Lean code.",
+      "source_ids": [
+        "bastounis-navier-stokes-critique-2026"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Verified Active status at CMI; kept OpenAI claim in review queue with disputes documented.",
+      "source_ids": [
+        "clay-navier-stokes",
+        "mathatlas-navier-stokes-2026"
+      ]
+    }
+  ]
+}

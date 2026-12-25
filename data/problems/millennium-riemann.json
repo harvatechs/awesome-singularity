@@ -1,0 +1,43 @@
+{
+  "id": "millennium-riemann",
+  "title": "Riemann Hypothesis",
+  "program": "millennium-prize",
+  "official_url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+  "describers": [
+    "Enrico Bombieri"
+  ],
+  "official_status": "active",
+  "official_status_wording": "Active (no official Clay prize resolution as of 2026-12-25)",
+  "prize_status": "unclaimed",
+  "prize_award_note": "No prize awarded.",
+  "authority_checked_date": "2026-12-25",
+  "official_statement_summary": "Every non-trivial zero of the Riemann zeta function zeta(s) has real part equal to 1/2.",
+  "ai_contribution_summary": "No official Clay resolution. Secondary summaries note a Nov 20, 2026 Lean formal proof claim by Levent Alpoge developed with Claude; primary artifacts have not yet been audited in this repository and remain in the review queue.",
+  "linked_results": [],
+  "linked_queue_ids": [
+    "alpoge-riemann-2026"
+  ],
+  "source_ids": [
+    "clay-millennium-index",
+    "clay-riemann",
+    "clay-rules",
+    "mathworld-millennium-2026"
+  ],
+  "history": [
+    {
+      "date": "2000-05-24",
+      "note": "Announced by Clay Mathematics Institute as a Millennium Prize Problem.",
+      "source_ids": [
+        "clay-millennium-index"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Checked CMI listing (Active) and queued Nov 2026 Alpoge/Claude claim for primary-source audit.",
+      "source_ids": [
+        "clay-riemann",
+        "mathworld-millennium-2026"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ref-alphaproof",
+  "slug": "ref-alphaproof",
+  "title": "AlphaProof (IMO 2024 Formal Reasoning Benchmark)",
+  "kind": "system-benchmark",
+  "domain": "systems",
+  "subjects": [
+    "Automated Reasoning",
+    "Formal Verification"
+  ],
+  "plain_summary": "Reinforcement-learning formal prover in Lean that solved 3 of 5 non-geometry IMO 2024 problems (combined 28/42 silver-medal level with AlphaGeometry 2). Reference benchmark only.",
+  "technical_statement": "AlphaZero-inspired RL prover in Lean trained on auto-formalized statements with test-time RL; solved IMO 2024 P1, P2, and P6 (combined 28/42 with AlphaGeometry 2's P4, one point below the 29-point gold cutoff).",
+  "significance": "Demonstrated test-time RL scaling for formal competition mathematics in Lean.",
+  "prior_baseline": "Prior automated formal provers solved few or no IMO-level non-geometry problems.",
+  "novelty": "First formal prover to reach silver-medal standard on IMO competition problems.",
+  "limitations": "Competition benchmark only (not counted as open research discovery); required human formalization of IMO problem statements and 2-3 days of compute.",
+  "problem_ids": [],
+  "related_results": [
+    "ref-alphageometry"
+  ],
+  "provenance_family": "google-deepmind-olympiad",
+  "aliases": [
+    "AlphaProof IMO 2024"
+  ],
+  "people": [
+    "Google DeepMind AlphaProof Team"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "AlphaProof",
+  "system_version": "Nature 2025/2026",
+  "ai_roles": [
+    "formal-proof-search",
+    "test-time-rl"
+  ],
+  "human_roles": [
+    "statement-formalization",
+    "system-design"
+  ],
+  "dates": {
+    "first_disclosure": "2024-07-25",
+    "publication": "2025-11-12",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "reference",
+    "publication": "published",
+    "scope": "context",
+    "formal_evidence": "author-checked",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Solved 3 of 5 non-geometry IMO 2024 problems in Lean for a combined 28/42 silver-medal-level score.",
+      "source_ids": [
+        "alphaproof-nature-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Benchmark score only; excluded from discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2024-07-25",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2024-07-25",
+      "source_ids": [
+        "alphaproof-nature-2025"
+      ],
+      "reason": "IMO 2024 result announced."
+    },
+    {
+      "date": "2025-11-12",
+      "field": "publication",
+      "old_value": "announcement",
+      "new_value": "published",
+      "source_ids": [
+        "alphaproof-nature-2025"
+      ],
+      "reason": "Published online in Nature."
+    }
+  ]
+}

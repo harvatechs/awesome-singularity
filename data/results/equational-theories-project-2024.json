@@ -1,0 +1,106 @@
+{
+  "id": "equational-theories-project-2024",
+  "slug": "equational-theories-project-2024",
+  "title": "Complete Lean-Verified Classification of 22 Million Magma Equational Implications",
+  "kind": "formalization",
+  "domain": "mathematics",
+  "subjects": [
+    "Algebra",
+    "Logic"
+  ],
+  "plain_summary": "Completely decided and formalized in Lean 4 all 22,028,942 directed implications among the 4,694 equational laws of magmas of order at most 4.",
+  "technical_statement": "Determines the truth or falsity of every ordered implication E_i => E_j (22,028,942 pairs) among all 4,694 equational laws of magmas with at most four operations, with every implication and countermodel formalized and checked in Lean 4.",
+  "significance": "Gold-standard demonstration of large-scale open collaboration combining automated theorem provers (Vampire, Prover9-Mace4, Z3, e-graphs), human infinite countermodels, and full Lean 4 verification.",
+  "prior_baseline": "Open MathOverflow questions (July 2023) on the implication graph of small magma laws.",
+  "novelty": "First complete, machine-checked classification of the full 4,694-equation magma implication graph.",
+  "limitations": "Classical ATPs (Vampire) resolved all but <1,000 implications, while the hardest infinite-model non-implications required substantial human ingenuity across 34 authors.",
+  "problem_ids": [
+    "magma-equational-theories-4694"
+  ],
+  "related_results": [],
+  "provenance_family": null,
+  "aliases": [
+    "Equational Theories Project"
+  ],
+  "people": [
+    "Terence Tao",
+    "33 Collaborators"
+  ],
+  "affiliations": [
+    "UCLA",
+    "Open Global Collaboration"
+  ],
+  "system_name": "Vampire, Prover9-Mace4, Z3, egg + Lean 4",
+  "system_version": "Equational Theories Project (2024-2025)",
+  "ai_roles": [
+    "automated-theorem-proving",
+    "finite-model-search"
+  ],
+  "human_roles": [
+    "project-orchestration",
+    "infinite-countermodel-construction",
+    "lean-formalization"
+  ],
+  "dates": {
+    "first_disclosure": "2024-09-25",
+    "publication": "2025-12-08",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "full",
+    "formal_evidence": "independently-replayed",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Decides and formally verifies all 22 million implications among 4,694 magma equations in open-source Lean 4 with continuous integration.",
+    "formal_replay": {
+      "commit": "teorth/equational_theories main branch",
+      "toolchain": "Lean 4",
+      "dependencies": "Mathlib4",
+      "target_declaration": "Full 4,694 x 4,694 implication matrix",
+      "command": "lake build (continuous integration on GitHub)",
+      "exit_code": 0,
+      "log_summary": "All 22,028,942 implications verified under Apache-2.0 open Lean 4 CI.",
+      "scope_note": "Publicly audited and CI-replayed Lean 4 repository; not re-executed on this local host.",
+      "checked_date": "2026-12-25"
+    }
+  },
+  "assertions": [
+    {
+      "claim": "Completely decides all 22,028,942 implications among 4,694 magma equational laws and formalizes them in Lean 4.",
+      "source_ids": [
+        "equational-theories-arxiv-2025",
+        "equational-theories-repo"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Automated reasoning relied on symbolic ATPs/SMT solvers rather than neural LLMs for the bulk of proof search."
+  ],
+  "history": [
+    {
+      "date": "2024-09-25",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2024-09-25",
+      "source_ids": [
+        "equational-theories-repo"
+      ],
+      "reason": "Project launched by Terence Tao on GitHub."
+    },
+    {
+      "date": "2025-12-08",
+      "field": "publication",
+      "old_value": "announcement",
+      "new_value": "preprint",
+      "source_ids": [
+        "equational-theories-arxiv-2025"
+      ],
+      "reason": "Paper posted as arXiv:2512.07087."
+    }
+  ]
+}

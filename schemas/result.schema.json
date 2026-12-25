@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/harvatechs/awesome-singularity/schemas/result.schema.json",
+  "title": "Awesome Singularity Result Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "kind",
+    "domain",
+    "subjects",
+    "plain_summary",
+    "technical_statement",
+    "significance",
+    "prior_baseline",
+    "novelty",
+    "limitations",
+    "problem_ids",
+    "related_results",
+    "provenance_family",
+    "aliases",
+    "people",
+    "affiliations",
+    "system_name",
+    "system_version",
+    "ai_roles",
+    "human_roles",
+    "dates",
+    "evidence",
+    "assertions",
+    "caveats",
+    "history"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": { "type": "string", "minLength": 3 },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "new-theorem",
+        "new-proof",
+        "counterexample",
+        "bound",
+        "construction",
+        "conjecture",
+        "formalization",
+        "computational-observation",
+        "algorithm",
+        "scientific-prediction",
+        "experimental-discovery",
+        "system-benchmark",
+        "bulk-catalog"
+      ]
+    },
+    "domain": {
+      "type": "string",
+      "enum": ["mathematics", "algorithms", "science", "systems"]
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "plain_summary": { "type": "string", "minLength": 10 },
+    "technical_statement": { "type": "string", "minLength": 10 },
+    "significance": { "type": "string", "minLength": 10 },
+    "prior_baseline": { "type": "string", "minLength": 5 },
+    "novelty": { "type": "string", "minLength": 5 },
+    "limitations": { "type": "string", "minLength": 5 },
+    "problem_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "related_results": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+    },
+    "provenance_family": {
+      "type": ["string", "null"]
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "people": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "affiliations": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "system_name": { "type": "string", "minLength": 2 },
+    "system_version": { "type": "string", "minLength": 2 },
+    "ai_roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "human_roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "dates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["first_disclosure", "publication", "last_revised", "last_checked"],
+      "properties": {
+        "first_disclosure": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "publication": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "last_revised": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "last_checked": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "editorial_location",
+        "publication",
+        "scope",
+        "formal_evidence",
+        "independent_assessment",
+        "lifecycle",
+        "editors_pick"
+      ],
+      "properties": {
+        "editorial_location": {
+          "type": "string",
+          "enum": ["queue", "catalog", "archive", "reference"]
+        },
+        "publication": {
+          "type": "string",
+          "enum": ["announcement", "manuscript", "preprint", "accepted", "published", "unknown"]
+        },
+        "scope": {
+          "type": "string",
+          "enum": ["full", "partial", "special-case", "conditional", "context", "unknown"]
+        },
+        "formal_evidence": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "none-reported",
+            "artifact-linked",
+            "author-checked",
+            "independently-replayed",
+            "not-applicable"
+          ]
+        },
+        "independent_assessment": {
+          "type": "string",
+          "enum": ["unassessed", "supportive", "mixed", "challenged", "refuted"]
+        },
+        "lifecycle": {
+          "type": "string",
+          "enum": ["current", "corrected", "superseded", "withdrawn"]
+        },
+        "editors_pick": { "type": "boolean" },
+        "editors_pick_note": { "type": ["string", "null"] },
+        "formal_replay": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["scope_note", "checked_date"],
+          "properties": {
+            "commit": { "type": ["string", "null"] },
+            "toolchain": { "type": ["string", "null"] },
+            "dependencies": { "type": ["string", "null"] },
+            "target_declaration": { "type": ["string", "null"] },
+            "command": { "type": ["string", "null"] },
+            "exit_code": { "type": ["integer", "null"] },
+            "log_summary": { "type": ["string", "null"] },
+            "scope_note": { "type": "string", "minLength": 3 },
+            "checked_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+          }
+        }
+      }
+    },
+    "assertions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "source_ids", "relationship"],
+        "properties": {
+          "claim": { "type": "string", "minLength": 5 },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+          },
+          "relationship": {
+            "type": "string",
+            "enum": ["supports", "challenges", "context"]
+          }
+        }
+      }
+    },
+    "caveats": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 3 }
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "field", "old_value", "new_value", "source_ids", "reason"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+          "field": { "type": "string", "minLength": 2 },
+          "old_value": { "type": ["string", "null"] },
+          "new_value": { "type": "string", "minLength": 1 },
+          "source_ids": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+          },
+          "reason": { "type": "string", "minLength": 5 }
+        }
+      }
+    }
+  }
+}

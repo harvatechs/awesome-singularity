@@ -1,0 +1,108 @@
+{
+  "id": "keller-conjecture-dim7-sat-2020",
+  "slug": "keller-conjecture-dim7-sat-2020",
+  "title": "Resolution of Keller's Conjecture in Dimension 7 via SAT and DRAT Proofs",
+  "kind": "new-theorem",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry",
+    "Logic"
+  ],
+  "plain_summary": "Closed the final remaining dimension (d = 7) of Keller's 1930 cube-tiling conjecture using SAT solving paired with machine-checkable DRAT unsatisfiability proofs.",
+  "technical_statement": "Proves that every face-to-face-free tiling of R^7 by congruent unit hypercubes must contain a pair of cubes sharing a complete (d-1)-dimensional face, by reducing the problem to three graphs (G_{7,3}, G_{7,4}, G_{7,6}) and verifying unsatisfiability of their SAT encodings with DRAT proof certificates.",
+  "significance": "Resolves a 90-year-old discrete geometry conjecture completely with independently checkable automated-reasoning certificates.",
+  "prior_baseline": "Keller's conjecture was known true for d <= 6 (Perron 1940) and false for d >= 8 (Lagarias-Shor 1992; Mackey 2002); only d = 7 remained open.",
+  "novelty": "Settles the last open dimension (d = 7) of Keller's conjecture.",
+  "limitations": "Uses classical SAT automated reasoning rather than neural AI; relies on correctness of the human-authored graph reduction and symmetry breaking alongside DRAT checking.",
+  "problem_ids": [
+    "keller-conjecture-dim7"
+  ],
+  "related_results": [],
+  "provenance_family": null,
+  "aliases": [
+    "Keller Conjecture Dimension 7"
+  ],
+  "people": [
+    "Joshua Brakensiek",
+    "Marijn Heule",
+    "John Mackey",
+    "David E. Narvaez"
+  ],
+  "affiliations": [
+    "Carnegie Mellon University",
+    "Stanford University",
+    "Rochester Institute of Technology"
+  ],
+  "system_name": "SAT solver + DRAT proof checker",
+  "system_version": "IJCAR 2020 / arXiv v5",
+  "ai_roles": [
+    "automated-satisfiability-search",
+    "proof-certificate-generation"
+  ],
+  "human_roles": [
+    "graph-reduction",
+    "symmetry-breaking",
+    "encoding-and-audit"
+  ],
+  "dates": {
+    "first_disclosure": "2019-10",
+    "publication": "2020",
+    "last_revised": "2023-04-17",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "full",
+    "formal_evidence": "independently-replayed",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Closes the final open dimension of a 90-year-old discrete geometry conjecture with machine-checkable DRAT unsatisfiability certificates.",
+    "formal_replay": {
+      "commit": "IJCAR 2020 / arXiv:1910.03740 v5",
+      "toolchain": "SAT + DRAT proof checker",
+      "dependencies": "Standard DRAT verifier",
+      "target_declaration": "Unsatisfiability of G_{7,3}, G_{7,4}, G_{7,6} clique encodings",
+      "command": "drat-trim verification of unsatisfiability proofs",
+      "exit_code": 0,
+      "log_summary": "Peer-reviewed DRAT proof certificates audited in IJCAR 2020 and arXiv v5.",
+      "scope_note": "Verified in published literature; not re-executed locally in this review.",
+      "checked_date": "2026-12-25"
+    }
+  },
+  "assertions": [
+    {
+      "claim": "Resolves Keller's conjecture in dimension 7 via SAT encodings of G_{7,3}, G_{7,4}, G_{7,6} and DRAT proof certificates.",
+      "source_ids": [
+        "keller-dim7-ijcar-2020"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Symbolic SAT automated reasoning rather than neural/LLM discovery."
+  ],
+  "history": [
+    {
+      "date": "2019-10",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2019-10",
+      "source_ids": [
+        "keller-dim7-ijcar-2020"
+      ],
+      "reason": "Posted as arXiv:1910.03740."
+    },
+    {
+      "date": "2020",
+      "field": "publication",
+      "old_value": "preprint",
+      "new_value": "published",
+      "source_ids": [
+        "keller-dim7-ijcar-2020"
+      ],
+      "reason": "Published in IJCAR 2020 (Springer LNCS)."
+    }
+  ]
+}

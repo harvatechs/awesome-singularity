@@ -1,0 +1,97 @@
+{
+  "id": "ref-hyra-benchmark-suite",
+  "slug": "ref-hyra-benchmark-suite",
+  "title": "Tencent Hunyuan Hyra System, HYM140 Benchmark & Open Models",
+  "kind": "system-benchmark",
+  "domain": "systems",
+  "subjects": [
+    "Automated Reasoning",
+    "AI4Science"
+  ],
+  "plain_summary": "Reference overview of Tencent Hunyuan's Hyra 1.0/2.0 autonomous research agent, HYM140 benchmark (52 Hy4 + 13 HyProver solutions), and open scientific models (HyFF, HyPDE, HyPLM-Flash). Individual open math results are cataloged separately.",
+  "technical_statement": "Companion repository Tencent-Hunyuan/Hyra-results (pinned commit c418ac7, Apache-2.0) organizing open-problem mathematics manuscripts, HYM140 benchmark trajectories (416 runs), leaderboard records (smallest 10-digit adder 15 params, PARP1 docking -10.60, qubit routing 258,369 CNOTs, nanoGPT speedrun 76.4s), and open foundation models.",
+  "significance": "Separates benchmark/leaderboard submissions and foundation model releases from standalone open mathematical results.",
+  "prior_baseline": "Prior leaderboard baselines documented in docs/RESULTS.md (TTT-Discover, SimpleTES, AdderBoard, Recursive).",
+  "novelty": "Provides inspectable artifacts and explicit baseline tables per task.",
+  "limitations": "Benchmark submissions and open models are tracked here as reference context, NOT counted as individual catalog discoveries.",
+  "problem_ids": [],
+  "related_results": [
+    "hyra-sum-difference-exponent-2026",
+    "hyra-petty-equilateral-dim5-2026",
+    "hyra-yau-circle-action-dim7-2026",
+    "hyra-beurling-ahlfors-lp-2026",
+    "hyqec-non-css-stabilizer-distances-2026"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra 2.0",
+    "HYM140 Benchmark"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra / HyProver",
+  "system_version": "Hyra 1.0 & 2.0 (commit c418ac7)",
+  "ai_roles": [
+    "autonomous-research-orchestration",
+    "benchmark-solving"
+  ],
+  "human_roles": [
+    "system-engineering",
+    "artifact-curation"
+  ],
+  "dates": {
+    "first_disclosure": "2026-07-21",
+    "publication": "2026-11-02",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "reference",
+    "publication": "manuscript",
+    "scope": "context",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Repository c418ac7 documents HYM140 benchmark (52 Hy4 + 13 HyProver solutions), leaderboard records, and open scientific models.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Reference system/benchmark entry; excluded from discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2026-07-21",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-07-21",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Hyra 1.0 unveiled."
+    },
+    {
+      "date": "2026-11-02",
+      "field": "last_revised",
+      "old_value": "2026-07-21",
+      "new_value": "2026-12-01",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Hyra 2.0 and HYM140 benchmark release."
+    }
+  ]
+}

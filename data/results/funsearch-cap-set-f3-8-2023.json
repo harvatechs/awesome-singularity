@@ -1,0 +1,109 @@
+{
+  "id": "funsearch-cap-set-f3-8-2023",
+  "slug": "funsearch-cap-set-f3-8-2023",
+  "title": "Cap Set of Size 512 in F_3^8 and Admissible Set Lower Bound (FunSearch)",
+  "kind": "construction",
+  "domain": "mathematics",
+  "subjects": [
+    "Combinatorics",
+    "Extremal Combinatorics"
+  ],
+  "plain_summary": "Discovers a 512-element cap set in F_3^8 (beating 496) and improves the admissible-set asymptotic constant lower bound via LLM-guided program evolution.",
+  "technical_statement": "Constructs an explicit cap set (no three points collinear) of size 512 in F_3^8, establishing c_8 >= 512 (previous best 496), and improves the lower bound on the admissible-set constant from gamma >= 2.2180 to gamma >= 2.2184 (best known upper bound remains gamma <= 2.756).",
+  "significance": "Peer-reviewed Nature demonstration that evolving short, human-readable Python priority functions with an LLM can uncover new finite extremal combinatorial constructions.",
+  "prior_baseline": "Previous best cap set in F_3^8 had size 496; prior admissible-set constant lower bound was gamma >= 2.2180.",
+  "novelty": "Largest known cap set in F_3^8 (512) and improved admissible-set bound, expressed as inspectable priority-function programs.",
+  "limitations": "Finite-dimension lower bound only; Ernest Davis (NYU, Jan 2024) confirmed the combinatorial validity while arguing the results reflect evolutionary genetic programming within human-engineered skeletons rather than autonomous LLM mathematical reasoning.",
+  "problem_ids": [
+    "cap-set-f3-8"
+  ],
+  "related_results": [
+    "funsearch-online-bin-packing-2023"
+  ],
+  "provenance_family": "google-deepmind-funsearch",
+  "aliases": [
+    "FunSearch Cap Set 512"
+  ],
+  "people": [
+    "Bernardino Romera-Paredes",
+    "Jordan S. Ellenberg",
+    "Omar Fawzi",
+    "Alhussein Fawzi",
+    "Pushmeet Kohli"
+  ],
+  "affiliations": [
+    "Google DeepMind",
+    "University of Wisconsin-Madison",
+    "Inria / ENS Lyon"
+  ],
+  "system_name": "FunSearch",
+  "system_version": "Codey / PaLM 2-based evolutionary loop",
+  "ai_roles": [
+    "program-mutation-generation",
+    "heuristic-search"
+  ],
+  "human_roles": [
+    "problem-skeleton-design",
+    "evaluator-design",
+    "mathematical-analysis"
+  ],
+  "dates": {
+    "first_disclosure": "2023-12-14",
+    "publication": "2023-12-14",
+    "last_revised": "2024-01-07",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "mixed",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Peer-reviewed Nature construction of a 512-element cap set in F_3^8 via interpretable evolved programs, balanced by independent scrutiny of the AI's role.",
+    "formal_replay": null
+  },
+  "assertions": [
+    {
+      "claim": "Establishes c_8 >= 512 in F_3^8 (beating 496) and admissible-set constant gamma >= 2.2184.",
+      "source_ids": [
+        "funsearch-nature-2024"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Ernest Davis (NYU) confirms the combinatorial constructions are valid while critiquing overstated claims of autonomous LLM discovery.",
+      "source_ids": [
+        "davis-funsearch-critique-2024"
+      ],
+      "relationship": "challenges"
+    }
+  ],
+  "caveats": [
+    "Lower bound in dimension 8; does not settle the asymptotic cap-set constant.",
+    "Independent assessment is mixed regarding how much credit belongs to the LLM versus genetic programming and human problem framing."
+  ],
+  "history": [
+    {
+      "date": "2023-12-14",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "funsearch-nature-2024"
+      ],
+      "reason": "Published online in Nature (print Jan 2024)."
+    },
+    {
+      "date": "2024-01-07",
+      "field": "independent_assessment",
+      "old_value": "unassessed",
+      "new_value": "mixed",
+      "source_ids": [
+        "davis-funsearch-critique-2024"
+      ],
+      "reason": "Added Ernest Davis independent commentary."
+    }
+  ]
+}

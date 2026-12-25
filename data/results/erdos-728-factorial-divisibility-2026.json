@@ -1,0 +1,126 @@
+{
+  "id": "erdos-728-factorial-divisibility-2026",
+  "slug": "erdos-728-factorial-divisibility-2026",
+  "title": "Erdos Problem #728: Logarithmic-Gap Factorial Divisibility",
+  "kind": "new-proof",
+  "domain": "mathematics",
+  "subjects": [
+    "Number Theory",
+    "Combinatorics"
+  ],
+  "plain_summary": "Proves the existence of infinitely many nontrivial factorial divisibility triples with logarithmic gap, accompanied by a Lean 4 formal proof.",
+  "technical_statement": "For any constants 0 < C_1 < C_2 and 0 < eps < 1/2, there exist infinitely many triples (a, b, n) in N^3 with eps*n <= a, b <= (1 - eps)*n such that a! b! divides n! (a + b - n)! and C_1 log n < a + b - n < C_2 log n.",
+  "significance": "Widely documented as the first previously open Erdos problem resolved in the intended regime with a direct Lean 4 formal proof verified by the community.",
+  "prior_baseline": "Open problem in erdosproblems.com (#728); closely related prior work on binomial divisors by Paul Erdos and Carl Pomerance (2014).",
+  "novelty": "First explicit solution and Lean 4 formalization of #728 in the intended logarithmic-gap regime.",
+  "limitations": "Terence Tao noted in a March 2026 addendum that the proof techniques turned out to closely resemble a 2014 paper by Carl Pomerance, who subsequently showed his methods also solve #728.",
+  "problem_ids": [
+    "erdos-728"
+  ],
+  "related_results": [
+    "erdos-729-factorial-divisibility-variant-2026"
+  ],
+  "provenance_family": "erdos-problems-ai-2026",
+  "aliases": [
+    "Erdos #728",
+    "Factorial Divisibility Logarithmic Gap"
+  ],
+  "people": [
+    "Nat Sothanaphan",
+    "Kevin Barreto"
+  ],
+  "affiliations": [
+    "Independent"
+  ],
+  "system_name": "GPT-5.2 Pro + Aristotle",
+  "system_version": "GPT-5.2 Pro / Harmonic Aristotle (Jan 2026)",
+  "ai_roles": [
+    "proof-generation",
+    "lean-autoformalization"
+  ],
+  "human_roles": [
+    "system-operation",
+    "informal-writeup",
+    "independent-verification"
+  ],
+  "dates": {
+    "first_disclosure": "2026-01-04",
+    "publication": "2026-01-12",
+    "last_revised": "2026-03-05",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "full",
+    "formal_evidence": "independently-replayed",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Landmark Lean-4-verified resolution of an open Erdos problem, paired with candid prior-method contextualization by Terence Tao.",
+    "formal_replay": {
+      "commit": "teorth/erdosproblems database (updated 2026-01-05)",
+      "toolchain": "Lean 4",
+      "dependencies": "Mathlib4",
+      "target_declaration": "Erdos #728 (intended logarithmic-gap statement)",
+      "command": "Verified and logged as PROVED (LEAN) in teorth/erdosproblems",
+      "exit_code": 0,
+      "log_summary": "Accepted and independently checked by Terence Tao and erdosproblems contributors.",
+      "scope_note": "Targets the intended logarithmic-gap statement rather than an earlier misformulated trivial reading.",
+      "checked_date": "2026-12-25"
+    }
+  },
+  "assertions": [
+    {
+      "claim": "Proves infinitely many triples (a, b, n) satisfy a! b! | n! (a+b-n)! with C_1 log n < a+b-n < C_2 log n.",
+      "source_ids": [
+        "erdos-728-arxiv-2026"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Formalized in Lean 4 via Aristotle and verified by Terence Tao, who later noted methodological similarity to Pomerance (2014).",
+      "source_ids": [
+        "tao-erdos-728-mathstodon",
+        "tao-erdos-ai-wiki"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "An earlier web statement of #728 had a trivial misformulation; the formal proof addresses the intended logarithmic-gap statement.",
+    "Methodological overlap with Carl Pomerance (2014) noted by Terence Tao on 2026-03-05."
+  ],
+  "history": [
+    {
+      "date": "2026-01-04",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-01-04",
+      "source_ids": [
+        "tao-erdos-ai-wiki"
+      ],
+      "reason": "Initial solution announced and formalized in Lean 4 by Jan 6."
+    },
+    {
+      "date": "2026-01-12",
+      "field": "publication",
+      "old_value": "announcement",
+      "new_value": "preprint",
+      "source_ids": [
+        "erdos-728-arxiv-2026"
+      ],
+      "reason": "Informal writeup posted as arXiv:2601.07421 (revised to v5 on 2026-01-26)."
+    },
+    {
+      "date": "2026-03-05",
+      "field": "caveats",
+      "old_value": null,
+      "new_value": "Pomerance 2014 similarity noted",
+      "source_ids": [
+        "tao-erdos-728-mathstodon"
+      ],
+      "reason": "Tao addendum documenting similarity to Pomerance (2014)."
+    }
+  ]
+}

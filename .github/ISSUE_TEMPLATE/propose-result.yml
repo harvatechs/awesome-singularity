@@ -1,0 +1,52 @@
+name: Propose a Result
+description: Submit a distinct, primary-source-verified AI-assisted discovery in mathematics, algorithms, or science.
+title: "[Proposal]: "
+labels: ["proposal", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read `CONTRIBUTING.md` and `docs/methodology.md` before submitting. Routine model launches, unverified viral claims, and contest-only scores do not belong in the discovery catalog.
+  - type: input
+    id: primary_url
+    attributes:
+      label: Primary Artifact URL (HTTPS)
+      description: Direct link to the paper, preprint, manuscript, repository commit, or formal proof.
+      placeholder: "https://arxiv.org/abs/..."
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Precise Contribution (Quantifiers, Scope, Constants)
+      description: State the exact theorem, counterexample, bound, construction, or experimental finding, including any restrictions (e.g., infinitely many n vs. all sufficiently large n).
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Existing Work & Prior Baseline
+      description: Cite the strongest prior bound, theorem, or conjecture and explain what changed.
+    validations:
+      required: true
+  - type: textarea
+    id: ai_attribution
+    attributes:
+      label: AI Role vs. Human Role (Sourced Evidence)
+      description: Name the system/version if sourced (otherwise 'unknown') and distinguish what AI did from what humans formulated, proved, or checked.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Remaining Limitations, Caveats, or Formal Verification Scope
+      description: Note unproved generalizations, refereeing status, or whether formal verification covers the main theorem or only lemmas.
+    validations:
+      required: true
+  - type: textarea
+    id: coi
+    attributes:
+      label: Conflicts of Interest
+      description: Disclose any authorship, employment, funding, or affiliation with the proposed work, or state "None".
+    validations:
+      required: true

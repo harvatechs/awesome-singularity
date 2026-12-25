@@ -1,0 +1,105 @@
+{
+  "id": "alphaevolve-erdos-minimum-overlap-2025",
+  "slug": "alphaevolve-erdos-minimum-overlap-2025",
+  "title": "Erdos Minimum Overlap Constant Upper Bound C_5 <= 0.380924 (Superseded)",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Combinatorics",
+    "Analysis"
+  ],
+  "plain_summary": "Constructed step functions lowering the upper bound on Erdos's minimum overlap constant to 0.380924; subsequently superseded in 2026 by TTT-Discover, SimpleTES, and Hyra.",
+  "technical_statement": "Constructs explicit step functions proving the asymptotic constant C_5 in Erdos's minimum overlap problem satisfies C_5 <= 0.380924, improving on the prior 0.380927 (Haugland 2016). Subsequently tightened to 0.380876 (TTT-Discover, Jan 2026), 0.380868 (SimpleTES, Apr 2026), and 0.380859 (Hyra, 2026).",
+  "significance": "Catalyzed a rapid 2025-2026 sequence of automated improvements on a classic 1955 Erdos problem, illustrating how evolutionary search bounds are quickly superseded.",
+  "prior_baseline": "Haugland (2016, arXiv:1609.08000): 0.380927; lower bound 0.379005 (White, 2022).",
+  "novelty": "First AI-evolved improvement on C_5, later improved three times in 2026.",
+  "limitations": "Superseded by newer upper bounds (down to 0.380859 in Hyra-results); exact constant remains open.",
+  "problem_ids": [
+    "erdos-minimum-overlap"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "google-deepmind-alphaevolve",
+  "aliases": [
+    "AlphaEvolve Erdos Minimum Overlap"
+  ],
+  "people": [
+    "Alexander Novikov",
+    "Google DeepMind AlphaEvolve Team"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "AlphaEvolve",
+  "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+  "ai_roles": [
+    "evolutionary-code-mutation",
+    "step-function-optimization"
+  ],
+  "human_roles": [
+    "evaluator-design",
+    "verification"
+  ],
+  "dates": {
+    "first_disclosure": "2025-05-14",
+    "publication": "2025-06-16",
+    "last_revised": "2026-07-21",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "supportive",
+    "lifecycle": "superseded",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Lowered Erdos minimum overlap upper bound to 0.380924.",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Superseded in 2026 by TTT-Discover (0.380876), SimpleTES (0.380868), and Hyra (0.380859).",
+      "source_ids": [
+        "ttt-discover-2026",
+        "simpletes-2026",
+        "hyra-results-doc"
+      ],
+      "relationship": "context"
+    }
+  ],
+  "caveats": [
+    "Lifecycle is superseded; current best known upper bound in this catalog is 0.380859 (Hyra)."
+  ],
+  "history": [
+    {
+      "date": "2025-06-16",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "reason": "Published bound 0.380924."
+    },
+    {
+      "date": "2026-01",
+      "field": "lifecycle",
+      "old_value": "current",
+      "new_value": "superseded",
+      "source_ids": [
+        "ttt-discover-2026",
+        "simpletes-2026",
+        "hyra-results-doc"
+      ],
+      "reason": "Superseded by TTT-Discover (0.380876), SimpleTES (0.380868), and Hyra (0.380859)."
+    }
+  ]
+}

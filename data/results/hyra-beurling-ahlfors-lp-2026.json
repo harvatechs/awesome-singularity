@@ -1,0 +1,84 @@
+{
+  "id": "hyra-beurling-ahlfors-lp-2026",
+  "slug": "hyra-beurling-ahlfors-lp-2026",
+  "title": "Improved Uniform L^p Coefficient for the Beurling-Ahlfors Transform",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Analysis",
+    "Harmonic Analysis"
+  ],
+  "plain_summary": "Lowers the uniform L^p norm bound coefficient for the Beurling-Ahlfors transform from 1.575 to 1.523958.",
+  "technical_statement": "Improves the uniform L^p bound coefficient for the Beurling-Ahlfors operator from 1.575 (Banuelos-Janakiraman, 2008) to 1.523958, moving closer to Iwaniec's conjectured sharp value of 1.",
+  "significance": "First improvement in 18 years on the uniform coefficient toward Iwaniec's famous conjecture on the L^p norm of the Beurling-Ahlfors transform.",
+  "prior_baseline": "R. Banuelos and P. Janakiraman (2008), L^p-bounds for the Beurling-Ahlfors transform, uniform coefficient 1.575.",
+  "novelty": "Lowers uniform coefficient by ~0.051; Iwaniec's conjecture (sharp constant 1) remains open.",
+  "limitations": "First-party manuscript in Hyra-results; independent peer verification not yet recorded.",
+  "problem_ids": [
+    "iwaniec-beurling-ahlfors"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Beurling-Ahlfors L^p bound 1.523958"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "autonomous-bound-discovery"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-08-19",
+    "publication": "2026-08-19",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Reduces the uniform L^p coefficient for the Beurling-Ahlfors transform from 1.575 (Banuelos-Janakiraman 2008) to 1.523958.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Does not settle Iwaniec's conjectured sharp constant 1.",
+    "First-party unrefereed manuscript."
+  ],
+  "history": [
+    {
+      "date": "2026-08-19",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-08-19",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Published in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

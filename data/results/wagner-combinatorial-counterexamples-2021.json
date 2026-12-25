@@ -1,0 +1,84 @@
+{
+  "id": "wagner-combinatorial-counterexamples-2021",
+  "slug": "wagner-combinatorial-counterexamples-2021",
+  "title": "Neural-Network Counterexamples to Five Combinatorial and Graph Conjectures",
+  "kind": "counterexample",
+  "domain": "mathematics",
+  "subjects": [
+    "Graph Theory",
+    "Combinatorics"
+  ],
+  "plain_summary": "Used the deep cross-entropy RL method to uncover explicit finite counterexamples to five open conjectures in spectral graph theory and combinatorics.",
+  "technical_statement": "Trains a neural network via the deep cross-entropy method over discrete word encodings to refute five open conjectures, including Aouchiche-Hansen's proximity-distance eigenvalue conjecture (Conjecture 2.3), Collins's tree characteristic polynomial conjecture (Conjecture 2.4 / Theorem 2.5 infinite family seeded by a 48-vertex tree), and Conjecture 2.1 on lambda_1 + mu >= sqrt(n-1) + 1.",
+  "significance": "Influential university-level demonstration that lightweight reinforcement learning on modest hardware can refute open mathematical conjectures and guide human infinite-family proofs.",
+  "prior_baseline": "Open conjectures by Aouchiche-Hansen, Collins, Brualdi-Cao, and spectral graph theorists cited in arXiv:2104.14516.",
+  "novelty": "Refutes five open conjectures with explicit graphs/trees and infinite-family generalizations.",
+  "limitations": "RL produced finite candidate graphs (e.g., n = 30 or n = 48); human analysis was required to extract and prove the infinite-family theorems.",
+  "problem_ids": [
+    "aouchiche-hansen-proximity",
+    "collins-tree-polynomial"
+  ],
+  "related_results": [
+    "patternboost-hypercube-spanning-counterexample-2024"
+  ],
+  "provenance_family": null,
+  "aliases": [
+    "Wagner 2021 Neural Counterexamples"
+  ],
+  "people": [
+    "Adam Zsolt Wagner"
+  ],
+  "affiliations": [
+    "Tel Aviv University / Independent"
+  ],
+  "system_name": "Deep Cross-Entropy Method RL",
+  "system_version": "Wagner (2021)",
+  "ai_roles": [
+    "counterexample-search"
+  ],
+  "human_roles": [
+    "combinatorial-encoding",
+    "reward-design",
+    "infinite-family-proofs"
+  ],
+  "dates": {
+    "first_disclosure": "2021-04-29",
+    "publication": "2021-04-29",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "full",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Refutes Conjectures 2.1, 2.3 (Aouchiche-Hansen), 2.4 (Collins / Theorem 2.5), and related combinatorial conjectures.",
+      "source_ids": [
+        "wagner-combinatorics-2021"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Finite neural counterexamples required human generalization for infinite-family proofs."
+  ],
+  "history": [
+    {
+      "date": "2021-04-29",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "wagner-combinatorics-2021"
+      ],
+      "reason": "Posted as arXiv:2104.14516."
+    }
+  ]
+}

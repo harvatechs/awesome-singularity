@@ -1,0 +1,83 @@
+{
+  "id": "alphaevolve-point-distance-ratio-n14-2025",
+  "slug": "alphaevolve-point-distance-ratio-n14-2025",
+  "title": "Planar Point-Distance Ratio Bound for n = 14 Points",
+  "kind": "construction",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry"
+  ],
+  "plain_summary": "Improves the minimum ratio of maximum to minimum pairwise distance for 14 points in the plane from sqrt(4.168) to approximately sqrt(4.165849767).",
+  "technical_statement": "Constructs a 14-point planar configuration achieving max-to-min pairwise distance ratio approximately sqrt(4.165849767), improving on the prior bound sqrt(4.168) (arXiv:2506.13131).",
+  "significance": "Refines a finite geometric optimization constant via evolutionary program search.",
+  "prior_baseline": "sqrt(4.168) for n = 14 planar points.",
+  "novelty": "Lowers the upper bound on the optimal ratio for n = 14.",
+  "limitations": "Applies only to n = 14; preprint status.",
+  "problem_ids": [
+    "planar-distance-ratio-n14"
+  ],
+  "related_results": [
+    "alphaevolve-heilbronn-triangle-n11-2025"
+  ],
+  "provenance_family": "google-deepmind-alphaevolve",
+  "aliases": [
+    "AlphaEvolve Distance Ratio n=14"
+  ],
+  "people": [
+    "Alexander Novikov",
+    "Google DeepMind AlphaEvolve Team"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "AlphaEvolve",
+  "system_version": "Gemini 2.0 Flash + Gemini 2.0 Pro ensemble",
+  "ai_roles": [
+    "evolutionary-code-mutation",
+    "geometric-optimization"
+  ],
+  "human_roles": [
+    "evaluator-design",
+    "verification"
+  ],
+  "dates": {
+    "first_disclosure": "2025-05-14",
+    "publication": "2025-06-16",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "special-case",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Achieves distance ratio ~sqrt(4.165849767) for n = 14 points, improving on sqrt(4.168).",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Finite special case n = 14."
+  ],
+  "history": [
+    {
+      "date": "2025-06-16",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "alphaevolve-arxiv-2025"
+      ],
+      "reason": "Reported in arXiv:2506.13131."
+    }
+  ]
+}

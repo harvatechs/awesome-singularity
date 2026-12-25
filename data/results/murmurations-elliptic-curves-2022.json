@@ -1,0 +1,104 @@
+{
+  "id": "murmurations-elliptic-curves-2022",
+  "slug": "murmurations-elliptic-curves-2022",
+  "title": "Murmurations in Elliptic Curve Frobenius Traces",
+  "kind": "computational-observation",
+  "domain": "mathematics",
+  "subjects": [
+    "Number Theory"
+  ],
+  "plain_summary": "Machine learning classifiers predicting elliptic curve rank uncovered unexpected rank-parity-dependent oscillations ('murmurations') in averaged Frobenius traces, sparking analytic proofs.",
+  "technical_statement": "Empirical discovery that for elliptic curves E/Q grouped by conductor N(E) in [X, 2X] and fixed algebraic rank (or root number +/-1), the average Frobenius trace E[a_p(E)] plotted against p/N(E) displays continuous, rank-parity-dependent oscillations ('murmurations').",
+  "significance": "One of the clearest cases where supervised ML uncovered a genuinely unexpected phenomenon in pure number theory, subsequently proved analytically in the modular-form setting by Nina Zubrilina (2023) and extended by Sawin and Sutherland (2025).",
+  "prior_baseline": "Classical Birch and Swinnerton-Dyer and Sato-Tate heuristics did not predict oscillations as a function of p/N(E).",
+  "novelty": "Identified an entirely new arithmetic oscillation phenomenon across L-functions and elliptic curves.",
+  "limitations": "The 2022 paper was an empirical computational observation; rigorous analytic proofs were supplied later by human number theorists (Zubrilina 2023; Sawin & Sutherland 2025).",
+  "problem_ids": [
+    "murmurations-elliptic-curves"
+  ],
+  "related_results": [],
+  "provenance_family": "murmurations",
+  "aliases": [
+    "Murmurations of Elliptic Curves"
+  ],
+  "people": [
+    "Yang-Hui He",
+    "Kyu-Hwan Lee",
+    "Thomas Oliver",
+    "Alexey Pozdnyakov"
+  ],
+  "affiliations": [
+    "London Institute for Mathematical Sciences",
+    "University of Connecticut",
+    "University of Westminster"
+  ],
+  "system_name": "Supervised ML rank classifiers",
+  "system_version": "unknown",
+  "ai_roles": [
+    "empirical-pattern-discovery",
+    "feature-importance-probing"
+  ],
+  "human_roles": [
+    "dataset-curation",
+    "phenomenon-identification",
+    "subsequent-analytic-proofs"
+  ],
+  "dates": {
+    "first_disclosure": "2022-04-21",
+    "publication": "2024",
+    "last_revised": "2025-04",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "full",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "ML rank classifiers revealed a completely unexpected oscillation law in number theory that has since been replicated and proved analytically.",
+    "formal_replay": null
+  },
+  "assertions": [
+    {
+      "claim": "ML classifiers uncovered rank-dependent oscillations in averaged Frobenius traces a_p(E) across elliptic curves.",
+      "source_ids": [
+        "murmurations-arxiv-2022"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Independently replicated and analytically extended (citing Zubrilina arXiv:2310.07681) by Sawin and Sutherland (2025).",
+      "source_ids": [
+        "sawin-sutherland-murmurations-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Original 2022 discovery was empirical; analytic proofs were developed later by independent mathematicians."
+  ],
+  "history": [
+    {
+      "date": "2022-04-21",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2022-04-21",
+      "source_ids": [
+        "murmurations-arxiv-2022"
+      ],
+      "reason": "Posted as arXiv:2204.10140 (published in Experimental Mathematics, 2024)."
+    },
+    {
+      "date": "2025-04",
+      "field": "independent_assessment",
+      "old_value": "unassessed",
+      "new_value": "supportive",
+      "source_ids": [
+        "sawin-sutherland-murmurations-2025"
+      ],
+      "reason": "Confirmed via independent analytic extensions (Zubrilina 2023; Sawin & Sutherland 2025)."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "millennium-yang-mills",
+  "title": "Yang-Mills Existence and Mass Gap",
+  "program": "millennium-prize",
+  "official_url": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+  "describers": [
+    "Arthur Jaffe",
+    "Edward Witten"
+  ],
+  "official_status": "unsolved",
+  "official_status_wording": "Unsolved",
+  "prize_status": "unclaimed",
+  "prize_award_note": "No prize awarded.",
+  "authority_checked_date": "2026-12-25",
+  "official_statement_summary": "Prove that for any compact simple gauge group G, a non-trivial quantum Yang-Mills theory exists on R^4 satisfying Wightman/Osterwalder-Schrader axioms and has a positive mass gap Delta > 0.",
+  "ai_contribution_summary": "No official Clay resolution. Secondary summaries note a Nov 10, 2026 partial assessment of an OpenAI Lean Wightman-axiom construction with positive mass gap still open; queued pending primary-source inspection.",
+  "linked_results": [],
+  "linked_queue_ids": [
+    "openai-yang-mills-wightman-2026"
+  ],
+  "source_ids": [
+    "clay-millennium-index",
+    "clay-yang-mills",
+    "clay-rules",
+    "mathworld-millennium-2026"
+  ],
+  "history": [
+    {
+      "date": "2000-05-24",
+      "note": "Announced by Clay Mathematics Institute as a Millennium Prize Problem.",
+      "source_ids": [
+        "clay-millennium-index"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Checked CMI listing (Unsolved) and queued Nov 2026 partial Wightman construction report.",
+      "source_ids": [
+        "clay-yang-mills",
+        "mathworld-millennium-2026"
+      ]
+    }
+  ]
+}

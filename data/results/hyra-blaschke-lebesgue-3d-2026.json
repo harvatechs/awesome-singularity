@@ -1,0 +1,85 @@
+{
+  "id": "hyra-blaschke-lebesgue-3d-2026",
+  "slug": "hyra-blaschke-lebesgue-3d-2026",
+  "title": "Improved Certified Lower Bound for the 3D Blaschke-Lebesgue Problem",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Geometry",
+    "Convex Geometry"
+  ],
+  "plain_summary": "Raises the certified lower bound on Vol/w^3 for 3D bodies of constant width from 0.380799 to over 0.411040.",
+  "technical_statement": "Establishes a certified lower bound on the normalized volume Vol/w^3 of three-dimensional bodies of constant width w of (130838246407123 / 10^15) * pi > 0.411040473721188, improving on 4*pi/33 ~ 0.380799109526 (Nishioka, 2026).",
+  "significance": "Reportedly closes 77.4% of the remaining gap toward the conjectured minimum volume (Meissner bodies) in the 3D Blaschke-Lebesgue problem.",
+  "prior_baseline": "Nishioka (arXiv:2606.01754, 2026), lower bound 4*pi/33 ~ 0.380799.",
+  "novelty": "Raises the certified lower bound by ~0.03024.",
+  "limitations": "Does not prove that Meissner bodies uniquely minimize volume; first-party unrefereed manuscript.",
+  "problem_ids": [
+    "blaschke-lebesgue-3d"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra 3D Blaschke-Lebesgue 0.411040"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "autonomous-bound-discovery",
+    "certificate-generation"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-08-17",
+    "publication": "2026-08-17",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Establishes certified lower bound (130838246407123/10^15)*pi > 0.411040 for 3D Blaschke-Lebesgue, improving Nishioka's 4*pi/33.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Lower bound only; exact minimizer remains open.",
+    "Certificate not independently replayed here."
+  ],
+  "history": [
+    {
+      "date": "2026-08-17",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-08-17",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Published in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

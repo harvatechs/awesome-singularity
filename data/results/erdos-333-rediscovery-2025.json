@@ -1,0 +1,96 @@
+{
+  "id": "erdos-333-rediscovery-2025",
+  "slug": "erdos-333-rediscovery-2025",
+  "title": "Erdos Problem #333: Cautionary AI Rediscovery of Erdos-Newman (1977)",
+  "kind": "new-proof",
+  "domain": "mathematics",
+  "subjects": [
+    "Combinatorics",
+    "Additive Combinatorics"
+  ],
+  "plain_summary": "Archived cautionary record: an AI-generated Lean-verified proof of Erdos Problem #333 turned out to reproduce a theorem published nearly 50 years earlier by Erdos and Newman (1977).",
+  "technical_statement": "An AI-submitted Lean-formalized solution to Erdos Problem #333 (2025-12-25) was mathematically correct, but matched a previously published proof by Paul Erdos and Donald Newman (1977).",
+  "significance": "Demonstrates why machine-checked correctness in Lean does not establish mathematical novelty without thorough pre-AI literature verification.",
+  "prior_baseline": "Paul Erdos and Donald Newman (1977) already solved Problem #333.",
+  "novelty": "Not novel (rediscovery of published 1977 literature).",
+  "limitations": "Archived out of catalog discovery counts because the mathematical result was already known.",
+  "problem_ids": [
+    "erdos-333"
+  ],
+  "related_results": [
+    "ref-erdos-problems-ecosystem"
+  ],
+  "provenance_family": "erdos-problems-ai-2026",
+  "aliases": [
+    "Erdos #333 Rediscovery"
+  ],
+  "people": [
+    "Paul Erdos (1977 original)",
+    "Donald Newman (1977 original)",
+    "Unattributed AI submitter"
+  ],
+  "affiliations": [
+    "Community / Independent"
+  ],
+  "system_name": "Claude Opus 4.5 + GPT-5.2 Pro",
+  "system_version": "Dec 2025",
+  "ai_roles": [
+    "proof-reproduction",
+    "lean-formalization"
+  ],
+  "human_roles": [
+    "prior-literature-audit"
+  ],
+  "dates": {
+    "first_disclosure": "2025-12-25",
+    "publication": null,
+    "last_revised": "2026-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "archive",
+    "publication": "announcement",
+    "scope": "full",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "challenged",
+    "lifecycle": "superseded",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "AI-submitted Lean proof for Erdos #333 reproduced a result already published by Erdos and Newman (1977).",
+      "source_ids": [
+        "tao-erdos-ai-wiki",
+        "erdos-case-study-2026"
+      ],
+      "relationship": "challenges"
+    }
+  ],
+  "caveats": [
+    "Archived as a non-novel literature rediscovery; excluded from catalog discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2025-12-25",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2025-12-25",
+      "source_ids": [
+        "tao-erdos-ai-wiki"
+      ],
+      "reason": "AI-submitted Lean proof posted."
+    },
+    {
+      "date": "2025-12-26",
+      "field": "editorial_location",
+      "old_value": "queue",
+      "new_value": "archive",
+      "source_ids": [
+        "tao-erdos-ai-wiki",
+        "erdos-case-study-2026"
+      ],
+      "reason": "Matched prior publication by Erdos and Newman (1977); archived as cautionary rediscovery."
+    }
+  ]
+}

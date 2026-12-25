@@ -1,0 +1,91 @@
+{
+  "id": "abaucin-antibiotic-discovery-2023",
+  "slug": "abaucin-antibiotic-discovery-2023",
+  "title": "Abaucin: Narrow-Spectrum Antibiotic Targeting Acinetobacter baumannii",
+  "kind": "experimental-discovery",
+  "domain": "science",
+  "subjects": [
+    "Biology",
+    "Chemistry"
+  ],
+  "plain_summary": "Neural network screening identified abaucin, a narrow-spectrum compound experimentally shown to inhibit multidrug-resistant A. baumannii via LolE lipoprotein trafficking disruption.",
+  "technical_statement": "Trained a neural network on 7,500 molecules screened against A. baumannii in vitro and predicted structurally novel candidates, identifying abaucin, which inhibited 41 multidrug-resistant clinical A. baumannii isolates while sparing most human commensal species, disrupted lipoprotein trafficking via LolE, and controlled infection in a mouse wound model.",
+  "significance": "Demonstrates AI-guided discovery of a pathogen-specific narrow-spectrum antibacterial lead backed by mechanistic and in vivo wet-lab experiments.",
+  "prior_baseline": "Broad-spectrum antibiotics that induce microbiome dysbiosis and face widespread A. baumannii resistance.",
+  "novelty": "Narrow-spectrum lead targeting LolE lipoprotein transport in A. baumannii.",
+  "limitations": "Preclinical lead (in vitro and mouse wound model); human clinical safety and efficacy remain untested.",
+  "problem_ids": [
+    "antibiotic-discovery-abaucin"
+  ],
+  "related_results": [
+    "halicin-antibiotic-discovery-2020"
+  ],
+  "provenance_family": "mit-collins-stokes-antibiotics",
+  "aliases": [
+    "Abaucin"
+  ],
+  "people": [
+    "Gary Liu",
+    "Denise B. Catacutan",
+    "Khushi Rathod",
+    "Kyle Swanson",
+    "Wengong Jin",
+    "Jonathan M. Stokes"
+  ],
+  "affiliations": [
+    "McMaster University",
+    "MIT"
+  ],
+  "system_name": "Message-passing neural network",
+  "system_version": "Liu et al. (Nat. Chem. Biol. 2023)",
+  "ai_roles": [
+    "virtual-screening",
+    "narrow-spectrum-activity-prediction"
+  ],
+  "human_roles": [
+    "high-throughput-screening",
+    "wet-lab-validation",
+    "lole-mechanism-discovery",
+    "mouse-wound-model"
+  ],
+  "dates": {
+    "first_disclosure": "2023-05-25",
+    "publication": "2023-05-25",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "full",
+    "formal_evidence": "not-applicable",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Discovered abaucin via neural network screening and validated narrow-spectrum activity, LolE mechanism, and mouse wound efficacy.",
+      "source_ids": [
+        "abaucin-natchembio-2023"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Preclinical experimental discovery; not yet clinically approved."
+  ],
+  "history": [
+    {
+      "date": "2023-05-25",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "abaucin-natchembio-2023"
+      ],
+      "reason": "Published online in Nature Chemical Biology."
+    }
+  ]
+}

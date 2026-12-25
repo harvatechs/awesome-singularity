@@ -1,0 +1,91 @@
+{
+  "id": "davies-knot-signature-slope-2021",
+  "slug": "davies-knot-signature-slope-2021",
+  "title": "Hyperbolic-Algebraic Knot Signature Theorem Guided by AI Saliency",
+  "kind": "new-theorem",
+  "domain": "mathematics",
+  "subjects": [
+    "Topology",
+    "Geometry"
+  ],
+  "plain_summary": "Supervised neural networks and saliency analysis revealed an unexpected connection between hyperbolic and algebraic knot invariants, which mathematicians turned into a proved theorem.",
+  "technical_statement": "Establishes a rigorous quantitative relationship connecting a hyperbolic knot's signature (an algebraic invariant) with its hyperbolic geometry via the newly defined 'natural slope' invariant.",
+  "significance": "Canonical example of AI serving as a pattern-discovery instrument that directed human mathematicians to formulate and prove a genuinely new theorem in low-dimensional topology.",
+  "prior_baseline": "No previously known direct formula linking knot signature to hyperbolic cusp geometry invariants.",
+  "novelty": "Introduces the natural slope invariant and proves a new bridge theorem between algebraic and hyperbolic knot theory.",
+  "limitations": "AI did not prove the theorem; human topologists formulated the final invariant, refined the conjecture, and wrote the entire rigorous proof.",
+  "problem_ids": [
+    "knot-signature-hyperbolic"
+  ],
+  "related_results": [
+    "davies-kazhdan-lusztig-hypercube-2021"
+  ],
+  "provenance_family": "deepmind-guiding-intuition-2021",
+  "aliases": [
+    "DeepMind Knot Theory Theorem"
+  ],
+  "people": [
+    "Alex Davies",
+    "Andras Juhasz",
+    "Marc Lackenby",
+    "Petar Velickovic",
+    "Pushmeet Kohli"
+  ],
+  "affiliations": [
+    "DeepMind",
+    "University of Oxford"
+  ],
+  "system_name": "Supervised neural network + gradient saliency",
+  "system_version": "Davies et al. (Nature 2021)",
+  "ai_roles": [
+    "pattern-detection",
+    "feature-attribution-saliency"
+  ],
+  "human_roles": [
+    "dataset-construction",
+    "invariant-definition",
+    "conjecture-formulation",
+    "complete-proof"
+  ],
+  "dates": {
+    "first_disclosure": "2021-12-01",
+    "publication": "2021-12-01",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "full",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Clean, peer-reviewed proof of a new bridge between hyperbolic geometry and algebraic knot invariants discovered through ML feature attribution.",
+    "formal_replay": null
+  },
+  "assertions": [
+    {
+      "claim": "Saliency attribution over knot invariants guided Juhasz and Lackenby to define natural slope and prove a new theorem relating signature to hyperbolic invariants.",
+      "source_ids": [
+        "davies-nature-2021"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Human mathematicians authored the complete proof; AI provided feature-importance guidance only."
+  ],
+  "history": [
+    {
+      "date": "2021-12-01",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "davies-nature-2021"
+      ],
+      "reason": "Published in Nature 600:70-74."
+    }
+  ]
+}

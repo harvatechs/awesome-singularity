@@ -1,0 +1,27 @@
+name: Validate, Check Freshness & Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify Python 3.11+
+        run: python3 --version
+      - name: Validate data and check generated freshness
+        run: python3 scripts/build.py --check
+      - name: Validate research queue
+        run: python3 scripts/queue.py
+      - name: Offline URL safety dry-run
+        run: python3 scripts/audit_links.py --dry-run
+      - name: Run offline unit and regression test suite
+        run: python3 -m unittest discover -s tests -v

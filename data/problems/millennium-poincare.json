@@ -1,0 +1,46 @@
+{
+  "id": "millennium-poincare",
+  "title": "Poincare Conjecture",
+  "program": "millennium-prize",
+  "official_url": "https://www.claymath.org/millennium/poincare-conjecture/",
+  "describers": [
+    "John Milnor"
+  ],
+  "official_status": "solved",
+  "official_status_wording": "Solved (3D conjecture proved by Grigori Perelman, 2002-2003)",
+  "prize_status": "awarded-declined",
+  "prize_award_note": "Awarded to Grigori Perelman on 2010-03-18; Perelman declined the $1,000,000 prize.",
+  "authority_checked_date": "2026-12-25",
+  "official_statement_summary": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere S^3.",
+  "ai_contribution_summary": "No qualifying AI contribution documented in this review (historical human proof by Grigori Perelman using Richard Hamilton's Ricci flow with surgery; note that distinct 4D smooth sphere claims are outside the 3D Clay problem).",
+  "linked_results": [],
+  "linked_queue_ids": [],
+  "source_ids": [
+    "clay-millennium-index",
+    "clay-poincare",
+    "clay-rules"
+  ],
+  "history": [
+    {
+      "date": "2000-05-24",
+      "note": "Announced by Clay Mathematics Institute as a Millennium Prize Problem.",
+      "source_ids": [
+        "clay-millennium-index"
+      ]
+    },
+    {
+      "date": "2010-03-18",
+      "note": "CMI awarded the Millennium Prize to Grigori Perelman, who declined it.",
+      "source_ids": [
+        "clay-poincare"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Verified Solved status and historical attribution.",
+      "source_ids": [
+        "clay-poincare"
+      ]
+    }
+  ]
+}

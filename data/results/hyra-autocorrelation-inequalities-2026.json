@@ -1,0 +1,84 @@
+{
+  "id": "hyra-autocorrelation-inequalities-2026",
+  "slug": "hyra-autocorrelation-inequalities-2026",
+  "title": "Tightened Bounds for First and Second Autocorrelation Inequalities (Hyra)",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Analysis",
+    "Optimization"
+  ],
+  "plain_summary": "Improves the numerical bounds on both the first autocorrelation constant C_1 (to 1.502850) and second autocorrelation ratio R (to 0.962901).",
+  "technical_statement": "Lowers the upper bound on the first autocorrelation constant C_1 = max(f*f)/(int f)^2 from 1.502870 (TTT-Discover, arXiv:2601.16175) to 1.502850, and raises the lower bound on the second autocorrelation ratio R = ||f*f||_2^2 / (||f*f||_1 ||f*f||_inf) from 0.962694 (SimpleTES, arXiv:2604.19341) to 0.962901.",
+  "significance": "Advances two closely tracked continuous-analysis optimization benchmarks with checkable explicit function constructions.",
+  "prior_baseline": "C_1 <= 1.502870 (TTT-Discover, Jan 2026) and R >= 0.962694 (SimpleTES, Apr 2026).",
+  "novelty": "Tightens both constants with explicit verifiable step/function artifacts.",
+  "limitations": "Active public leaderboard bounds; later automated runs may supersede these constants.",
+  "problem_ids": [
+    "autocorrelation-inequalities"
+  ],
+  "related_results": [
+    "alphaevolve-erdos-minimum-overlap-2025",
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Autocorrelation C1 and R"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0 / 2.0",
+  "ai_roles": [
+    "autonomous-function-optimization"
+  ],
+  "human_roles": [
+    "metric-definition",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-07-21",
+    "publication": "2026-07-21",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Improves C_1 from 1.502870 to 1.502850 and R from 0.962694 to 0.962901.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Active benchmark constants; exact extremal values remain open."
+  ],
+  "history": [
+    {
+      "date": "2026-07-21",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-07-21",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Published in Hyra-results."
+    }
+  ]
+}

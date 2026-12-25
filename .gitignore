@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+AWESOME-SINGULARITY-MASTER-PROMPT.md
+Awesome-Singularity-Agent-Kit.zip
+Awesome-Singularity-Agent-Kit/

@@ -1,0 +1,83 @@
+{
+  "id": "hyra-commutators-near-identity-2026",
+  "slug": "hyra-commutators-near-identity-2026",
+  "title": "Improved Logarithmic Exponent for Commutators Close to the Identity",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Algebra",
+    "Group Theory"
+  ],
+  "plain_summary": "Improves the logarithmic exponent k in O(log^k(1/eps)) bounds for commutators close to the identity from k = 4 to k = 3.",
+  "technical_statement": "Lowers the exponent k in O(log^k(1/eps)) constructions of commutators close to the identity from k = 4 (B. Bilich, refining Terence Tao's published k = 5) to k = 3.",
+  "significance": "Sharpens quantitative group-theoretic bounds on near-identity commutators.",
+  "prior_baseline": "Terence Tao (k = 5), refined by B. Bilich (github.com/bilichboris/TaoCommutators) to k = 4.",
+  "novelty": "Lowers k from 4 to 3.",
+  "limitations": "First-party unrefereed manuscript in Hyra-results.",
+  "problem_ids": [
+    "commutators-near-identity"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Commutators Near Identity k=3"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "autonomous-bound-discovery"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-08-19",
+    "publication": "2026-08-19",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Lowers the exponent k for commutators close to the identity from k = 4 (Bilich) to k = 3.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "First-party unrefereed manuscript."
+  ],
+  "history": [
+    {
+      "date": "2026-08-19",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-08-19",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Published in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

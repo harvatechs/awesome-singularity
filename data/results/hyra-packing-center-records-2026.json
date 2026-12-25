@@ -1,0 +1,84 @@
+{
+  "id": "hyra-packing-center-records-2026",
+  "slug": "hyra-packing-center-records-2026",
+  "title": "100 Geometric Shape-in-Shape Packing Records (Erich Friedman's Packing Center)",
+  "kind": "construction",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry",
+    "Optimization"
+  ],
+  "plain_summary": "Discovered 100 record-improving geometric packings across 28 shape-in-shape families accepted on Erich Friedman's Packing Center.",
+  "technical_statement": "Constructs 100 explicit geometric packing configurations across 28 shape-in-shape families that strictly beat the previously listed best packings on Erich Friedman's Packing Center (credited there as 'Found by Haowei Lin').",
+  "significance": "Independent third-party acceptance on a long-running mathematical packing archive.",
+  "prior_baseline": "Previously listed best configurations on Erich Friedman's Packing Center (erich-friedman.github.io/packing).",
+  "novelty": "100 new finite packing records across 28 geometric families.",
+  "limitations": "Finite geometric optimization records; individual packing coordinates were not re-verified locally.",
+  "problem_ids": [
+    "shape-in-shape-packings"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Packing Center 100 Records"
+  ],
+  "people": [
+    "Haowei Lin",
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "geometric-packing-search"
+  ],
+  "human_roles": [
+    "submission-and-curation",
+    "third-party-archive-review"
+  ],
+  "dates": {
+    "first_disclosure": "2026-07-21",
+    "publication": "2026-07-21",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "announcement",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "100 record-improving packings across 28 families accepted on Erich Friedman's Packing Center.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Finite packing configurations; counted as one grouped construction contribution rather than 100 separate catalog entries."
+  ],
+  "history": [
+    {
+      "date": "2026-07-21",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-07-21",
+      "source_ids": [
+        "hyra-results-doc"
+      ],
+      "reason": "Logged in Hyra-results docs/RESULTS.md."
+    }
+  ]
+}

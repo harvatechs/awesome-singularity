@@ -1,0 +1,39 @@
+{
+  "id": "millennium-hodge",
+  "title": "Hodge Conjecture",
+  "program": "millennium-prize",
+  "official_url": "https://www.claymath.org/millennium/hodge-conjecture/",
+  "describers": [
+    "Pierre Deligne"
+  ],
+  "official_status": "unsolved",
+  "official_status_wording": "Unsolved",
+  "prize_status": "unclaimed",
+  "prize_award_note": "No prize awarded.",
+  "authority_checked_date": "2026-12-25",
+  "official_statement_summary": "Asserts that on a non-singular projective complex algebraic variety, every Hodge class is a rational linear combination of cohomology classes of algebraic cycles.",
+  "ai_contribution_summary": "No qualifying AI contribution documented in this review.",
+  "linked_results": [],
+  "linked_queue_ids": [],
+  "source_ids": [
+    "clay-millennium-index",
+    "clay-hodge",
+    "clay-rules"
+  ],
+  "history": [
+    {
+      "date": "2000-05-24",
+      "note": "Announced by Clay Mathematics Institute as a Millennium Prize Problem.",
+      "source_ids": [
+        "clay-millennium-index"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Confirmed Unsolved with no qualifying AI contribution documented.",
+      "source_ids": [
+        "clay-hodge"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "openai-arithmetic-tensor-geometry-2026",
+  "slug": "openai-arithmetic-tensor-geometry-2026",
+  "title": "Arithmetic Tensor Geometry (OpenAI Family 382 Anchor Preprint)",
+  "kind": "new-theorem",
+  "domain": "mathematics",
+  "subjects": [
+    "Number Theory",
+    "Algebra"
+  ],
+  "plain_summary": "Anchor preprint of OpenAI Family 382 extending planar spectral functionals to simultaneous Archimedean and 2-adic tensor approximations; kept in review because general tensor bounds are excluded from the Lean Comparator.",
+  "technical_statement": "Theorem thm:geometric-cost (build/main.tex): For compatible planar spectral functionals H on finite S in R^2 and any decomposition Y = Z + G + L with Z in 2^(-b) Z and G in 2^q Z (b >= 0, q >= 1), whenever alpha + beta < 1, (1 - alpha - beta)(P(Y) - P(Z)) <= (alpha + beta) diam(S) log D_Y + Delta(S) log 3, where alpha = log(1 + 3||L||_F / ||Y||_F) and beta = b/(b+q).",
+  "significance": "Serves as the foundation framework for 8 companion Family 382 manuscripts (including Schanuel, odd zeta values, Mumford-Tate, and Leopoldt claims) and Family 385.",
+  "prior_baseline": "OpenAI's Nov 24, 2026 preprint on exact Euclidean tensor asymptotic spectra; concurrent independent work by Levent Alpoge discussed in Eto (arXiv:2612.39031).",
+  "novelty": "Extends exact tensor-network spectral lower bounds to simultaneous Archimedean and 2-adic approximations.",
+  "limitations": "Kept in review queue: (1) unrefereed; (2) lean/docs/382.md explicitly states that Comparator formalizations do NOT cover the general tensor bounds, adelic comparison, monodromy, or Mumford-Tate conjecture; (3) date discrepancy across folder (Dec 11), main.tex (Dec 9), and commit (Dec 12).",
+  "problem_ids": [
+    "arithmetic-tensor-geometry"
+  ],
+  "related_results": [],
+  "provenance_family": "openai-math-family-382",
+  "aliases": [
+    "Arithmetic-tensor-geometry-December-11-2026",
+    "OpenAI Family 382"
+  ],
+  "people": [
+    "OpenAI"
+  ],
+  "affiliations": [
+    "OpenAI"
+  ],
+  "system_name": "Unnamed internal OpenAI model",
+  "system_version": "unknown",
+  "ai_roles": [
+    "framework-extension",
+    "proof-generation"
+  ],
+  "human_roles": [
+    "repository-curation"
+  ],
+  "dates": {
+    "first_disclosure": "2026-12-12",
+    "publication": "2026-12-12",
+    "last_revised": "2026-12-23",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "queue",
+    "publication": "preprint",
+    "scope": "full",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "mixed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Accessible at pinned commit 25d68c071b4859f800ddbe07a3d51f37830104d2 with thm:geometric-cost in build/main.tex; lean/docs/382.md excludes general tensor bounds from Comparator.",
+      "source_ids": [
+        "openai-atg-preprint",
+        "openai-math-repo"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Tokuhiro Eto (arXiv:2612.39031, Dec 23, 2026) compares ATG across the proofs of Alpoge and OpenAI.",
+      "source_ids": [
+        "eto-atg-analysis-2026"
+      ],
+      "relationship": "context"
+    }
+  ],
+  "caveats": [
+    "Date discrepancy recorded: directory name December-11-2026, main.tex \\date{December 9, 2026}, git commit 0a7d702 on 2026-12-12.",
+    "lean/docs/382.md explicitly excludes general tensor bounds from Lean Comparator coverage.",
+    "NOT counted in catalog discovery totals while in review queue."
+  ],
+  "history": [
+    {
+      "date": "2026-12-12",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-12-12",
+      "source_ids": [
+        "openai-atg-preprint"
+      ],
+      "reason": "Added in openai/math PR #8 (commit 0a7d702)."
+    },
+    {
+      "date": "2026-12-23",
+      "field": "independent_assessment",
+      "old_value": "unassessed",
+      "new_value": "mixed",
+      "source_ids": [
+        "eto-atg-analysis-2026"
+      ],
+      "reason": "Comparative analysis posted by Tokuhiro Eto (arXiv:2612.39031)."
+    }
+  ]
+}

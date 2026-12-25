@@ -1,0 +1,89 @@
+{
+  "id": "patternboost-hypercube-spanning-counterexample-2024",
+  "slug": "patternboost-hypercube-spanning-counterexample-2024",
+  "title": "PatternBoost Counterexample to 30-Year Hypercube Spanning Subgraph Conjecture",
+  "kind": "counterexample",
+  "domain": "mathematics",
+  "subjects": [
+    "Graph Theory",
+    "Combinatorics"
+  ],
+  "plain_summary": "Alternating classical local search with a small transformer refuted a 30-year-old conjecture on minimum-edge diameter-d spanning subgraphs of the d-cube and improved no-squares bounds.",
+  "technical_statement": "Using the PatternBoost local-search + makemore-transformer loop, constructs a counterexample to a 30-year-old conjecture on the minimum number of edges in a spanning subgraph of the d-dimensional hypercube having diameter d, and constructs a 160-edge n = 33 graph for the no-squares problem.",
+  "significance": "Shows that small, single-GPU transformers coupled with classical local search can systematically produce new extremal constructions without frontier-scale compute.",
+  "prior_baseline": "30-year-old d-cube diameter-d spanning subgraph conjecture and prior n = 33 no-squares records.",
+  "novelty": "Refutes the hypercube spanning subgraph conjecture and improves finite extremal graph bounds.",
+  "limitations": "Produces finite constructions; general asymptotic theorems still require human mathematical extraction.",
+  "problem_ids": [
+    "hypercube-diameter-spanning-subgraph"
+  ],
+  "related_results": [
+    "wagner-combinatorial-counterexamples-2021"
+  ],
+  "provenance_family": null,
+  "aliases": [
+    "PatternBoost 2024"
+  ],
+  "people": [
+    "Francois Charton",
+    "Jordan S. Ellenberg",
+    "Adam Zsolt Wagner",
+    "Geordie Williamson"
+  ],
+  "affiliations": [
+    "Meta FAIR",
+    "University of Wisconsin-Madison",
+    "University of Sydney"
+  ],
+  "system_name": "PatternBoost",
+  "system_version": "makemore-based small transformer + local search",
+  "ai_roles": [
+    "elite-construction-generation",
+    "search-seeding"
+  ],
+  "human_roles": [
+    "local-search-design",
+    "problem-selection",
+    "verification"
+  ],
+  "dates": {
+    "first_disclosure": "2024-11-01",
+    "publication": "2024-11-01",
+    "last_revised": null,
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "full",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Refutes a 30-year-old d-cube spanning subgraph conjecture and finds a 160-edge n=33 no-squares graph.",
+      "source_ids": [
+        "patternboost-arxiv-2024"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Preprint status; finite constructions without formal proof assistant scripts."
+  ],
+  "history": [
+    {
+      "date": "2024-11-01",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "patternboost-arxiv-2024"
+      ],
+      "reason": "Posted as arXiv:2411.00566."
+    }
+  ]
+}

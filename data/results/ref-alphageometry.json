@@ -1,0 +1,96 @@
+{
+  "id": "ref-alphageometry",
+  "slug": "ref-alphageometry",
+  "title": "AlphaGeometry and AlphaGeometry 2 (Olympiad Geometry Benchmarks)",
+  "kind": "system-benchmark",
+  "domain": "systems",
+  "subjects": [
+    "Geometry",
+    "Automated Reasoning"
+  ],
+  "plain_summary": "Neuro-symbolic Euclidean geometry provers trained on synthetic proofs, reaching 83% on historical IMO geometry problems (AG2). Reference benchmark only.",
+  "technical_statement": "AlphaGeometry (Nature 2024) solved 25/30 IMO-AG-30 problems without human demonstrations; AlphaGeometry 2 (arXiv:2502.03544) solved 83% of the past 25 years of IMO geometry problems and solved IMO 2024 P4 in 19 seconds post-formalization.",
+  "significance": "Demonstrates synthetic-data neuro-symbolic theorem proving at Olympiad gold-medalist level.",
+  "prior_baseline": "Wu's method solved 10/30 on IMO-AG-30; AG1 reached 53% on the broader 25-year set.",
+  "novelty": "Synthetic proof generation paired with fast symbolic deduction engines.",
+  "limitations": "Olympiad benchmark only (excluded from discovery counts); relies on formalization interface.",
+  "problem_ids": [],
+  "related_results": [
+    "ref-alphaproof"
+  ],
+  "provenance_family": "google-deepmind-olympiad",
+  "aliases": [
+    "AlphaGeometry",
+    "AlphaGeometry 2"
+  ],
+  "people": [
+    "Trieu H. Trinh",
+    "Yuri Chervonyi",
+    "Google DeepMind Team"
+  ],
+  "affiliations": [
+    "Google DeepMind",
+    "New York University"
+  ],
+  "system_name": "AlphaGeometry / AlphaGeometry 2",
+  "system_version": "AG1 (2024) / AG2 v3 (2025)",
+  "ai_roles": [
+    "auxiliary-construction-generation",
+    "symbolic-deduction"
+  ],
+  "human_roles": [
+    "symbolic-engine-design",
+    "benchmark-formalization"
+  ],
+  "dates": {
+    "first_disclosure": "2024-01-17",
+    "publication": "2024-01-17",
+    "last_revised": "2025-12-08",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "reference",
+    "publication": "published",
+    "scope": "context",
+    "formal_evidence": "author-checked",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "AlphaGeometry solved 25/30 IMO-AG-30 problems; AlphaGeometry 2 reached 83% on 25 years of IMO geometry.",
+      "source_ids": [
+        "alphageometry-nature-2024",
+        "alphageometry2-arxiv-2025"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Benchmark system only; excluded from discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2024-01-17",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "alphageometry-nature-2024"
+      ],
+      "reason": "AlphaGeometry published in Nature."
+    },
+    {
+      "date": "2025-02-05",
+      "field": "last_revised",
+      "old_value": null,
+      "new_value": "2025-12-08",
+      "source_ids": [
+        "alphageometry2-arxiv-2025"
+      ],
+      "reason": "AlphaGeometry 2 posted (v3 Dec 8, 2025)."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "openai-unit-distance-disproof-2026",
+  "slug": "openai-unit-distance-disproof-2026",
+  "title": "Disproof of Erdos's Planar Unit Distance Conjecture",
+  "kind": "counterexample",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry",
+    "Number Theory"
+  ],
+  "plain_summary": "Disproves Paul Erdos's 1946 planar unit distance conjecture by constructing planar point sets with superlinearly many unit distances for infinitely many sizes n.",
+  "technical_statement": "Theorem 1.1: There exists an absolute constant delta > 0 and infinitely many positive integers n for which nu(n) >= n^(1 + delta), where nu(n) is the maximum number of unordered unit-distance pairs among n points in R^2. This negates Erdos's 1946 conjecture that nu(n) <= n^(1 + C / log log n) for all sufficiently large n. It establishes a lower bound for infinitely many n, not for every sufficiently large n and not the exact maximum nu(n).",
+  "significance": "Resolves an 80-year-old central conjecture in discrete geometry via an unexpected algebraic number theory construction using unramified pro-3 class-field towers over cyclic cubic fields.",
+  "prior_baseline": "Erdos (1946) conjectured nu(n) <= n^(1 + C / log log n) for all sufficiently large n; the best known upper bound remains O(n^(4/3)) (Spencer-Szemeredi-Trotter 1984; Szekely 1997).",
+  "novelty": "First superlinear polynomial lower bound nu(n) >= n^(1+delta) for infinitely many n in R^2, also refuting the stronger equidistant-neighbor degree conjecture k <= n^(o(1)).",
+  "limitations": "Does not prove the bound for every sufficiently large n, does not determine the exact exponent or close the gap to O(n^(4/3)), and the original manuscript does not optimize delta explicitly.",
+  "problem_ids": [
+    "erdos-unit-distance"
+  ],
+  "related_results": [],
+  "provenance_family": null,
+  "aliases": [
+    "Planar Point Sets with Many Unit Distances",
+    "Erdos Unit Distance Disproof"
+  ],
+  "people": [
+    "OpenAI (unnamed internal contributors; external number theory reviewers acknowledged)"
+  ],
+  "affiliations": [
+    "OpenAI"
+  ],
+  "system_name": "Unnamed internal OpenAI model",
+  "system_version": "unknown",
+  "ai_roles": [
+    "autonomous-proof-generation",
+    "automated-grading-triage"
+  ],
+  "human_roles": [
+    "post-hoc-verification",
+    "external-expert-review",
+    "exposition-and-editing",
+    "independent-lean-formalization"
+  ],
+  "dates": {
+    "first_disclosure": "2026-05-19",
+    "publication": "2026-05-19",
+    "last_revised": "2026-06-26",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "full",
+    "formal_evidence": "independently-replayed",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": true,
+    "editors_pick_note": "Refutes an 80-year-old Erdos discrete geometry conjecture using class-field towers and has multiple independent community Lean 4 formalizations.",
+    "formal_replay": {
+      "commit": "LeanEval accepted submissions (June-Nov 2026)",
+      "toolchain": "Lean 4 (LeanEval)",
+      "dependencies": "Mathlib4",
+      "target_declaration": "erdos_unit_distance_conjecture_false",
+      "command": "Verified via Lean FRO LeanEval evaluation pipeline",
+      "exit_code": 0,
+      "log_summary": "Multiple independent community submissions accepted starting 2026-06-26.",
+      "scope_note": "Independent community Lean 4 formalizations of the disproof on LeanEval; not executed on this local machine.",
+      "checked_date": "2026-12-25"
+    }
+  },
+  "assertions": [
+    {
+      "claim": "Theorem 1.1 establishes nu(n) >= n^(1+delta) for an absolute constant delta > 0 and infinitely many positive integers n.",
+      "source_ids": [
+        "openai-unit-distance-pdf"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "The proof was produced autonomously by an unnamed internal model and graded before human review and editing.",
+      "source_ids": [
+        "openai-unit-distance-pdf"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "External mathematicians (Noga Alon et al.) published companion remarks and independent Lean 4 formalizations were accepted on LeanEval.",
+      "source_ids": [
+        "alon-unit-distance-remarks-2026",
+        "leaneval-unit-distance-2026"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Lower bound holds for infinitely many n, not every sufficiently large n.",
+    "Does not determine the exact maximum nu(n) or match the O(n^(4/3)) upper bound.",
+    "Original PDF names 'OpenAI' without individual human authors or specific model version."
+  ],
+  "history": [
+    {
+      "date": "2026-05-19",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "manuscript",
+      "source_ids": [
+        "openai-unit-distance-pdf"
+      ],
+      "reason": "OpenAI released unit-distance-proof.pdf."
+    },
+    {
+      "date": "2026-06-26",
+      "field": "formal_evidence",
+      "old_value": "none-reported",
+      "new_value": "independently-replayed",
+      "source_ids": [
+        "leaneval-unit-distance-2026"
+      ],
+      "reason": "First independent community Lean 4 formalization accepted on LeanEval."
+    },
+    {
+      "date": "2026-12-25",
+      "field": "editorial_location",
+      "old_value": "queue",
+      "new_value": "catalog",
+      "source_ids": [
+        "openai-unit-distance-pdf",
+        "alon-unit-distance-remarks-2026",
+        "leaneval-unit-distance-2026"
+      ],
+      "reason": "Promoted to catalog after verifying Theorem 1.1 quantifiers, AI use statement, companion remarks, and LeanEval replays."
+    }
+  ]
+}

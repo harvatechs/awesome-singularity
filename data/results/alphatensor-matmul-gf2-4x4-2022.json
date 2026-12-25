@@ -1,0 +1,110 @@
+{
+  "id": "alphatensor-matmul-gf2-4x4-2022",
+  "slug": "alphatensor-matmul-gf2-4x4-2022",
+  "title": "AlphaTensor Matrix Multiplication Schemes (4x4 over GF(2) in 47; 5x5 in 96)",
+  "kind": "algorithm",
+  "domain": "mathematics",
+  "subjects": [
+    "Algebra",
+    "Algorithms"
+  ],
+  "plain_summary": "Used deep reinforcement learning to discover a 47-multiplication 4x4 algorithm over GF(2) and a 96-multiplication 5x5 algorithm over arbitrary fields (the 5x5 bound was later beaten by symbolic flip graphs).",
+  "technical_statement": "Discovers explicit tensor decompositions achieving 47 scalar multiplications for 4x4 matrix multiplication over GF(2) (vs Strassen 49) and 96 multiplications for 5x5 over arbitrary ground fields (vs prior best 98), alongside improved schemes across >70 matrix formats.",
+  "significance": "Demonstrated that RL game-playing agents can find verifiable algebraic algorithms; also sparked classical symbolic methods (Kauers-Moosbauer flip graphs) that rapidly improved on several AlphaTensor bounds.",
+  "prior_baseline": "Strassen (1969): 49 multiplications for 4x4; prior best for 5x5 over arbitrary fields was 98.",
+  "novelty": "First improvement on 4x4 over GF(2) since Strassen (1969) and new 5x5 record at publication.",
+  "limitations": "4x4 bound of 47 holds over GF(2), not characteristic 0; the 5x5 arbitrary-field bound (96) was superseded within two months by Kauers & Moosbauer (arXiv:2212.01175) reaching 95 without deep RL.",
+  "problem_ids": [
+    "matrix-multiplication-4x4"
+  ],
+  "related_results": [
+    "alphaevolve-4x4-complex-matmul-2025"
+  ],
+  "provenance_family": "google-deepmind-alphatensor",
+  "aliases": [
+    "AlphaTensor 4x4 mod 2",
+    "AlphaTensor"
+  ],
+  "people": [
+    "Alhussein Fawzi",
+    "Matej Balog",
+    "Aja Huang",
+    "Thomas Hubert",
+    "Bernardino Romera-Paredes",
+    "David Silver",
+    "Demis Hassabis",
+    "Pushmeet Kohli"
+  ],
+  "affiliations": [
+    "DeepMind"
+  ],
+  "system_name": "AlphaTensor",
+  "system_version": "AlphaTensor (Nature 2022)",
+  "ai_roles": [
+    "reinforcement-learning-search",
+    "tensor-factorization"
+  ],
+  "human_roles": [
+    "game-formulation",
+    "training-pipeline",
+    "verification"
+  ],
+  "dates": {
+    "first_disclosure": "2022-10-05",
+    "publication": "2022-10-05",
+    "last_revised": "2022-12-02",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "special-case",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "supportive",
+    "lifecycle": "superseded",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Achieved 47 multiplications for 4x4 over GF(2) and 96 for 5x5 over arbitrary fields.",
+      "source_ids": [
+        "alphatensor-nature-2022"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Kauers & Moosbauer (Dec 2022) introduced symbolic flip graphs that lowered 5x5 to 95 multiplications without deep RL.",
+      "source_ids": [
+        "kauers-moosbauer-2022"
+      ],
+      "relationship": "context"
+    }
+  ],
+  "caveats": [
+    "47-multiplication 4x4 result applies to GF(2) only.",
+    "5x5 and (4,4,5) records were superseded by Kauers & Moosbauer (arXiv:2212.01175)."
+  ],
+  "history": [
+    {
+      "date": "2022-10-05",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "alphatensor-nature-2022"
+      ],
+      "reason": "Published in Nature."
+    },
+    {
+      "date": "2022-12-02",
+      "field": "lifecycle",
+      "old_value": "current",
+      "new_value": "superseded",
+      "source_ids": [
+        "kauers-moosbauer-2022"
+      ],
+      "reason": "5x5 bound (96) superseded by Kauers & Moosbauer symbolic flip graph (95)."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "erdos-729-factorial-divisibility-variant-2026",
+  "slug": "erdos-729-factorial-divisibility-variant-2026",
+  "title": "Erdos Problem #729: Factorial Divisibility Ignoring Small Primes",
+  "kind": "new-proof",
+  "domain": "mathematics",
+  "subjects": [
+    "Number Theory",
+    "Combinatorics"
+  ],
+  "plain_summary": "Adapts the Erdos #728 factorial divisibility proof to the #729 variant ignoring small primes, formalized in Lean 4.",
+  "technical_statement": "Establishes the Erdos #729 variant of factorial divisibility ignoring behavior at small primes, with a direct Lean 4 formalization subsequently refined to reduce Prime Number Theorem dependence.",
+  "significance": "Demonstrates rapid transfer of an AI-assisted number theory proof strategy to a sibling open problem within days.",
+  "prior_baseline": "Open entry #729 on erdosproblems.com; directly adapted from the #728 proof (Jan 4-6, 2026).",
+  "novelty": "Resolves #729 with a Lean 4 formal proof; later improved by community contributor DottedCalculator on 2026-01-12.",
+  "limitations": "Adapted directly from #728 rather than an independent conceptual breakthrough; full verbatim problem wording from erdosproblems.com/729 was not re-extracted in this pass.",
+  "problem_ids": [
+    "erdos-729"
+  ],
+  "related_results": [
+    "erdos-728-factorial-divisibility-2026"
+  ],
+  "provenance_family": "erdos-problems-ai-2026",
+  "aliases": [
+    "Erdos #729"
+  ],
+  "people": [
+    "Kevin Barreto",
+    "DottedCalculator (refinement)"
+  ],
+  "affiliations": [
+    "Independent"
+  ],
+  "system_name": "GPT-5.2 Pro + Aristotle",
+  "system_version": "GPT-5.2 Pro / Harmonic Aristotle (Jan 2026)",
+  "ai_roles": [
+    "proof-adaptation",
+    "lean-autoformalization"
+  ],
+  "human_roles": [
+    "prompting-and-operation",
+    "proof-refinement"
+  ],
+  "dates": {
+    "first_disclosure": "2026-01-08",
+    "publication": null,
+    "last_revised": "2026-01-12",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "announcement",
+    "scope": "full",
+    "formal_evidence": "author-checked",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Logged on teorth/erdosproblems AI wiki as Lean-formalized solution adapted from #728 and refined on 2026-01-12.",
+      "source_ids": [
+        "tao-erdos-ai-wiki"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Marked as adapted from #728 on the teorth/erdosproblems AI wiki.",
+    "No standalone journal paper or arXiv preprint yet."
+  ],
+  "history": [
+    {
+      "date": "2026-01-08",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-01-08",
+      "source_ids": [
+        "tao-erdos-ai-wiki"
+      ],
+      "reason": "Lean 4 proof completed Jan 8-10, 2026."
+    },
+    {
+      "date": "2026-01-12",
+      "field": "lifecycle",
+      "old_value": "current",
+      "new_value": "current",
+      "source_ids": [
+        "tao-erdos-ai-wiki"
+      ],
+      "reason": "Refined by DottedCalculator to reduce Prime Number Theorem dependence."
+    }
+  ]
+}

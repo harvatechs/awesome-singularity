@@ -1,0 +1,83 @@
+{
+  "id": "hyra-erdos-minimum-overlap-2026",
+  "slug": "hyra-erdos-minimum-overlap-2026",
+  "title": "Erdos Minimum Overlap Constant Upper Bound C_5 <= 0.380859 (Hyra)",
+  "kind": "bound",
+  "domain": "mathematics",
+  "subjects": [
+    "Combinatorics",
+    "Analysis"
+  ],
+  "plain_summary": "Lowers the upper bound on Erdos's minimum overlap constant C_5 to 0.380859, improving on SimpleTES (0.380868), TTT-Discover (0.380876), and AlphaEvolve (0.380924).",
+  "technical_statement": "Constructs explicit step functions proving C_5 <= 0.380859 in Erdos's minimum overlap problem, improving on SimpleTES's 0.380868 (arXiv:2604.19341).",
+  "significance": "Current strongest documented upper bound in this catalog for Erdos's 1955 minimum overlap problem.",
+  "prior_baseline": "SimpleTES (Apr 2026, arXiv:2604.19341): 0.380868; TTT-Discover (Jan 2026): 0.380876; AlphaEvolve (2025): 0.380924.",
+  "novelty": "Tightens C_5 upper bound by 0.000009.",
+  "limitations": "Upper bound only (lower bound remains 0.379005 by White 2022); subject to further leaderboard updates.",
+  "problem_ids": [
+    "erdos-minimum-overlap"
+  ],
+  "related_results": [
+    "alphaevolve-erdos-minimum-overlap-2025"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Erdos Minimum Overlap 0.380859"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 1.0",
+  "ai_roles": [
+    "autonomous-function-optimization"
+  ],
+  "human_roles": [
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-07-21",
+    "publication": "2026-07-21",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Lowers Erdos minimum overlap constant C_5 to 0.380859, beating SimpleTES (0.380868).",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc",
+        "simpletes-2026"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Active benchmark; certificate not independently replayed on this host."
+  ],
+  "history": [
+    {
+      "date": "2026-07-21",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-07-21",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Published in Hyra-results."
+    }
+  ]
+}

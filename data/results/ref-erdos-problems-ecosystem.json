@@ -1,0 +1,91 @@
+{
+  "id": "ref-erdos-problems-ecosystem",
+  "slug": "ref-erdos-problems-ecosystem",
+  "title": "Erdos Problems Database & AI Contributions Registry",
+  "kind": "bulk-catalog",
+  "domain": "systems",
+  "subjects": [
+    "Combinatorics",
+    "Number Theory",
+    "Formal Verification"
+  ],
+  "plain_summary": "Reference overview of erdosproblems.com and teorth/erdosproblems (1,221 problems; 587 resolved; 495 Lean solutions as of Dec 12, 2026), including the Oct 2026 governance pause following AI proof floods.",
+  "technical_statement": "Tracks 1,221 Erdos problems (587 resolved: 339 proved [260 Lean], 144 disproved [113 Lean], 104 otherwise solved [65 Lean]; 634 unresolved; 495 total Lean solutions as of 2026-12-12). In Nov 2025 Sawhney & Sellke showed ChatGPT located forgotten published solutions to 10 open-listed problems; on 2026-01-17 Tao estimated true AI success at ~1-2%; on 2026-10-06 Thomas Bloom removed solved/open labels and paused new proof claims.",
+  "significance": "Essential primary provenance hub and cautionary benchmark for separating genuine AI discoveries from forgotten-literature rediscoveries.",
+  "prior_baseline": "Pre-2024 printed and scattered lists of Paul Erdos's open problems.",
+  "novelty": "Structured YAML + Lean 4 tracking with explicit AI-contribution provenance wiki.",
+  "limitations": "Bulk database reference; individual verified solutions (e.g. #728, #729) are cataloged separately.",
+  "problem_ids": [],
+  "related_results": [
+    "erdos-728-factorial-divisibility-2026",
+    "erdos-729-factorial-divisibility-variant-2026",
+    "erdos-333-rediscovery-2025"
+  ],
+  "provenance_family": "erdos-problems-ai-2026",
+  "aliases": [
+    "erdosproblems.com",
+    "teorth/erdosproblems"
+  ],
+  "people": [
+    "Thomas Bloom",
+    "Terence Tao"
+  ],
+  "affiliations": [
+    "University of Manchester",
+    "UCLA"
+  ],
+  "system_name": "Community Database + Multiple AI Systems",
+  "system_version": "2026-12-12 snapshot",
+  "ai_roles": [
+    "literature-search",
+    "proof-generation",
+    "lean-autoformalization"
+  ],
+  "human_roles": [
+    "database-curation",
+    "novelty-verification",
+    "governance"
+  ],
+  "dates": {
+    "first_disclosure": "2025-11",
+    "publication": "2026-12-12",
+    "last_revised": "2026-12-12",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "reference",
+    "publication": "announcement",
+    "scope": "context",
+    "formal_evidence": "not-applicable",
+    "independent_assessment": "supportive",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Tracks 1,221 problems (587 resolved, 495 Lean solutions as of 2026-12-12) and documents AI contributions and rediscoveries.",
+      "source_ids": [
+        "tao-erdos-ai-wiki",
+        "erdos-willems-stats-2026",
+        "erdos-case-study-2026"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Bulk reference database; excluded from discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2026-10-06",
+      "field": "caveats",
+      "old_value": null,
+      "new_value": "erdosproblems.com paused new proof claims",
+      "source_ids": [
+        "erdos-willems-stats-2026"
+      ],
+      "reason": "Governance change following flood of AI proof submissions."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "millennium-bsd",
+  "title": "Birch and Swinnerton-Dyer Conjecture",
+  "program": "millennium-prize",
+  "official_url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+  "describers": [
+    "Andrew Wiles"
+  ],
+  "official_status": "active",
+  "official_status_wording": "Active (no official Clay prize resolution as of 2026-12-25)",
+  "prize_status": "unclaimed",
+  "prize_award_note": "No prize awarded. Clay rules require refereed publication, a two-year waiting period, and general mathematical acceptance.",
+  "authority_checked_date": "2026-12-25",
+  "official_statement_summary": "Relates the algebraic rank of the group of rational points on an elliptic curve over Q to the order of vanishing of its Hasse-Weil L-function at s = 1.",
+  "ai_contribution_summary": "No official Clay resolution. A late-2026 OpenAI rank-equality proposal (Family 386 in openai/math) is listed in secondary summaries and queued pending direct primary-artifact audit; the refined leading-coefficient formula remains open.",
+  "linked_results": [],
+  "linked_queue_ids": [
+    "openai-math",
+    "openai-bsd-2026"
+  ],
+  "source_ids": [
+    "clay-millennium-index",
+    "clay-bsd",
+    "clay-rules",
+    "mathworld-millennium-2026"
+  ],
+  "history": [
+    {
+      "date": "2000-05-24",
+      "note": "Announced by Clay Mathematics Institute as a Millennium Prize Problem.",
+      "source_ids": [
+        "clay-millennium-index"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Checked CMI listing (Active) and queued late-2026 OpenAI Family 386 proposal for primary audit.",
+      "source_ids": [
+        "clay-bsd",
+        "mathworld-millennium-2026"
+      ]
+    }
+  ]
+}

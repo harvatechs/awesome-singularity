@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Awesome Singularity"
+message: "If you use this catalog or its structured exports in research or journalism, please cite this repository and the underlying primary sources."
+type: dataset
+license: MIT
+authors:
+  - name: "Awesome Singularity Contributors"
+repository-code: "https://github.com/harvatechs/awesome-singularity"
+url: "https://github.com/harvatechs/awesome-singularity"
+abstract: "A curated atlas of AI-assisted discoveries in mathematics, algorithms and science, with primary sources, proof artifacts and a living record of independent scrutiny."
+keywords:
+  - awesome-list
+  - mathematics
+  - ai-for-science
+  - automated-reasoning
+  - theorem-proving
+  - formal-verification
+  - lean4
+  - mathematical-discovery
+  - research-database
+date-released: "2026-12-25"
+version: "0.1.0"

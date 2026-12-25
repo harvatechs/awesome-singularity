@@ -1,0 +1,716 @@
+#!/usr/bin/env python3
+"""Deterministic generator for README, collections, permanent detail pages, and exports."""
+from __future__ import annotations
+
+import argparse
+import csv
+import io
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+from scripts.validate import ROOT, load_repository, validate_collection
+
+FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
+
+
+def md_escape(text: str) -> str:
+    """Escape pipe and newline characters for safe Markdown table cells."""
+    return text.replace("|", "\\|").replace("\r\n", " ").replace("\n", " ").strip()
+
+
+def csv_safe(value: Any) -> str:
+    """Protect spreadsheet consumers from CSV formula injection."""
+    text = "" if value is None else str(value)
+    text = text.replace("\r\n", " ").replace("\n", " ")
+    if text and text[0] in FORMULA_PREFIXES:
+        return "'" + text
+    return text
+
+
+def slug_anchor(text: str) -> str:
+    """GitHub-compatible Markdown heading anchor."""
+    s = text.strip().lower()
+    s = re.sub(r"[^\w\s-]", "", s)
+    s = re.sub(r"\s+", "-", s)
+    return s
+
+
+def date_sort_key(date_str: str | None) -> tuple[int, str]:
+    """Sort first_disclosure descending, unknown dates last, without inventing Jan 1."""
+    if not date_str:
+        return (1, "")
+    return (0, date_str)
+
+
+def sort_results(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Sort by first_disclosure descending, stable id ascending for ties, unknown last."""
+    known = [r for r in results if r["dates"]["first_disclosure"]]
+    unknown = [r for r in results if not r["dates"]["first_disclosure"]]
+    # Sort by id ascending first, then stable sort by date descending
+    known.sort(key=lambda r: r["id"])
+    known.sort(key=lambda r: r["dates"]["first_disclosure"], reverse=True)
+    unknown.sort(key=lambda r: r["id"])
+    return known + unknown
+
+
+def derive_freshness(
+    results: list[dict[str, Any]],
+    problems: list[dict[str, Any]],
+    sources: list[dict[str, Any]],
+    queue: list[dict[str, Any]],
+) -> str:
+    dates = [r["dates"]["last_checked"] for r in results]
+    dates += [p["authority_checked_date"] for p in problems]
+    dates += [s["checked_date"] for s in sources]
+    dates += [q["checked_date"] for q in queue]
+    return max(dates) if dates else "unknown"
+
+
+def evidence_tag(r: dict[str, Any]) -> str:
+    ev = r["evidence"]
+    return f"`{ev['publication']}` · `{ev['scope']}` · `{ev['formal_evidence']}` · `{ev['independent_assessment']}`"
+
+
+def render_entry_page(r: dict[str, Any], sources_by_id: dict[str, dict[str, Any]]) -> str:
+    ev = r["evidence"]
+    d = r["dates"]
+    lines = [
+        f"# {r['title']}",
+        "",
+        "[Back to README](../README.md) · [Browse Index](../collections/browse-index.md) · [Timeline & Corrections](../collections/timeline-and-corrections.md)",
+        "",
+        f"- **Stable ID**: `{r['id']}`",
+        f"- **Editorial location**: `{ev['editorial_location']}`",
+        f"- **Kind / Domain**: `{r['kind']}` · `{r['domain']}` ({', '.join(r['subjects'])})",
+        f"- **Evidence**: {evidence_tag(r)} · lifecycle `{ev['lifecycle']}`",
+        f"- **Dates**: first disclosed `{d['first_disclosure'] or 'unknown'}` · publication `{d['publication'] or 'unknown'}` · last checked `{d['last_checked']}`",
+        "",
+        "## What changed",
+        "",
+        r["plain_summary"],
+        "",
+        r["significance"],
+        "",
+        "## What was known",
+        "",
+        r["prior_baseline"],
+        "",
+        "## Precise result",
+        "",
+        r["technical_statement"],
+        "",
+        f"**Novelty**: {r['novelty']}",
+        "",
+        "## What AI did",
+        "",
+        f"- **System**: {r['system_name']} (version: `{r['system_version']}`)",
+        f"- **Documented AI roles**: {', '.join(r['ai_roles'])}",
+        "",
+        "## What humans did",
+        "",
+        f"- **People**: {', '.join(r['people'])}",
+        f"- **Affiliations**: {', '.join(r['affiliations'])}",
+        f"- **Documented human roles**: {', '.join(r['human_roles'])}",
+        "",
+        "## What has been checked",
+        "",
+        f"- **Publication status**: `{ev['publication']}`",
+        f"- **Scope**: `{ev['scope']}`",
+        f"- **Formal evidence**: `{ev['formal_evidence']}`",
+        f"- **Independent assessment**: `{ev['independent_assessment']}`",
+        f"- **Lifecycle**: `{ev['lifecycle']}`",
+    ]
+
+    replay = ev.get("formal_replay")
+    if replay:
+        lines += [
+            "",
+            "### Formal verification record",
+            "",
+            f"- **Commit / Reference**: `{replay.get('commit') or 'unknown'}`",
+            f"- **Toolchain**: {replay.get('toolchain') or 'unknown'} (dependencies: {replay.get('dependencies') or 'unknown'})",
+            f"- **Target declaration**: `{replay.get('target_declaration') or 'unknown'}`",
+            f"- **Command / Pipeline**: `{replay.get('command') or 'unknown'}` (exit code `{replay.get('exit_code')}`)",
+            f"- **Scope note**: {replay['scope_note']} (checked `{replay['checked_date']}`)",
+        ]
+
+    lines += [
+        "",
+        "## What remains uncertain",
+        "",
+        r["limitations"],
+        "",
+    ]
+    if r["caveats"]:
+        for c in r["caveats"]:
+            lines.append(f"- {c}")
+        lines.append("")
+
+    lines += [
+        "## Where to inspect the evidence",
+        "",
+        "| Assertion | Relationship | Sources |",
+        "| --- | --- | --- |",
+    ]
+    used_sources: list[str] = []
+    for a in r["assertions"]:
+        links = []
+        for sid in a["source_ids"]:
+            if sid not in used_sources:
+                used_sources.append(sid)
+            src = sources_by_id[sid]
+            links.append(f"[{md_escape(src['title'])}]({src['url']})")
+        lines.append(f"| {md_escape(a['claim'])} | `{a['relationship']}` | {'; '.join(links)} |")
+
+    lines += [
+        "",
+        "### Source locators",
+        "",
+    ]
+    for sid in used_sources:
+        src = sources_by_id[sid]
+        meta_bits = [f"`{src['type']}`", f"`{src['independence']}`", f"checked `{src['checked_date']}`"]
+        if src.get("doi"):
+            meta_bits.append(f"DOI `{src['doi']}`")
+        if src.get("arxiv_id"):
+            meta_bits.append(f"arXiv `{src['arxiv_id']}`")
+        if src.get("version_or_commit"):
+            meta_bits.append(f"rev `{src['version_or_commit']}`")
+        lines.append(
+            f"- **[{src['title']}]({src['url']})** — {src['author_or_org']} ({', '.join(meta_bits)}). Locator: {src['locator']}."
+        )
+
+    if r["related_results"]:
+        lines += ["", "### Related entries", ""]
+        for rel in sorted(r["related_results"]):
+            lines.append(f"- [`{rel}`]({rel}.md)")
+
+    lines += [
+        "",
+        "## Dated revision history",
+        "",
+        "| Date | Field | Change | Reason |",
+        "| --- | --- | --- | --- |",
+    ]
+    for h in r["history"]:
+        old = h["old_value"] if h["old_value"] is not None else "—"
+        lines.append(f"| `{h['date']}` | `{h['field']}` | `{md_escape(old)}` -> `{md_escape(h['new_value'])}` | {md_escape(h['reason'])} |")
+
+    return "\n".join(lines) + "\n"
+
+
+def render_readme(
+    results: list[dict[str, Any]],
+    problems: list[dict[str, Any]],
+    sources_by_id: dict[str, dict[str, Any]],
+    queue: list[dict[str, Any]],
+    freshness: str,
+) -> str:
+    catalog = sort_results([r for r in results if r["evidence"]["editorial_location"] == "catalog"])
+    picks = [r for r in catalog if r["evidence"]["editors_pick"]]
+    queue_items = sort_results([r for r in results if r["evidence"]["editorial_location"] == "queue"])
+    archived = sort_results([r for r in results if r["evidence"]["editorial_location"] == "archive"])
+    refs = sort_results([r for r in results if r["evidence"]["editorial_location"] == "reference"])
+
+    math_count = sum(1 for r in catalog if r["domain"] == "mathematics")
+    algo_count = sum(1 for r in catalog if r["domain"] == "algorithms")
+    sci_count = sum(1 for r in catalog if r["domain"] == "science")
+
+    lines = [
+        "# Awesome Singularity",
+        "",
+        "What has AI helped us discover, and how do we know?",
+        "",
+        "A curated atlas of AI-assisted discoveries in mathematics, algorithms and science, with primary sources, proof artifacts and a living record of independent scrutiny. Here, *Singularity* names the study of accelerating discovery — not a claim that superintelligence has arrived, and distinct from a mathematical singularity in a differential equation.",
+        "",
+        f"**Catalog snapshot** (latest source check `{freshness}`): **{len(catalog)}** distinct cataloged contributions (**{math_count}** mathematics, **{algo_count}** dedicated algorithms/computation, **{sci_count}** scientific discovery) · **{len(queue)}** leads in review queue · **{len(refs)}** reference systems/benchmarks · **{len(archived)}** archived cautionary records. Queue, reference, and archived entries are never counted as discoveries.",
+        "",
+        "## Navigation",
+        "",
+        "- [Editor's Picks](collections/editors-picks.md) · [Millennium Prize Tracker](collections/millennium-prize-tracker.md) · [Browse by Year, Field, System & Evidence](collections/browse-index.md)",
+        "- [Conjectures & Counterexamples](collections/conjectures-and-counterexamples.md) · [Bounds & Constructions](collections/bounds-and-constructions.md) · [Proofs & Formalization](collections/proofs-and-formalization.md)",
+        "- [Mathematics by Subject](collections/mathematics-by-subject.md) · [Algorithms & Computation](collections/algorithms-and-computation.md) · [Scientific Discovery](collections/scientific-discovery.md)",
+        "- [Research Systems & Benchmarks](collections/systems-and-benchmarks.md) · [Timeline & Corrections](collections/timeline-and-corrections.md) · [Coverage Report](collections/coverage-report.md)",
+        "- [Methodology](docs/methodology.md) · [Glossary](docs/glossary.md) · [Research Log](docs/research-log.md) · [Contributing](CONTRIBUTING.md)",
+        "",
+        "## Evidence legend",
+        "",
+        "Each entry reports five independent dimensions instead of a single solved flag: **Publication** (`announcement`, `manuscript`, `preprint`, `accepted`, `published`), **Scope** (`full`, `partial`, `special-case`, `conditional`), **Formal evidence** (`none-reported`, `artifact-linked`, `author-checked`, `independently-replayed`, `not-applicable`), **Independent assessment** (`unassessed`, `supportive`, `mixed`, `challenged`, `refuted`), and **Lifecycle** (`current`, `corrected`, `superseded`, `withdrawn`).",
+        "",
+        "## Editor's picks",
+        "",
+    ]
+    for r in picks:
+        primary_sid = r["assertions"][0]["source_ids"][0]
+        src = sources_by_id[primary_sid]
+        lines.append(
+            f"- **[{r['title']}](entries/{r['slug']}.md)** (`{r['subjects'][0]}`, {r['dates']['first_disclosure']}) — {r['evidence']['editors_pick_note']} [{src['title']}]({src['url']})"
+        )
+
+    lines += [
+        "",
+        "## Millennium Prize tracker (summary)",
+        "",
+        "Official status and prize awards are tracked separately from author announcements and require explicit Clay Mathematics Institute confirmation. See the [full seven-problem tracker](collections/millennium-prize-tracker.md).",
+        "",
+        "| Problem | Official Clay Status | Prize Status | AI Review Status |",
+        "| --- | --- | --- | --- |",
+    ]
+    for p in sorted(problems, key=lambda x: x["title"]):
+        ai_short = "No qualifying AI contribution" if "No qualifying AI contribution" in p["ai_contribution_summary"] else "Proposal(s) in review queue"
+        lines.append(
+            f"| [{md_escape(p['title'])}]({p['official_url']}) | `{p['official_status']}` | `{p['prize_status']}` | {ai_short} |"
+        )
+
+    lines += [
+        "",
+        "## Highlighted items in review queue",
+        "",
+        "These high-profile claims are visibly tracked with primary sources and critiques, and are **excluded** from catalog discovery counts until independent scrutiny resolves open blockers.",
+        "",
+    ]
+    for r in queue_items:
+        primary_sid = r["assertions"][0]["source_ids"][0]
+        src = sources_by_id[primary_sid]
+        lines.append(
+            f"- **[{r['title']}](entries/{r['slug']}.md)** ({', '.join(r['subjects'])}) — {r['plain_summary']} [Primary source]({src['url']})"
+        )
+
+    lines += [
+        "",
+        "## Research queue backlog",
+        "",
+        f"{len(queue)} leads awaiting further primary audit or independent verification (excluded from discovery counts).",
+        "",
+    ]
+    for q in queue:
+        detail = f" ([review page](entries/{q['related_result_id']}.md))" if q.get("related_result_id") else ""
+        lines.append(f"- [{q['title']}]({q['url']}){detail} — {q['next']}")
+
+    lines += [
+        "",
+        "## Reproducible build and exports",
+        "",
+        "All Markdown views and machine-readable exports ([JSON](exports/catalog.json), [CSV](exports/catalog.csv), [BibTeX](exports/catalog.bib)) are deterministically generated from `data/`. Run:",
+        "",
+        "```bash",
+        "python3 scripts/build.py",
+        "python3 scripts/build.py --check",
+        "python3 -m unittest discover -s tests -v",
+        "```",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def render_millennium_tracker(problems: list[dict[str, Any]], sources_by_id: dict[str, dict[str, Any]]) -> str:
+    lines = [
+        "# Millennium Prize Problems Tracker",
+        "",
+        "[Back to README](../README.md) · [Methodology](../docs/methodology.md)",
+        "",
+        "Official rules (Clay Mathematics Institute, revised 2018-09-26): CMI does not accept direct submissions. A proposed solution must be published in a refereed Qualifying Outlet, survive at least **two years** of scrutiny, achieve **general acceptance in the global mathematics community**, and pass a CMI advisory committee. Official problem status and prize decisions are recorded independently from author announcements.",
+        "",
+        "| Problem | Describer | Clay Status | Prize Status |",
+        "| --- | --- | --- | --- |",
+    ]
+    for p in sorted(problems, key=lambda x: x["title"]):
+        lines.append(
+            f"| [{md_escape(p['title'])}](#{slug_anchor(p['title'])}) | {md_escape(', '.join(p['describers']))} | `{p['official_status']}` | `{p['prize_status']}` |"
+        )
+    lines.append("")
+    for p in sorted(problems, key=lambda x: x["title"]):
+        lines += [
+            f"## {p['title']}",
+            "",
+            f"- **Official Clay page**: [{p['official_url']}]({p['official_url']}) (checked `{p['authority_checked_date']}`)",
+            f"- **Official status wording**: {p['official_status_wording']}",
+            f"- **Prize status**: `{p['prize_status']}` — {p['prize_award_note']}",
+            f"- **Official statement summary**: {p['official_statement_summary']}",
+            f"- **AI-assisted review status**: {p['ai_contribution_summary']}",
+        ]
+        if p["linked_results"]:
+            links = ", ".join(f"[`{rid}`](../entries/{rid}.md)" for rid in p["linked_results"])
+            lines.append(f"- **Linked review/catalog records**: {links}")
+        lines.append("- **Dated history**:")
+        for h in p["history"]:
+            lines.append(f"  - `{h['date']}` — {h['note']}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def render_collection_table(title: str, intro: str, items: list[dict[str, Any]], sources_by_id: dict[str, dict[str, Any]]) -> str:
+    lines = [
+        f"# {title}",
+        "",
+        "[Back to README](../README.md) · [Browse Index](browse-index.md)",
+        "",
+        intro,
+        "",
+        f"**Entries**: {len(items)}",
+        "",
+        "| Entry | Date | Subjects | Evidence |",
+        "| --- | --- | --- | --- |",
+    ]
+    for r in items:
+        d = r["dates"]["first_disclosure"] or "unknown"
+        lines.append(
+            f"| [{md_escape(r['title'])}](../entries/{r['slug']}.md) | `{d}` | {md_escape(', '.join(r['subjects']))} | {evidence_tag(r)} |"
+        )
+    return "\n".join(lines) + "\n"
+
+
+def render_math_by_subject(catalog: list[dict[str, Any]]) -> str:
+    math_items = [r for r in catalog if r["domain"] == "mathematics"]
+    by_sub: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for r in math_items:
+        for s in r["subjects"]:
+            by_sub[s].append(r)
+    lines = [
+        "# Mathematics by Subject",
+        "",
+        "[Back to README](../README.md) · [Browse Index](browse-index.md)",
+        "",
+        f"Cataloged mathematical contributions ({len(math_items)} distinct entries) grouped by subject. Only populated subjects are rendered.",
+        "",
+    ]
+    for sub in sorted(by_sub.keys()):
+        lines.append(f"## {sub}")
+        lines.append("")
+        for r in sort_results(by_sub[sub]):
+            d = r["dates"]["first_disclosure"] or "unknown"
+            lines.append(f"- **[{r['title']}](../entries/{r['slug']}.md)** (`{d}`, `{r['kind']}`) — {r['plain_summary']}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def render_timeline_and_corrections(results: list[dict[str, Any]]) -> str:
+    events: list[tuple[str, str, str, str]] = []
+    for r in results:
+        for h in r["history"]:
+            events.append((h["date"], r["slug"], r["title"], f"`{h['field']}` -> `{h['new_value']}`: {h['reason']}"))
+    events.sort(key=lambda x: (x[0], x[1]), reverse=True)
+
+    challenged_or_superseded = sort_results([
+        r for r in results
+        if r["evidence"]["independent_assessment"] in {"challenged", "refuted", "mixed"}
+        or r["evidence"]["lifecycle"] in {"superseded", "corrected", "withdrawn"}
+        or r["evidence"]["editorial_location"] == "archive"
+    ])
+
+    lines = [
+        "# Timeline, Disputes and Corrections",
+        "",
+        "[Back to README](../README.md) · [Coverage Report](coverage-report.md)",
+        "",
+        "Living record of public disclosures, independent critiques, superseded bounds, cautionary rediscoveries, and status changes.",
+        "",
+        "## Disputed, challenged, superseded, or archived records",
+        "",
+        "| Record | Location | Assessment / Lifecycle | Note |",
+        "| --- | --- | --- | --- |",
+    ]
+    for r in challenged_or_superseded:
+        ev = r["evidence"]
+        lines.append(
+            f"| [{md_escape(r['title'])}](../entries/{r['slug']}.md) | `{ev['editorial_location']}` | `{ev['independent_assessment']}` / `{ev['lifecycle']}` | {md_escape(r['caveats'][0] if r['caveats'] else r['limitations'])} |"
+        )
+
+    lines += [
+        "",
+        "## Chronological event log",
+        "",
+        "| Date | Entry | Event |",
+        "| --- | --- | --- |",
+    ]
+    for date_s, slug, title, desc in events:
+        lines.append(f"| `{date_s}` | [{md_escape(title)}](../entries/{slug}.md) | {md_escape(desc)} |")
+    return "\n".join(lines) + "\n"
+
+
+def render_browse_index(catalog: list[dict[str, Any]]) -> str:
+    by_year: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_system: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_inst: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_role: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_formal: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for r in catalog:
+        yr = (r["dates"]["first_disclosure"] or "unknown")[:4]
+        by_year[yr].append(r)
+        by_system[r["system_name"]].append(r)
+        for a in r["affiliations"]:
+            by_inst[a].append(r)
+        for role in r["ai_roles"]:
+            by_role[role].append(r)
+        by_formal[r["evidence"]["formal_evidence"]].append(r)
+
+    lines = [
+        "# Browse Catalog Index",
+        "",
+        "[Back to README](../README.md) · [Coverage Report](coverage-report.md)",
+        "",
+        f"Faceted index of all **{len(catalog)}** distinct cataloged contributions (excluding queue, archive, and reference entries).",
+        "",
+        "## By first disclosure year",
+        "",
+    ]
+    for yr in sorted(by_year.keys(), reverse=True):
+        links = ", ".join(f"[{r['title']}](../entries/{r['slug']}.md)" for r in sort_results(by_year[yr]))
+        lines.append(f"- **{yr}** ({len(by_year[yr])}): {links}")
+
+    lines += ["", "## By AI system", ""]
+    for sys_name in sorted(by_system.keys()):
+        links = ", ".join(f"[{r['title']}](../entries/{r['slug']}.md)" for r in sort_results(by_system[sys_name]))
+        lines.append(f"- **{sys_name}** ({len(by_system[sys_name])}): {links}")
+
+    lines += ["", "## By institution", ""]
+    for inst in sorted(by_inst.keys()):
+        links = ", ".join(f"[{r['title']}](../entries/{r['slug']}.md)" for r in sort_results(by_inst[inst]))
+        lines.append(f"- **{inst}** ({len(by_inst[inst])}): {links}")
+
+    lines += ["", "## By documented AI role", ""]
+    for role in sorted(by_role.keys()):
+        lines.append(f"- **`{role}`** ({len(by_role[role])}): " + ", ".join(f"[`{r['id']}`](../entries/{r['slug']}.md)" for r in sort_results(by_role[role])))
+
+    lines += ["", "## By formal evidence level", ""]
+    for fe in sorted(by_formal.keys()):
+        lines.append(f"- **`{fe}`** ({len(by_formal[fe])}): " + ", ".join(f"[{r['title']}](../entries/{r['slug']}.md)" for r in sort_results(by_formal[fe])))
+
+    return "\n".join(lines) + "\n"
+
+
+def render_coverage_report(
+    results: list[dict[str, Any]],
+    problems: list[dict[str, Any]],
+    sources: list[dict[str, Any]],
+    queue: list[dict[str, Any]],
+    freshness: str,
+) -> str:
+    by_loc: dict[str, int] = defaultdict(int)
+    by_dom: dict[str, int] = defaultdict(int)
+    by_sub: dict[str, int] = defaultdict(int)
+    for r in results:
+        loc = r["evidence"]["editorial_location"]
+        by_loc[loc] += 1
+        if loc == "catalog":
+            by_dom[r["domain"]] += 1
+            for s in r["subjects"]:
+                by_sub[s] += 1
+
+    lines = [
+        "# Coverage Report & Search Boundaries",
+        "",
+        "[Back to README](../README.md) · [Research Log](../docs/research-log.md)",
+        "",
+        f"Latest recorded source check: `{freshness}` (UTC). This catalog is a curated, primary-source-verified sample and **does not imply exhaustive coverage** of all AI-assisted research.",
+        "",
+        "## Exact counts by editorial location",
+        "",
+        "| Editorial Location | Count | Included in Discovery Totals? |",
+        "| --- | --- | --- |",
+        f"| `catalog` | {by_loc['catalog']} | Yes |",
+        f"| `queue` (review backlog) | {len(queue)} ({by_loc['queue']} with full review pages) | No |",
+        f"| `reference` (systems & benchmarks) | {by_loc['reference']} | No |",
+        f"| `archive` (rediscoveries / withdrawn) | {by_loc['archive']} | No |",
+        f"| Authority problem records | {len(problems)} | Separate tracker |",
+        f"| Registered primary & scrutiny sources | {len(sources)} | Source registry |",
+        "",
+        "## Catalog counts by domain",
+        "",
+    ]
+    for dom in sorted(by_dom.keys()):
+        lines.append(f"- **`{dom}`**: {by_dom[dom]}")
+
+    lines += ["", "## Catalog counts by subject", ""]
+    for sub in sorted(by_sub.keys()):
+        lines.append(f"- **{sub}**: {by_sub[sub]}")
+
+    lines += [
+        "",
+        "## Known search boundaries and backlog",
+        "",
+        "- **Bulk repositories**: `openai/math` (pinned commit `25d68c0`, 756 manuscripts / 381 families) has been inventoried at the collection level, with Family 382 (Arithmetic Tensor Geometry) inspected directly; remaining 380 families are queued for per-claim triage rather than bulk-imported.",
+        "- **Direct HTTP limitations**: Automated browsing of `claymath.org` returned access denial on `2026-12-25`; Clay status wording was corroborated from live search snippets of official Clay pages and Wolfram MathWorld's December 2026 summary.",
+        "- **Late-2026 Millennium proposals**: Secondary summaries mention late-2026 proposals for BSD (OpenAI Family 386), Riemann Hypothesis (Alpoge / Claude), and Yang-Mills Wightman axioms (OpenAI); all remain in `data/queue/leads.json` until primary manuscripts and independent Lean replays are audited directly.",
+        "- **Local formal replay**: No untrusted external Lean or Python proof artifacts were executed on this host; `independently-replayed` is applied only where published or community-audited independent verification pipelines (LeanEval, teorth/equational_theories CI, teorth/erdosproblems, IJCAR DRAT) are explicitly documented.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def render_csv(catalog: list[dict[str, Any]]) -> str:
+    buf = io.StringIO()
+    writer = csv.writer(buf, lineterminator="\n")
+    writer.writerow([
+        "id", "title", "domain", "kind", "subjects", "first_disclosure",
+        "publication_date", "editorial_location", "publication_status",
+        "scope", "formal_evidence", "independent_assessment", "lifecycle",
+        "system_name", "affiliations", "last_checked"
+    ])
+    for r in catalog:
+        ev = r["evidence"]
+        d = r["dates"]
+        writer.writerow([
+            csv_safe(r["id"]),
+            csv_safe(r["title"]),
+            csv_safe(r["domain"]),
+            csv_safe(r["kind"]),
+            csv_safe("; ".join(r["subjects"])),
+            csv_safe(d["first_disclosure"] or ""),
+            csv_safe(d["publication"] or ""),
+            csv_safe(ev["editorial_location"]),
+            csv_safe(ev["publication"]),
+            csv_safe(ev["scope"]),
+            csv_safe(ev["formal_evidence"]),
+            csv_safe(ev["independent_assessment"]),
+            csv_safe(ev["lifecycle"]),
+            csv_safe(r["system_name"]),
+            csv_safe("; ".join(r["affiliations"])),
+            csv_safe(d["last_checked"]),
+        ])
+    return buf.getvalue()
+
+
+def render_bibtex(catalog: list[dict[str, Any]], sources_by_id: dict[str, dict[str, Any]]) -> str:
+    entries = []
+    for r in catalog:
+        primary_sid = r["assertions"][0]["source_ids"][0]
+        src = sources_by_id[primary_sid]
+        year = (r["dates"]["publication"] or r["dates"]["first_disclosure"] or "unknown")[:4]
+        key = r["id"].replace("-", "_")
+        authors = " and ".join(r["people"])
+        lines = [
+            f"@misc{{{key},",
+            f"  title = {{{r['title']}}},",
+            f"  author = {{{authors}}},",
+            f"  year = {{{year}}},",
+            f"  url = {{{src['url']}}},",
+        ]
+        if src.get("doi"):
+            lines.append(f"  doi = {{{src['doi']}}},")
+        if src.get("arxiv_id"):
+            lines.append(f"  eprint = {{{src['arxiv_id']}}},")
+            lines.append("  archivePrefix = {arXiv},")
+        lines.append(f"  note = {{Awesome Singularity ID: {r['id']}; checked {r['dates']['last_checked']}}}")
+        lines.append("}")
+        entries.append("\n".join(lines))
+    return "\n\n".join(entries) + "\n"
+
+
+def build_outputs(root: Path = ROOT) -> dict[Path, bytes]:
+    results, problems, sources, queue = load_repository(root)
+    validate_collection(results, problems, sources, queue)
+    sources_by_id = {s["id"]: s for s in sources}
+    freshness = derive_freshness(results, problems, sources, queue)
+
+    catalog = sort_results([r for r in results if r["evidence"]["editorial_location"] == "catalog"])
+    picks = [r for r in catalog if r["evidence"]["editors_pick"]]
+    conjectures = [r for r in catalog if r["kind"] in {"conjecture", "counterexample"} or any(pid.startswith("erdos-") for pid in r["problem_ids"])]
+    bounds = [r for r in catalog if r["kind"] in {"bound", "construction"}]
+    proofs = [r for r in catalog if r["kind"] in {"new-theorem", "new-proof", "formalization"} or r["evidence"]["formal_evidence"] in {"artifact-linked", "author-checked", "independently-replayed"}]
+    algos = [r for r in catalog if r["domain"] == "algorithms" or r["kind"] == "algorithm" or "Algorithms" in r["subjects"]]
+    science = [r for r in catalog if r["domain"] == "science"]
+    refs = sort_results([r for r in results if r["evidence"]["editorial_location"] == "reference"])
+
+    outputs: dict[Path, bytes] = {}
+    outputs[root / "README.md"] = render_readme(results, problems, sources_by_id, queue, freshness).encode("utf-8")
+    outputs[root / "collections/editors-picks.md"] = render_collection_table(
+        "Editor's Picks",
+        "Diverse, exceptionally well-sourced AI-assisted discoveries with clear provenance and independent scrutiny.",
+        picks, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/millennium-prize-tracker.md"] = render_millennium_tracker(problems, sources_by_id).encode("utf-8")
+    outputs[root / "collections/conjectures-and-counterexamples.md"] = render_collection_table(
+        "Conjectures and Counterexamples",
+        "Cataloged refutations, conjectures, and Erdos problem resolutions with explicit scope and remaining gaps.",
+        conjectures, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/bounds-and-constructions.md"] = render_collection_table(
+        "Bounds and Constructions",
+        "Improved mathematical bounds and explicit finite or asymptotic constructions with comparable prior baselines.",
+        bounds, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/proofs-and-formalization.md"] = render_collection_table(
+        "Proofs and Formalization",
+        "Theorems, new proofs, and formalizations with explicit separation between artifact links, author checks, and independent replays.",
+        proofs, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/mathematics-by-subject.md"] = render_math_by_subject(catalog).encode("utf-8")
+    outputs[root / "collections/algorithms-and-computation.md"] = render_collection_table(
+        "Algorithms and Computation",
+        "Algorithmic discoveries and certified computational tools with comparable cost models and evidence of correctness.",
+        algos, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/scientific-discovery.md"] = render_collection_table(
+        "Scientific Discovery",
+        "Secondary coverage of biology, chemistry, materials, and physics separating computational predictions from wet-lab experimental validation.",
+        science, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/systems-and-benchmarks.md"] = render_collection_table(
+        "Research Systems and Benchmarks",
+        "Reference catalog of research systems, Olympiad benchmarks, and bulk databases. Excluded from discovery counts.",
+        refs, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/timeline-and-corrections.md"] = render_timeline_and_corrections(results).encode("utf-8")
+    outputs[root / "collections/browse-index.md"] = render_browse_index(catalog).encode("utf-8")
+    outputs[root / "collections/coverage-report.md"] = render_coverage_report(results, problems, sources, queue, freshness).encode("utf-8")
+
+    for r in sort_results(results):
+        outputs[root / f"entries/{r['slug']}.md"] = render_entry_page(r, sources_by_id).encode("utf-8")
+
+    # Machine-readable exports
+    outputs[root / "exports/catalog.json"] = (json.dumps(catalog, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    outputs[root / "exports/problems.json"] = (json.dumps(sorted(problems, key=lambda p: p["id"]), indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    outputs[root / "exports/catalog.csv"] = render_csv(catalog).encode("utf-8")
+    outputs[root / "exports/catalog.bib"] = render_bibtex(catalog, sources_by_id).encode("utf-8")
+
+    return outputs
+
+
+def run(root: Path = ROOT, check: bool = False) -> int:
+    outputs = build_outputs(root)
+    if check:
+        stale = []
+        for path, expected in sorted(outputs.items()):
+            if not path.exists() or path.read_bytes() != expected:
+                stale.append(str(path.relative_to(root)))
+        # Check for orphaned generated entry pages
+        entries_dir = root / "entries"
+        if entries_dir.exists():
+            expected_entries = {p for p in outputs if p.parent == entries_dir}
+            for actual in sorted(entries_dir.glob("*.md")):
+                if actual not in expected_entries:
+                    stale.append(f"ORPHAN:{actual.relative_to(root)}")
+        if stale:
+            print("STALE OR MISSING GENERATED FILES:", file=sys.stderr)
+            for s in stale:
+                print(f"  - {s}", file=sys.stderr)
+            return 1
+        print(f"Freshness check passed ({len(outputs)} generated files up to date).")
+        return 0
+
+    for path, content in sorted(outputs.items()):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(content)
+    # Remove any orphaned entry pages
+    entries_dir = root / "entries"
+    expected_entries = {p for p in outputs if p.parent == entries_dir}
+    for actual in sorted(entries_dir.glob("*.md")):
+        if actual not in expected_entries:
+            actual.unlink()
+    print(f"Generated {len(outputs)} deterministic files.")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Generate Awesome Singularity views and exports.")
+    parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--check", action="store_true", help="Non-writing freshness check")
+    args = parser.parse_args()
+    return run(args.root, args.check)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

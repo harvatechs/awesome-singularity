@@ -1,0 +1,84 @@
+{
+  "id": "hyra-petty-equilateral-dim5-2026",
+  "slug": "hyra-petty-equilateral-dim5-2026",
+  "title": "Petty's Equilateral-Set Conjecture Settled in Dimension 5",
+  "kind": "new-theorem",
+  "domain": "mathematics",
+  "subjects": [
+    "Discrete Geometry",
+    "Convex Geometry"
+  ],
+  "plain_summary": "Extends the resolution of Petty's equilateral-set conjecture in normed spaces from dimension 4 to dimension 5.",
+  "technical_statement": "Settles Petty's equilateral-set conjecture in five-dimensional real normed spaces (d = 5), extending Makeev's 2005 resolution for d <= 4.",
+  "significance": "Advances a classical problem in finite-dimensional Banach space geometry that had stood at dimension 4 for over two decades.",
+  "prior_baseline": "V. V. Makeev (2005, Zap. Nauchn. Sem. POMI 329:88-91; J. Math. Sci. 2007) settled Petty's conjecture up to dimension 4.",
+  "novelty": "First claimed resolution of the d = 5 case.",
+  "limitations": "Dimension-specific (d = 5; higher dimensions remain open); unrefereed first-party manuscript in Hyra-results.",
+  "problem_ids": [
+    "petty-equilateral-conjecture"
+  ],
+  "related_results": [
+    "ref-hyra-benchmark-suite"
+  ],
+  "provenance_family": "tencent-hunyuan-hyra",
+  "aliases": [
+    "Hyra Petty Conjecture dim 5"
+  ],
+  "people": [
+    "Hyra Team"
+  ],
+  "affiliations": [
+    "Tencent Hunyuan"
+  ],
+  "system_name": "Hyra",
+  "system_version": "Hyra 2.0",
+  "ai_roles": [
+    "autonomous-proof-search"
+  ],
+  "human_roles": [
+    "agent-framework-design",
+    "artifact-release"
+  ],
+  "dates": {
+    "first_disclosure": "2026-11-02",
+    "publication": "2026-11-02",
+    "last_revised": "2026-12-01",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "manuscript",
+    "scope": "special-case",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Hyra 2.0 release includes a manuscript settling Petty's equilateral-set conjecture in dimension 5, building on Makeev (2005) for dim <= 4.",
+      "source_ids": [
+        "hyra-results-repo",
+        "hyra-results-doc"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Special case (dimension 5 only); higher dimensions remain open.",
+    "First-party manuscript awaiting independent peer review."
+  ],
+  "history": [
+    {
+      "date": "2026-11-02",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-11-02",
+      "source_ids": [
+        "hyra-results-repo"
+      ],
+      "reason": "Released with Hyra 2.0 in Tencent-Hunyuan/Hyra-results."
+    }
+  ]
+}

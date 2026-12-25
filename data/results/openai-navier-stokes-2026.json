@@ -1,0 +1,124 @@
+{
+  "id": "openai-navier-stokes-2026",
+  "slug": "openai-navier-stokes-2026",
+  "title": "OpenAI Forced 3D Navier-Stokes Finite-Time Blowup Claim (Alternatives C & D)",
+  "kind": "new-theorem",
+  "domain": "mathematics",
+  "subjects": [
+    "PDEs",
+    "Analysis"
+  ],
+  "plain_summary": "OpenAI reports finite-time blowup for the forced 3D incompressible Navier-Stokes equations (Clay alternatives C and D) with a Lean 4 artifact; kept in review pending refereeing and resolution of documented NL-to-Lean mismatches.",
+  "technical_statement": "Theorem 1.1 & Corollary 10.6 (unrefereed): For every viscosity nu > 0, asserts smooth velocity/pressure (u, p) on R^3 x [0, 1) (and T^3) with zero initial velocity u(., 0) = 0 and smooth compactly supported external force f in C_c^inf(R^3 x (0, inf)), uniformly bounded kinetic energy sup_{t<1} ||u(t)||_{L^2} < inf, and finite-time blowup limsup_{t->1} ||u(t)||_{L^inf} = inf, asserting Clay alternatives (C) and (D). Does NOT address unforced alternatives (A) or (B).",
+  "significance": "High-profile test of large-scale multi-agent proof generation and autoformalization on a Millennium Prize problem, currently under intense independent mathematical scrutiny.",
+  "prior_baseline": "Clay Millennium Navier-Stokes Problem (Fefferman 2000); Leray (1934); Caffarelli-Kohn-Nirenberg (1982); Albritton-Brue-Colombo (2022) singular-force nonuniqueness.",
+  "novelty": "Claims first smooth compactly supported forced 3D Navier-Stokes blowup; unrefereed.",
+  "limitations": "Kept in review queue: (1) unrefereed; (2) addresses forced (C)/(D) only, leaving unforced (A)/(B) open; (3) Bastounis, Circelli, and Hansen (arXiv:2610.08144) documented semantic mismatches between NL PDF (Lemma 8.6, Lemma 10.5 eq. 10.19) and Lean commit f9e8bc5; (4) Clay has NOT declared the problem solved; (5) priority/provenance dispute active.",
+  "problem_ids": [
+    "millennium-navier-stokes"
+  ],
+  "related_results": [
+    "pinn-unstable-fluid-singularities-2025"
+  ],
+  "provenance_family": "openai-millennium-2026",
+  "aliases": [
+    "OpenAI Navier-Stokes 2026"
+  ],
+  "people": [
+    "OpenAI"
+  ],
+  "affiliations": [
+    "OpenAI"
+  ],
+  "system_name": "Unnamed internal OpenAI multi-agent system + GPT-6 Astra (Lean)",
+  "system_version": "Internal model (training started 2026-08-28) + GPT-6 Astra",
+  "ai_roles": [
+    "multi-agent-proof-search",
+    "lean-autoformalization"
+  ],
+  "human_roles": [
+    "problem-configuration",
+    "cross-group-coordination",
+    "provenance-investigation"
+  ],
+  "dates": {
+    "first_disclosure": "2026-09-08",
+    "publication": "2026-09-08",
+    "last_revised": "2026-10-06",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "queue",
+    "publication": "manuscript",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "challenged",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Asserts finite-time blowup for forced 3D Navier-Stokes on R^3 and T^3 (Clay alternatives C and D) with a Lean 4 repository at commit f9e8bc5.",
+      "source_ids": [
+        "openai-navier-stokes-blog",
+        "openai-navier-stokes-pdf",
+        "openai-navier-stokes-lean"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Bastounis, Circelli, and Hansen (arXiv:2610.08144) document semantic mismatches between the 166-page NL PDF and Lean commit f9e8bc5 (e.g., Lemma 8.6 m+4 vs m+5 derivatives and Lemma 10.5 eq. 10.19).",
+      "source_ids": [
+        "bastounis-navier-stokes-critique-2026"
+      ],
+      "relationship": "challenges"
+    },
+    {
+      "claim": "Clay Mathematics Institute (Sept 11 and Dec 23, 2026) reiterates unhurried review; MathAtlas lists status as 'Claimed, not refereed'.",
+      "source_ids": [
+        "clay-navier-stokes-news-2026",
+        "mathatlas-navier-stokes-2026"
+      ],
+      "relationship": "context"
+    }
+  ],
+  "caveats": [
+    "NOT counted in catalog discovery totals while in review queue.",
+    "Clay prize status is NOT inferred; OpenAI stated it does not intend to claim the prize.",
+    "Unforced alternatives (A) and (B) remain open."
+  ],
+  "history": [
+    {
+      "date": "2026-09-08",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-09-08",
+      "source_ids": [
+        "openai-navier-stokes-blog",
+        "openai-navier-stokes-pdf"
+      ],
+      "reason": "OpenAI published announcement, 166-page PDF, and Lean repo."
+    },
+    {
+      "date": "2026-09-11",
+      "field": "independent_assessment",
+      "old_value": "unassessed",
+      "new_value": "mixed",
+      "source_ids": [
+        "clay-navier-stokes-news-2026"
+      ],
+      "reason": "Clay posted official notice emphasizing deliberate review."
+    },
+    {
+      "date": "2026-10-06",
+      "field": "independent_assessment",
+      "old_value": "mixed",
+      "new_value": "challenged",
+      "source_ids": [
+        "bastounis-navier-stokes-critique-2026"
+      ],
+      "reason": "Bastounis, Circelli, and Hansen documented NL-to-Lean semantic mismatches in arXiv:2610.08144."
+    }
+  ]
+}

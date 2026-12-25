@@ -1,0 +1,91 @@
+{
+  "id": "funsearch-online-bin-packing-2023",
+  "slug": "funsearch-online-bin-packing-2023",
+  "title": "Interpretable Online Bin Packing Priority Heuristics (FunSearch)",
+  "kind": "algorithm",
+  "domain": "algorithms",
+  "subjects": [
+    "Algorithms",
+    "Optimization"
+  ],
+  "plain_summary": "Evolved compact, human-readable priority functions for online bin packing that outperformed classical human-designed heuristics across standard benchmark distributions.",
+  "technical_statement": "Discovers short Python priority scoring functions for online 1D bin packing that achieve lower excess-bin ratios than classical First Fit and Best Fit heuristics on OR-Library and Weibull distributions.",
+  "significance": "Demonstrates automated discovery of inspectable, generalizable algorithmic heuristics rather than opaque black-box policies.",
+  "prior_baseline": "Classical First Fit and Best Fit online bin packing heuristics.",
+  "novelty": "Compact evolved priority functions outperforming classical baselines on tested distributions.",
+  "limitations": "Distribution-dependent empirical heuristic performance rather than improved worst-case competitive ratio proofs.",
+  "problem_ids": [
+    "online-bin-packing"
+  ],
+  "related_results": [
+    "funsearch-cap-set-f3-8-2023"
+  ],
+  "provenance_family": "google-deepmind-funsearch",
+  "aliases": [
+    "FunSearch Bin Packing"
+  ],
+  "people": [
+    "Bernardino Romera-Paredes",
+    "Alhussein Fawzi",
+    "Pushmeet Kohli"
+  ],
+  "affiliations": [
+    "Google DeepMind"
+  ],
+  "system_name": "FunSearch",
+  "system_version": "Codey / PaLM 2-based evolutionary loop",
+  "ai_roles": [
+    "program-mutation-generation"
+  ],
+  "human_roles": [
+    "benchmark-evaluation",
+    "skeleton-design"
+  ],
+  "dates": {
+    "first_disclosure": "2023-12-14",
+    "publication": "2023-12-14",
+    "last_revised": "2024-01-07",
+    "last_checked": "2026-12-25"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "published",
+    "scope": "partial",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "mixed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Outperformed classical online bin packing heuristics across benchmark distributions via short evolved programs.",
+      "source_ids": [
+        "funsearch-nature-2024"
+      ],
+      "relationship": "supports"
+    },
+    {
+      "claim": "Ernest Davis (NYU) notes the result is valid genetic programming within a human-engineered setup.",
+      "source_ids": [
+        "davis-funsearch-critique-2024"
+      ],
+      "relationship": "challenges"
+    }
+  ],
+  "caveats": [
+    "Empirical heuristic benchmark improvement; does not improve worst-case competitive ratio."
+  ],
+  "history": [
+    {
+      "date": "2023-12-14",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "published",
+      "source_ids": [
+        "funsearch-nature-2024"
+      ],
+      "reason": "Published in Nature."
+    }
+  ]
+}
