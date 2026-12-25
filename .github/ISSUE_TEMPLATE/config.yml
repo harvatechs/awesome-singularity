@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse the Catalog
+    url: https://github.com/harvatechs/awesome-singularity/blob/main/collections/browse-index.md
+    about: Search existing catalog entries by year, field, system, institution, and evidence level before proposing a new record.
+  - name: Editorial Methodology
+    url: https://github.com/harvatechs/awesome-singularity/blob/main/docs/methodology.md
+    about: Review inclusion criteria, evidence dimensions, and primary-source verification rules.
+  - name: Contributing Guide
+    url: https://github.com/harvatechs/awesome-singularity/blob/main/CONTRIBUTING.md
+    about: Read the worked JSON example and local verification commands.

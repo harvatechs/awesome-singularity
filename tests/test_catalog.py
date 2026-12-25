@@ -195,6 +195,35 @@ class CatalogValidationTests(unittest.TestCase):
         csv_lines = outputs[ROOT / "exports/catalog.csv"].decode("utf-8").strip().splitlines()
         self.assertEqual(len(csv_lines), expected_catalog_count + 1)  # header + rows
 
+    def test_readme_contains_required_sections_and_counts(self) -> None:
+        outputs = build_outputs(ROOT)
+        readme = outputs[ROOT / "README.md"].decode("utf-8")
+        expected_catalog_count = sum(1 for r in self.results if r["evidence"]["editorial_location"] == "catalog")
+        for heading in (
+            "# Awesome Singularity",
+            "## Catalog Snapshot",
+            "## Explore the Atlas",
+            "## Evidence Model",
+            "## Editor's Picks",
+            "## Millennium Prize Tracker",
+            "## Highlighted Items in Review Queue",
+            "## Research Queue Backlog",
+            "## How This Repository Works",
+            "## Machine-Readable Exports",
+            "## Quick Start (Offline Verification)",
+            "## Contributing",
+            "## Citation",
+            "## Governance & License",
+        ):
+            self.assertIn(heading, readme)
+        self.assertIn(f"**{expected_catalog_count}**", readme)
+        self.assertIn(f"catalog-{expected_catalog_count}%20entries", readme)
+        self.assertIn("```mermaid", readme)
+        self.assertIn("exports/catalog.json", readme)
+        self.assertIn("exports/problems.json", readme)
+        self.assertIn("exports/catalog.csv", readme)
+        self.assertIn("exports/catalog.bib", readme)
+
 
 if __name__ == "__main__":
     unittest.main()
