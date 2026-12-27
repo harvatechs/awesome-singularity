@@ -2,6 +2,22 @@
 
 All notable data, schema, and editorial policy changes to `harvatechs/awesome-singularity` are recorded in this file.
 
+## [0.2.0] - 2026-12-27
+
+### Added
+- Added **5** new cataloged entries and **6** verified source records (now **40** catalog entries, **63** verified sources):
+  - `audit-science-literature-auditor-2026` — Audit Science open-source Rust + AI forensic auditing platform (`https://audit.science/`, `https://github.com/marcusbuffett/science-audit`).
+  - `blacklight-rng-data-audit-2026` — Blacklight Science automated PRNG screening report (`https://blacklight.science/posts/papers-report-rng-data/`).
+  - `rtrd-duped-image-audit-2026` — Duped low-cost automated image-duplication audit (`https://rtrd.dev/duped/`).
+  - `openai-frontier-de-sitter-m-theory-2026` — *A Frontier de Sitter model in M theory* (`arXiv:2612.30255`, De Luca, Silverstein & Torroba).
+  - `openai-chiral-lattice-gauge-2026` — *Hamiltonian Formulation of Chiral Lattice Gauge Theories* (`arXiv:2612.33953`, Nathaniel Craig).
+- Generated dedicated `collections/scientific-integrity-audits.md` view for automated scientific-integrity audits.
+- Upgraded `README.md` generator (`scripts/generate.py`) with a complete, categorized, newest-first sorted **Complete Catalog of AI Findings** section listing every single catalog entry with subject, date, kind, AI system, compact 4-dimension evidence badges, and primary source link.
+- Added **Bulk Repositories & Multi-Result Collections** overview table in `README.md` and two new highlighted review-queue records:
+  - `openai-ten-advances-2026` — OpenAI Astra *Ten advances in mathematics and theoretical computer science* (`openai/ten-proofs`).
+  - `openai-exotic-four-spheres-2026` — OpenAI Dec 4, 2026 6-paper *Exotic four-spheres detected by Khovanov homology* cluster (smooth 4D Poincaré conjecture claim).
+- Added regression test verifying that every catalog entry is linked inside `README.md`.
+
 ## [0.1.0] - 2026-12-25
 
 ### Added

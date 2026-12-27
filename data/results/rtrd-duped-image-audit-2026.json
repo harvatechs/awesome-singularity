@@ -1,0 +1,90 @@
+{
+  "id": "rtrd-duped-image-audit-2026",
+  "slug": "rtrd-duped-image-audit-2026",
+  "title": "Duped: Low-Cost Automated Detection of Reused & Transformed Scientific Images",
+  "kind": "computational-observation",
+  "domain": "science",
+  "subjects": [
+    "Scientific Integrity",
+    "Metascience"
+  ],
+  "plain_summary": "Low-cost automated image-matching audit reporting nearly 4,000 suspected instances of reused or transformed images (zoomed, rotated, recolored, flipped, stretched, or cropped) at a total compute cost of roughly $327.",
+  "technical_statement": "Applied automated image-matching pipelines across scientific and medical literature to flag transformed figure reuse (including zoom, rotation, recoloring, flipping, stretching, and cropping), reporting nearly 4,000 suspected instances for approximately $327.33 total (~$0.08 per instance).",
+  "significance": "Illustrates the steep collapse in compute cost for scalable automated figure-duplication screening compared to slow manual image forensics.",
+  "prior_baseline": "Manual visual inspection and proprietary publisher pre-screening tools.",
+  "novelty": "Demonstrates sub-ten-cent per-instance automated detection of transformed image duplications at corpus scale.",
+  "limitations": "Automated image-matching hits are screening leads only and require independent human adjudication to distinguish benign reuse, licensing/production errors, or intentional manipulation.",
+  "problem_ids": [
+    "automated-scientific-integrity-auditing"
+  ],
+  "related_results": [
+    "audit-science-literature-auditor-2026",
+    "blacklight-rng-data-audit-2026"
+  ],
+  "provenance_family": null,
+  "aliases": [
+    "rtrd.dev/duped",
+    "Duped Image Audit 2026"
+  ],
+  "people": [
+    "rtrd.dev Contributors",
+    "@DrNo_Reformed",
+    "@melissa",
+    "Casey Handmer"
+  ],
+  "affiliations": [
+    "Independent"
+  ],
+  "system_name": "Duped Automated Image Auditor",
+  "system_version": "2026 release",
+  "ai_roles": [
+    "automated-image-matching",
+    "transformed-duplication-screening"
+  ],
+  "human_roles": [
+    "pipeline-design",
+    "cost-benchmarking",
+    "public-reporting"
+  ],
+  "dates": {
+    "first_disclosure": "2026",
+    "publication": "2026",
+    "last_revised": null,
+    "last_checked": "2026-12-27"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "announcement",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Reported nearly 4,000 suspected instances of reused or transformed scientific images at a total reported cost of ~$327.33 (~$0.08 per instance).",
+      "source_ids": [
+        "rtrd-duped-site"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Automated image-duplication flags do not by themselves establish fraud or intent and require human verification.",
+    "Primary methodology details were snippet-verified only; direct full-site audit pending."
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "field": "editorial_location",
+      "old_value": null,
+      "new_value": "catalog",
+      "source_ids": [
+        "rtrd-duped-site"
+      ],
+      "reason": "Added to catalog under Scientific Integrity & Metascience."
+    }
+  ]
+}

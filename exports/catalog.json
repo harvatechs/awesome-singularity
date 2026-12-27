@@ -1,5 +1,304 @@
 [
   {
+    "id": "openai-chiral-lattice-gauge-2026",
+    "slug": "openai-chiral-lattice-gauge-2026",
+    "title": "Hamiltonian Formulation of Chiral Lattice Gauge Theories",
+    "kind": "new-theorem",
+    "domain": "science",
+    "subjects": [
+      "Theoretical Physics",
+      "Quantum Field Theory"
+    ],
+    "plain_summary": "Proposes a 3+1D Hamiltonian lattice formulation of chiral gauge theories that gaps out unwanted mirror fermions with a gauge-symmetric pairing field, demonstrated with two SU(5) realizations accommodating the Standard Model gauge group.",
+    "technical_statement": "Constructs a gauge-invariant 3+1-dimensional Hamiltonian lattice formulation for chiral gauge theories addressing the Nielsen-Ninomiya fermion doubling obstacle by gapping mirror fermions via a gauge-symmetry-preserving pairing field. Presents two concrete realizations coupling three generations of 10 + 5-bar fermions to dynamical SU(5) gauge fields (accommodating the Standard Model gauge group): a formal proof-of-principle realization and a simulation-oriented realization. Published as 11 pages of main text plus 213 pages of supplemental material.",
+    "significance": "Tackles a foundational 50-year problem in non-perturbative quantum field theory: putting chiral gauge theories like the Standard Model onto a discrete lattice without losing gauge invariance or chiral fermion content.",
+    "prior_baseline": "Nielsen-Ninomiya no-go theorem and symmetric mass generation / Kitaev-Wen mirror-gapping proposals.",
+    "novelty": "Two explicit 3+1D Hamiltonian SU(5) chiral lattice constructions with extensive 213-page supplemental derivations.",
+    "limitations": "Unrefereed preprint released December 21, 2026. The proof-of-principle realization relies on extreme parameter choices, while the simulation-oriented realization involves complex multi-field ground states. Independent peer review and verification of non-perturbative limits remain pending.",
+    "problem_ids": [
+      "chiral-lattice-gauge-theory"
+    ],
+    "related_results": [
+      "openai-frontier-de-sitter-m-theory-2026"
+    ],
+    "provenance_family": "openai-frontier-physics-2026",
+    "aliases": [
+      "arXiv:2612.33953",
+      "Chiral Lattice Gauge Theories Hamiltonian"
+    ],
+    "people": [
+      "Nathaniel Craig"
+    ],
+    "affiliations": [
+      "University of California, Santa Barbara",
+      "KITP",
+      "OpenAI"
+    ],
+    "system_name": "OpenAI Frontier Model",
+    "system_version": "unknown",
+    "ai_roles": [
+      "derivation-and-verification-assistance"
+    ],
+    "human_roles": [
+      "problem-formulation",
+      "physics-architecture",
+      "manuscript-authoring"
+    ],
+    "dates": {
+      "first_disclosure": "2026-12-21",
+      "publication": "2026-12-21",
+      "last_revised": null,
+      "last_checked": "2026-12-27"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Presents two 3+1D Hamiltonian lattice realizations coupling three generations of 10 + 5-bar fermions to dynamical SU(5) gauge fields while gapping mirror fermions via a gauge-symmetric pairing field.",
+        "source_ids": [
+          "arxiv-2612-33953"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Unrefereed preprint; exact AI model version and credit split are not fully independently audited.",
+      "Proof-of-principle realization uses extreme parameter choices; simulation-oriented realization has complex multi-field ground states.",
+      "No formal Lean proof is reported for the full 213-page supplemental derivation."
+    ],
+    "history": [
+      {
+        "date": "2026-12-21",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "arxiv-2612-33953"
+        ],
+        "reason": "Posted as arXiv:2612.33953."
+      },
+      {
+        "date": "2026-12-27",
+        "field": "editorial_location",
+        "old_value": null,
+        "new_value": "catalog",
+        "source_ids": [
+          "arxiv-2612-33953"
+        ],
+        "reason": "Added to catalog under Scientific Discovery / Theoretical Physics."
+      }
+    ]
+  },
+  {
+    "id": "openai-frontier-de-sitter-m-theory-2026",
+    "slug": "openai-frontier-de-sitter-m-theory-2026",
+    "title": "A Frontier de Sitter Model in M Theory",
+    "kind": "scientific-prediction",
+    "domain": "science",
+    "subjects": [
+      "Theoretical Physics",
+      "Cosmology"
+    ],
+    "plain_summary": "AI-assisted theoretical physics construction proposing an explicit candidate metastable de Sitter vacuum in M-theory via two-tiered stabilization of a twisted torus compactification, with companion Python checks and Lean verification of wall vector bundles.",
+    "technical_statement": "Constructs an explicit M-theory compactification on a negatively curved twisted torus with localized OM5 planes, fluxes, negative quantum Casimir energy, and E8 wall magnetic energy. Under standard EFT power-counting and local source-matching assumptions, reports a metastable de Sitter minimum at large radius with dimensionless cosmological constant Lambda/M_4^2 ~= 7 x 10^-35 and Kaluza-Klein stability checks using Hessian simplification strategies, accompanied by Lean verification of wall vector bundle properties.",
+    "significance": "Addresses a long-standing theoretical obstacle in string/M-theory model building (constructing controlled metastable positive-cosmological-constant vacua) and integrates frontier AI synthesis with Python numerics and partial Lean verification.",
+    "prior_baseline": "Prior hyperbolic M-theory compactifications (e.g., De Luca-Silverstein-Torroba arXiv:2104.13380) and de Sitter swampland conjecture debates.",
+    "novelty": "Synthesizes a two-tiered stabilization balance (OM5 tension cancellation plus Casimir and E8 magnetic energy) with AI-assisted Hessian stability simplification and partial Lean bundle checks.",
+    "limitations": "Unrefereed preprint. Stability control is numerical rather than parametric. The vacuum energy is roughly 10^85 times larger than observed dark energy and the model does not reproduce the Standard Model. Lean verification covers wall vector bundle properties only, not the full EFT construction.",
+    "problem_ids": [
+      "m-theory-de-sitter-vacuum"
+    ],
+    "related_results": [
+      "openai-chiral-lattice-gauge-2026"
+    ],
+    "provenance_family": "openai-frontier-physics-2026",
+    "aliases": [
+      "arXiv:2612.30255",
+      "Frontier de Sitter M Theory"
+    ],
+    "people": [
+      "G. Bruno De Luca",
+      "Eva Silverstein",
+      "Gonzalo Torroba"
+    ],
+    "affiliations": [
+      "Stanford University",
+      "Instituto Balseiro",
+      "OpenAI"
+    ],
+    "system_name": "OpenAI Frontier Model (reported as GPT-Ada)",
+    "system_version": "unreleased (Voyager program)",
+    "ai_roles": [
+      "candidate-construction-synthesis",
+      "hessian-stability-simplification",
+      "numerical-and-lean-check-assistance"
+    ],
+    "human_roles": [
+      "physical-framework-design",
+      "eft-assumptions-and-interpretation",
+      "manuscript-authoring"
+    ],
+    "dates": {
+      "first_disclosure": "2026-12-18",
+      "publication": "2026-12-18",
+      "last_revised": null,
+      "last_checked": "2026-12-27"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "preprint",
+      "scope": "conditional",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "mixed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Proposes an explicit metastable de Sitter candidate vacuum in M-theory with Lambda/M_4^2 ~= 7 x 10^-35 under stated EFT and local source-matching assumptions, plus Lean checks for wall vector bundles.",
+        "source_ids": [
+          "arxiv-2612-30255"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Unrefereed preprint; control is numerical rather than parametric.",
+      "Does not describe the observed universe (cosmological constant ~10^85 too large; no Standard Model).",
+      "Partial Lean verification applies only to wall vector bundle properties, not the full physical EFT proof.",
+      "Mixed reception: technical interest in AI-assisted synthesis alongside skepticism of complex localized-source EFT assumptions."
+    ],
+    "history": [
+      {
+        "date": "2026-12-18",
+        "field": "publication",
+        "old_value": null,
+        "new_value": "preprint",
+        "source_ids": [
+          "arxiv-2612-30255"
+        ],
+        "reason": "Posted as arXiv:2612.30255."
+      },
+      {
+        "date": "2026-12-27",
+        "field": "editorial_location",
+        "old_value": null,
+        "new_value": "catalog",
+        "source_ids": [
+          "arxiv-2612-30255"
+        ],
+        "reason": "Added to catalog under Scientific Discovery / Theoretical Physics."
+      }
+    ]
+  },
+  {
+    "id": "blacklight-rng-data-audit-2026",
+    "slug": "blacklight-rng-data-audit-2026",
+    "title": "Automated Detection of Seeded PRNG Data in 500 Published Papers (Blacklight Science)",
+    "kind": "computational-observation",
+    "domain": "science",
+    "subjects": [
+      "Scientific Integrity",
+      "Metascience"
+    ],
+    "plain_summary": "Large-scale automated screening of open-access source data across more than one million papers reported 500 studies across 136 journals containing unexplained numerical sequences matching common seeded pseudorandom number generators.",
+    "technical_statement": "Scanned machine-readable source data from over 1,000,000 published scientific papers against outputs of standard seeded PRNGs (e.g., NumPy and MATLAB). After filtering benign documented simulations, plotting jitter, and imputation uses, Blacklight reported 500 papers across 136 journals (including 168 in Nature Communications, 47 in PLOS ONE, and 20 in Nature) whose reported data matched seeded PRNG streams without disclosure.",
+    "significance": "Catalyzed widespread calls for automated source-data screening during peer review and prompted independent verification tools and self-audits (including a Nature paper co-authored by Nobel laureate David Baker).",
+    "prior_baseline": "Ad hoc manual detection of synthetic/simulated data in published supplementary tables.",
+    "novelty": "First reported million-paper-scale deterministic fingerprint scan specifically matching published source-data series to common seeded PRNG outputs.",
+    "limitations": "Does not prove fraud or intent; high flagged counts partly reflect stricter open-data sharing policies at certain journals. Some researchers pushed back noting that flagged figures can be illustrative or supplementary and do not alter main conclusions.",
+    "problem_ids": [
+      "automated-scientific-integrity-auditing"
+    ],
+    "related_results": [
+      "audit-science-literature-auditor-2026",
+      "rtrd-duped-image-audit-2026"
+    ],
+    "provenance_family": null,
+    "aliases": [
+      "Blacklight RNG Data Report 2026",
+      "papers-report-rng-data"
+    ],
+    "people": [
+      "Derik Kauffman"
+    ],
+    "affiliations": [
+      "Blacklight Science"
+    ],
+    "system_name": "Blacklight Automated PRNG Screener",
+    "system_version": "December 2026 release",
+    "ai_roles": [
+      "automated-corpus-screening",
+      "statistical-anomaly-triage"
+    ],
+    "human_roles": [
+      "detector-design",
+      "report-authoring",
+      "benign-use-filtering"
+    ],
+    "dates": {
+      "first_disclosure": "2026-12-10",
+      "publication": "2026-12-10",
+      "last_revised": null,
+      "last_checked": "2026-12-27"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "announcement",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "mixed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Reported 500 published papers across 136 journals with unexplained matches to standard seeded PRNG outputs after screening >1 million papers.",
+        "source_ids": [
+          "blacklight-rng-post-2026"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Blacklight explicitly makes no claim of intent or fraud; matches may reflect unlabelled simulations, placeholders, or supplementary errors.",
+      "Journal counts are confounded by differences in mandatory open-data policies.",
+      "Community reaction is mixed regarding automated bulk publication prior to full author validation."
+    ],
+    "history": [
+      {
+        "date": "2026-12-10",
+        "field": "first_disclosure",
+        "old_value": null,
+        "new_value": "2026-12-10",
+        "source_ids": [
+          "blacklight-rng-post-2026"
+        ],
+        "reason": "Published report on blacklight.science."
+      },
+      {
+        "date": "2026-12-27",
+        "field": "editorial_location",
+        "old_value": null,
+        "new_value": "catalog",
+        "source_ids": [
+          "blacklight-rng-post-2026"
+        ],
+        "reason": "Added to catalog under Scientific Integrity & Metascience."
+      }
+    ]
+  },
+  {
     "id": "hyqec-non-css-stabilizer-distances-2026",
     "slug": "hyqec-non-css-stabilizer-distances-2026",
     "title": "Exact Distance Certification for 165 Non-CSS Quantum Stabilizer Codes (hyqec)",
@@ -1275,6 +1574,186 @@
           "tao-erdos-728-mathstodon"
         ],
         "reason": "Tao addendum documenting similarity to Pomerance (2014)."
+      }
+    ]
+  },
+  {
+    "id": "audit-science-literature-auditor-2026",
+    "slug": "audit-science-literature-auditor-2026",
+    "title": "Audit Science: Automated Forensic & Adversarial Auditing of Scientific Literature",
+    "kind": "algorithm",
+    "domain": "science",
+    "subjects": [
+      "Scientific Integrity",
+      "Metascience"
+    ],
+    "plain_summary": "Open-source Rust and AI pipeline that screens published open-access papers for data, spreadsheet, image, and statistical anomalies using deterministic pre-screens followed by two-stage verification and adversarial cross-model review.",
+    "technical_statement": "Combines a Rust forensic detection engine and Python batch scanners (PubMed Central, source spreadsheets, vector plots, images, and sequences) with a multi-stage verification loop: an audit agent attempts reproduction via standalone scripts, and an independent model family runs adversarial checks to seek innocent explanations before publishing findings with reproducible appendices.",
+    "significance": "Demonstrates an open-source, reproducible workflow for scaling automated scientific integrity screening across published biomedical and life-science corpora.",
+    "prior_baseline": "Manual post-publication sleuthing and publisher-side image screening tools.",
+    "novelty": "Integrates deterministic source-data forensics (including leftover spreadsheet formulas and mathematical impossibilities) with adversarial cross-model AI verification and public journal scorecards.",
+    "limitations": "Automated findings require human editorial adjudication; repository scripts were not executed locally during cataloging, and independent peer-reviewed evaluation of false-positive rates across journals is ongoing.",
+    "problem_ids": [
+      "automated-scientific-integrity-auditing"
+    ],
+    "related_results": [
+      "blacklight-rng-data-audit-2026",
+      "rtrd-duped-image-audit-2026"
+    ],
+    "provenance_family": null,
+    "aliases": [
+      "Audit Science",
+      "marcusbuffett/science-audit"
+    ],
+    "people": [
+      "Marcus Buffett"
+    ],
+    "affiliations": [
+      "Independent"
+    ],
+    "system_name": "Audit Science (science-audit)",
+    "system_version": "2026 open-source release",
+    "ai_roles": [
+      "primary-source-verification",
+      "adversarial-refutation-review",
+      "reproduction-script-generation"
+    ],
+    "human_roles": [
+      "forensic-engine-engineering",
+      "methodology-design",
+      "non-accusatory-editorial-policy"
+    ],
+    "dates": {
+      "first_disclosure": "2026",
+      "publication": "2026",
+      "last_revised": null,
+      "last_checked": "2026-12-27"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "manuscript",
+      "scope": "partial",
+      "formal_evidence": "artifact-linked",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Publishes an open-source forensic detection engine and public verification workbench with two-stage AI verification and adversarial review.",
+        "source_ids": [
+          "audit-science-site",
+          "audit-science-github"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Automated anomaly flags document reproducible data discrepancies and do not establish author intent or misconduct.",
+      "External repository code was not executed on this host."
+    ],
+    "history": [
+      {
+        "date": "2026-12-27",
+        "field": "editorial_location",
+        "old_value": null,
+        "new_value": "catalog",
+        "source_ids": [
+          "audit-science-site",
+          "audit-science-github"
+        ],
+        "reason": "Added to catalog as an open-source AI scientific integrity auditing tool."
+      }
+    ]
+  },
+  {
+    "id": "rtrd-duped-image-audit-2026",
+    "slug": "rtrd-duped-image-audit-2026",
+    "title": "Duped: Low-Cost Automated Detection of Reused & Transformed Scientific Images",
+    "kind": "computational-observation",
+    "domain": "science",
+    "subjects": [
+      "Scientific Integrity",
+      "Metascience"
+    ],
+    "plain_summary": "Low-cost automated image-matching audit reporting nearly 4,000 suspected instances of reused or transformed images (zoomed, rotated, recolored, flipped, stretched, or cropped) at a total compute cost of roughly $327.",
+    "technical_statement": "Applied automated image-matching pipelines across scientific and medical literature to flag transformed figure reuse (including zoom, rotation, recoloring, flipping, stretching, and cropping), reporting nearly 4,000 suspected instances for approximately $327.33 total (~$0.08 per instance).",
+    "significance": "Illustrates the steep collapse in compute cost for scalable automated figure-duplication screening compared to slow manual image forensics.",
+    "prior_baseline": "Manual visual inspection and proprietary publisher pre-screening tools.",
+    "novelty": "Demonstrates sub-ten-cent per-instance automated detection of transformed image duplications at corpus scale.",
+    "limitations": "Automated image-matching hits are screening leads only and require independent human adjudication to distinguish benign reuse, licensing/production errors, or intentional manipulation.",
+    "problem_ids": [
+      "automated-scientific-integrity-auditing"
+    ],
+    "related_results": [
+      "audit-science-literature-auditor-2026",
+      "blacklight-rng-data-audit-2026"
+    ],
+    "provenance_family": null,
+    "aliases": [
+      "rtrd.dev/duped",
+      "Duped Image Audit 2026"
+    ],
+    "people": [
+      "rtrd.dev Contributors",
+      "@DrNo_Reformed",
+      "@melissa",
+      "Casey Handmer"
+    ],
+    "affiliations": [
+      "Independent"
+    ],
+    "system_name": "Duped Automated Image Auditor",
+    "system_version": "2026 release",
+    "ai_roles": [
+      "automated-image-matching",
+      "transformed-duplication-screening"
+    ],
+    "human_roles": [
+      "pipeline-design",
+      "cost-benchmarking",
+      "public-reporting"
+    ],
+    "dates": {
+      "first_disclosure": "2026",
+      "publication": "2026",
+      "last_revised": null,
+      "last_checked": "2026-12-27"
+    },
+    "evidence": {
+      "editorial_location": "catalog",
+      "publication": "announcement",
+      "scope": "partial",
+      "formal_evidence": "none-reported",
+      "independent_assessment": "unassessed",
+      "lifecycle": "current",
+      "editors_pick": false,
+      "editors_pick_note": null
+    },
+    "assertions": [
+      {
+        "claim": "Reported nearly 4,000 suspected instances of reused or transformed scientific images at a total reported cost of ~$327.33 (~$0.08 per instance).",
+        "source_ids": [
+          "rtrd-duped-site"
+        ],
+        "relationship": "supports"
+      }
+    ],
+    "caveats": [
+      "Automated image-duplication flags do not by themselves establish fraud or intent and require human verification.",
+      "Primary methodology details were snippet-verified only; direct full-site audit pending."
+    ],
+    "history": [
+      {
+        "date": "2026-12-27",
+        "field": "editorial_location",
+        "old_value": null,
+        "new_value": "catalog",
+        "source_ids": [
+          "rtrd-duped-site"
+        ],
+        "reason": "Added to catalog under Scientific Integrity & Metascience."
       }
     ]
   },

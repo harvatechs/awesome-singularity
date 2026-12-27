@@ -4,10 +4,12 @@
 
 Theorems, new proofs, and formalizations with explicit separation between artifact links, author checks, and independent replays.
 
-**Entries**: 21
+**Entries**: 24
 
 | Entry | Date | Subjects | Evidence |
 | --- | --- | --- | --- |
+| [Hamiltonian Formulation of Chiral Lattice Gauge Theories](../entries/openai-chiral-lattice-gauge-2026.md) | `2026-12-21` | Theoretical Physics, Quantum Field Theory | `preprint` · `partial` · `none-reported` · `unassessed` |
+| [A Frontier de Sitter Model in M Theory](../entries/openai-frontier-de-sitter-m-theory-2026.md) | `2026-12-18` | Theoretical Physics, Cosmology | `preprint` · `conditional` · `artifact-linked` · `mixed` |
 | [Exact Distance Certification for 165 Non-CSS Quantum Stabilizer Codes (hyqec)](../entries/hyqec-non-css-stabilizer-distances-2026.md) | `2026-11-03` | Quantum Computing, Automated Reasoning, Algorithms | `manuscript` · `partial` · `author-checked` · `unassessed` |
 | [Petty's Equilateral-Set Conjecture Settled in Dimension 5](../entries/hyra-petty-equilateral-dim5-2026.md) | `2026-11-02` | Discrete Geometry, Convex Geometry | `manuscript` · `special-case` · `none-reported` · `unassessed` |
 | [Improved Certified Lower Bound for the 3D Blaschke-Lebesgue Problem](../entries/hyra-blaschke-lebesgue-3d-2026.md) | `2026-08-17` | Geometry, Convex Geometry | `manuscript` · `partial` · `artifact-linked` · `unassessed` |
@@ -18,6 +20,7 @@ Theorems, new proofs, and formalizations with explicit separation between artifa
 | [Disproof of Erdos's Planar Unit Distance Conjecture](../entries/openai-unit-distance-disproof-2026.md) | `2026-05-19` | Discrete Geometry, Number Theory | `manuscript` · `full` · `independently-replayed` · `supportive` |
 | [Erdos Problem #729: Factorial Divisibility Ignoring Small Primes](../entries/erdos-729-factorial-divisibility-variant-2026.md) | `2026-01-08` | Number Theory, Combinatorics | `announcement` · `full` · `author-checked` · `supportive` |
 | [Erdos Problem #728: Logarithmic-Gap Factorial Divisibility](../entries/erdos-728-factorial-divisibility-2026.md) | `2026-01-04` | Number Theory, Combinatorics | `preprint` · `full` · `independently-replayed` · `supportive` |
+| [Audit Science: Automated Forensic & Adversarial Auditing of Scientific Literature](../entries/audit-science-literature-auditor-2026.md) | `2026` | Scientific Integrity, Metascience | `manuscript` · `partial` · `artifact-linked` · `unassessed` |
 | [4x4 Complex Matrix Multiplication in 48 Scalar Multiplications](../entries/alphaevolve-4x4-complex-matmul-2025.md) | `2025-05-14` | Algebra, Algorithms | `preprint` · `special-case` · `artifact-linked` · `supportive` |
 | [Erdos Minimum Overlap Constant Upper Bound C_5 <= 0.380924 (Superseded)](../entries/alphaevolve-erdos-minimum-overlap-2025.md) | `2025-05-14` | Combinatorics, Analysis | `preprint` · `partial` · `artifact-linked` · `supportive` |
 | [Heilbronn Triangle Problem Lower Bound for n = 11 Points](../entries/alphaevolve-heilbronn-triangle-n11-2025.md) | `2025-05-14` | Discrete Geometry | `preprint` · `special-case` · `artifact-linked` · `unassessed` |

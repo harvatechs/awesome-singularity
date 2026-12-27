@@ -1,0 +1,98 @@
+{
+  "id": "blacklight-rng-data-audit-2026",
+  "slug": "blacklight-rng-data-audit-2026",
+  "title": "Automated Detection of Seeded PRNG Data in 500 Published Papers (Blacklight Science)",
+  "kind": "computational-observation",
+  "domain": "science",
+  "subjects": [
+    "Scientific Integrity",
+    "Metascience"
+  ],
+  "plain_summary": "Large-scale automated screening of open-access source data across more than one million papers reported 500 studies across 136 journals containing unexplained numerical sequences matching common seeded pseudorandom number generators.",
+  "technical_statement": "Scanned machine-readable source data from over 1,000,000 published scientific papers against outputs of standard seeded PRNGs (e.g., NumPy and MATLAB). After filtering benign documented simulations, plotting jitter, and imputation uses, Blacklight reported 500 papers across 136 journals (including 168 in Nature Communications, 47 in PLOS ONE, and 20 in Nature) whose reported data matched seeded PRNG streams without disclosure.",
+  "significance": "Catalyzed widespread calls for automated source-data screening during peer review and prompted independent verification tools and self-audits (including a Nature paper co-authored by Nobel laureate David Baker).",
+  "prior_baseline": "Ad hoc manual detection of synthetic/simulated data in published supplementary tables.",
+  "novelty": "First reported million-paper-scale deterministic fingerprint scan specifically matching published source-data series to common seeded PRNG outputs.",
+  "limitations": "Does not prove fraud or intent; high flagged counts partly reflect stricter open-data sharing policies at certain journals. Some researchers pushed back noting that flagged figures can be illustrative or supplementary and do not alter main conclusions.",
+  "problem_ids": [
+    "automated-scientific-integrity-auditing"
+  ],
+  "related_results": [
+    "audit-science-literature-auditor-2026",
+    "rtrd-duped-image-audit-2026"
+  ],
+  "provenance_family": null,
+  "aliases": [
+    "Blacklight RNG Data Report 2026",
+    "papers-report-rng-data"
+  ],
+  "people": [
+    "Derik Kauffman"
+  ],
+  "affiliations": [
+    "Blacklight Science"
+  ],
+  "system_name": "Blacklight Automated PRNG Screener",
+  "system_version": "December 2026 release",
+  "ai_roles": [
+    "automated-corpus-screening",
+    "statistical-anomaly-triage"
+  ],
+  "human_roles": [
+    "detector-design",
+    "report-authoring",
+    "benign-use-filtering"
+  ],
+  "dates": {
+    "first_disclosure": "2026-12-10",
+    "publication": "2026-12-10",
+    "last_revised": null,
+    "last_checked": "2026-12-27"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "announcement",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "mixed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Reported 500 published papers across 136 journals with unexplained matches to standard seeded PRNG outputs after screening >1 million papers.",
+      "source_ids": [
+        "blacklight-rng-post-2026"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Blacklight explicitly makes no claim of intent or fraud; matches may reflect unlabelled simulations, placeholders, or supplementary errors.",
+    "Journal counts are confounded by differences in mandatory open-data policies.",
+    "Community reaction is mixed regarding automated bulk publication prior to full author validation."
+  ],
+  "history": [
+    {
+      "date": "2026-12-10",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-12-10",
+      "source_ids": [
+        "blacklight-rng-post-2026"
+      ],
+      "reason": "Published report on blacklight.science."
+    },
+    {
+      "date": "2026-12-27",
+      "field": "editorial_location",
+      "old_value": null,
+      "new_value": "catalog",
+      "source_ids": [
+        "blacklight-rng-post-2026"
+      ],
+      "reason": "Added to catalog under Scientific Integrity & Metascience."
+    }
+  ]
+}

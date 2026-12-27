@@ -8,7 +8,9 @@ Living record of public disclosures, independent critiques, superseded bounds, c
 
 | Record | Location | Assessment / Lifecycle | Note |
 | --- | --- | --- | --- |
+| [A Frontier de Sitter Model in M Theory](../entries/openai-frontier-de-sitter-m-theory-2026.md) | `catalog` | `mixed` / `current` | Unrefereed preprint; control is numerical rather than parametric. |
 | [Arithmetic Tensor Geometry (OpenAI Family 382 Anchor Preprint)](../entries/openai-arithmetic-tensor-geometry-2026.md) | `queue` | `mixed` / `current` | Date discrepancy recorded: directory name December-11-2026, main.tex \date{December 9, 2026}, git commit 0a7d702 on 2026-12-12. |
+| [Automated Detection of Seeded PRNG Data in 500 Published Papers (Blacklight Science)](../entries/blacklight-rng-data-audit-2026.md) | `catalog` | `mixed` / `current` | Blacklight explicitly makes no claim of intent or fraud; matches may reflect unlabelled simulations, placeholders, or supplementary errors. |
 | [OpenAI Forced 3D Navier-Stokes Finite-Time Blowup Claim (Alternatives C & D)](../entries/openai-navier-stokes-2026.md) | `queue` | `challenged` / `current` | NOT counted in catalog discovery totals while in review queue. |
 | [Erdos Problem #333: Cautionary AI Rediscovery of Erdos-Newman (1977)](../entries/erdos-333-rediscovery-2025.md) | `archive` | `challenged` / `superseded` | Archived as a non-novel literature rediscovery; excluded from catalog discovery counts. |
 | [Erdos Minimum Overlap Constant Upper Bound C_5 <= 0.380924 (Superseded)](../entries/alphaevolve-erdos-minimum-overlap-2025.md) | `catalog` | `supportive` / `superseded` | Lifecycle is superseded; current best known upper bound in this catalog is 0.380859 (Hyra). |
@@ -21,9 +23,20 @@ Living record of public disclosures, independent critiques, superseded bounds, c
 
 | Date | Entry | Event |
 | --- | --- | --- |
+| `2026-12-27` | [Duped: Low-Cost Automated Detection of Reused & Transformed Scientific Images](../entries/rtrd-duped-image-audit-2026.md) | `editorial_location` -> `catalog`: Added to catalog under Scientific Integrity & Metascience. |
+| `2026-12-27` | [OpenAI Astra: Ten Advances in Mathematics and Theoretical Computer Science](../entries/openai-ten-advances-2026.md) | `editorial_location` -> `queue`: Added to highlighted review queue from user-provided primary announcement and HN lead. |
+| `2026-12-27` | [A Frontier de Sitter Model in M Theory](../entries/openai-frontier-de-sitter-m-theory-2026.md) | `editorial_location` -> `catalog`: Added to catalog under Scientific Discovery / Theoretical Physics. |
+| `2026-12-27` | [OpenAI Exotic Four-Spheres / Smooth 4D Poincare Conjecture Disproof Claim](../entries/openai-exotic-four-spheres-2026.md) | `editorial_location` -> `queue`: Added to highlighted review queue pending expert low-dimensional topology refereeing. |
+| `2026-12-27` | [Hamiltonian Formulation of Chiral Lattice Gauge Theories](../entries/openai-chiral-lattice-gauge-2026.md) | `editorial_location` -> `catalog`: Added to catalog under Scientific Discovery / Theoretical Physics. |
+| `2026-12-27` | [Automated Detection of Seeded PRNG Data in 500 Published Papers (Blacklight Science)](../entries/blacklight-rng-data-audit-2026.md) | `editorial_location` -> `catalog`: Added to catalog under Scientific Integrity & Metascience. |
+| `2026-12-27` | [Audit Science: Automated Forensic & Adversarial Auditing of Scientific Literature](../entries/audit-science-literature-auditor-2026.md) | `editorial_location` -> `catalog`: Added to catalog as an open-source AI scientific integrity auditing tool. |
 | `2026-12-25` | [Disproof of Erdos's Planar Unit Distance Conjecture](../entries/openai-unit-distance-disproof-2026.md) | `editorial_location` -> `catalog`: Promoted to catalog after verifying Theorem 1.1 quantifiers, AI use statement, companion remarks, and LeanEval replays. |
 | `2026-12-23` | [Arithmetic Tensor Geometry (OpenAI Family 382 Anchor Preprint)](../entries/openai-arithmetic-tensor-geometry-2026.md) | `independent_assessment` -> `mixed`: Comparative analysis posted by Tokuhiro Eto (arXiv:2612.39031). |
+| `2026-12-21` | [Hamiltonian Formulation of Chiral Lattice Gauge Theories](../entries/openai-chiral-lattice-gauge-2026.md) | `publication` -> `preprint`: Posted as arXiv:2612.33953. |
+| `2026-12-18` | [A Frontier de Sitter Model in M Theory](../entries/openai-frontier-de-sitter-m-theory-2026.md) | `publication` -> `preprint`: Posted as arXiv:2612.30255. |
 | `2026-12-12` | [Arithmetic Tensor Geometry (OpenAI Family 382 Anchor Preprint)](../entries/openai-arithmetic-tensor-geometry-2026.md) | `first_disclosure` -> `2026-12-12`: Added in openai/math PR #8 (commit 0a7d702). |
+| `2026-12-10` | [Automated Detection of Seeded PRNG Data in 500 Published Papers (Blacklight Science)](../entries/blacklight-rng-data-audit-2026.md) | `first_disclosure` -> `2026-12-10`: Published report on blacklight.science. |
+| `2026-12-04` | [OpenAI Exotic Four-Spheres / Smooth 4D Poincare Conjecture Disproof Claim](../entries/openai-exotic-four-spheres-2026.md) | `first_disclosure` -> `2026-12-04`: Published in openai/math/preprints on GitHub. |
 | `2026-11-03` | [Exact Distance Certification for 165 Non-CSS Quantum Stabilizer Codes (hyqec)](../entries/hyqec-non-css-stabilizer-distances-2026.md) | `first_disclosure` -> `2026-11-03`: Released hyqec in Tencent-Hunyuan/Hyra-results. |
 | `2026-11-02` | [Tencent Hunyuan Hyra System, HYM140 Benchmark & Open Models](../entries/ref-hyra-benchmark-suite.md) | `last_revised` -> `2026-12-01`: Hyra 2.0 and HYM140 benchmark release. |
 | `2026-11-02` | [Counterexample to Unrestricted Yau Circle-Action Conjecture in Dimension 7](../entries/hyra-yau-circle-action-dim7-2026.md) | `first_disclosure` -> `2026-11-02`: Released with Hyra 2.0. |

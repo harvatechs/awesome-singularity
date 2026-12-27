@@ -97,5 +97,32 @@
       "mathworld-millennium-2026",
       "clay-yang-mills"
     ]
+  },
+  {
+    "id": "openai-ten-advances",
+    "title": "OpenAI Astra: Ten Advances in Mathematics & TCS (openai/ten-proofs)",
+    "url": "https://openai.com/index/ten-advances-in-mathematics/",
+    "status": "queue",
+    "checked_date": "2026-12-27",
+    "blocker": "Multi-problem release of 10 distinct claims with linked Lean 4 proofs; each problem requires individual prior-art, statement-equivalence, and independent replay auditing before splitting into catalog entries.",
+    "next": "Split and audit the 10 individual proofs in github.com/openai/ten-proofs (sphere packing, codes, non-sofic groups, Connes rigidity, permanent, quantum parallel repetition, CVP, Ehrhart, Ramsey, extremal graphs).",
+    "related_result_id": "openai-ten-advances-2026",
+    "source_ids": [
+      "openai-ten-advances-blog",
+      "openai-ten-proofs-repo"
+    ]
+  },
+  {
+    "id": "openai-exotic-four-spheres",
+    "title": "OpenAI Exotic Four-Spheres / Smooth 4D Poincare Claim (6-paper cluster)",
+    "url": "https://github.com/openai/math/tree/main/preprints",
+    "status": "queue",
+    "checked_date": "2026-12-27",
+    "blocker": "Unrefereed Dec 4, 2026 6-paper cluster (177-page anchor paper 'Exotic four-spheres detected by Khovanov homology') claiming to refute the smooth 4D Poincare conjecture; requires expert low-dimensional topology refereeing.",
+    "next": "Track independent topologist reviews, Khovanov/skein lasagna module checks, and Lean 4 formalization verification logs.",
+    "related_result_id": "openai-exotic-four-spheres-2026",
+    "source_ids": [
+      "openai-math-preprints-dir"
+    ]
   }
 ]

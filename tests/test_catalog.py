@@ -205,6 +205,12 @@ class CatalogValidationTests(unittest.TestCase):
             "## Explore the Atlas",
             "## Evidence Model",
             "## Editor's Picks",
+            "## Complete Catalog of AI Findings",
+            "### Mathematics — Theorems, Proofs, Conjectures & Counterexamples",
+            "### Mathematics — Bounds, Constructions & Numerical Observations",
+            "### Algorithms & Computation",
+            "### Scientific Discovery & Theoretical Physics",
+            "### Scientific Integrity & Automated Literature Audits",
             "## Millennium Prize Tracker",
             "## Highlighted Items in Review Queue",
             "## Research Queue Backlog",
@@ -223,6 +229,9 @@ class CatalogValidationTests(unittest.TestCase):
         self.assertIn("exports/problems.json", readme)
         self.assertIn("exports/catalog.csv", readme)
         self.assertIn("exports/catalog.bib", readme)
+        for r in self.results:
+            if r["evidence"]["editorial_location"] == "catalog":
+                self.assertIn(f"entries/{r['slug']}.md", readme)
 
 
 if __name__ == "__main__":

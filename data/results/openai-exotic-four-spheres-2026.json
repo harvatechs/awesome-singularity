@@ -1,0 +1,95 @@
+{
+  "id": "openai-exotic-four-spheres-2026",
+  "slug": "openai-exotic-four-spheres-2026",
+  "title": "OpenAI Exotic Four-Spheres / Smooth 4D Poincare Conjecture Disproof Claim",
+  "kind": "counterexample",
+  "domain": "mathematics",
+  "subjects": [
+    "Topology",
+    "Geometry"
+  ],
+  "plain_summary": "Six-paper preprint release in openai/math (anchored by the 177-page 'Exotic four-spheres detected by Khovanov homology') claiming to construct smooth homotopy 4-spheres not diffeomorphic to S^4, which would refute the smooth 4D Poincare conjecture. Kept in review queue pending expert refereeing and independent Lean verification.",
+  "technical_statement": "Asserts a negative answer to the smooth 4-dimensional Poincare conjecture via two lines of construction: (1) framed Khovanov homology and skein lasagna modules detecting exotic smooth structures on S^4, and (2) nonabelian monopole counts and Yamabe/scalar curvature invariants. Released as 6 interconnected manuscripts covering skein width, smooth knotting of 2-spheres in 4-space, polynomial monopole degrees, and the connected-sum monoid of smooth homotopy 4-spheres.",
+  "significance": "If verified by the global low-dimensional topology community, this would resolve one of the most celebrated open problems in manifold topology (note: distinct from the solved 3D Poincare Millennium Prize Problem).",
+  "prior_baseline": "Smooth 4D Poincare conjecture (open; dimensions != 4 resolved by Smale, Freedman, Perelman).",
+  "novelty": "Proposes explicit constructions of exotic 4-spheres detected via Khovanov homology / skein lasagna modules and nonabelian monopoles.",
+  "limitations": "Unrefereed raw manuscripts released on GitHub on December 4, 2026. Given the extreme technical depth (177-page anchor paper + 5 companions), full human refereeing and independent verification of all Lean 4 components will take substantial time.",
+  "problem_ids": [
+    "smooth-4d-poincare-conjecture"
+  ],
+  "related_results": [
+    "openai-ten-advances-2026"
+  ],
+  "provenance_family": "openai-math-bulk-2026",
+  "aliases": [
+    "Exotic four-spheres detected by Khovanov homology",
+    "Smooth 4D Poincare Disproof Claim 2026"
+  ],
+  "people": [
+    "OpenAI Mathematics Team"
+  ],
+  "affiliations": [
+    "OpenAI"
+  ],
+  "system_name": "Unnamed internal OpenAI model",
+  "system_version": "unknown",
+  "ai_roles": [
+    "proof-generation",
+    "partial-lean4-formalization"
+  ],
+  "human_roles": [
+    "release-curation"
+  ],
+  "dates": {
+    "first_disclosure": "2026-12-04",
+    "publication": "2026-12-04",
+    "last_revised": null,
+    "last_checked": "2026-12-27"
+  },
+  "evidence": {
+    "editorial_location": "queue",
+    "publication": "manuscript",
+    "scope": "full",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Releases a 6-paper cluster on openai/math anchored by 'Exotic four-spheres detected by Khovanov homology' claiming infinitely many exotic smooth 4-spheres.",
+      "source_ids": [
+        "openai-math-preprints-dir"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Distinct from the 3D Poincare Conjecture Millennium Prize Problem (solved by Grigori Perelman; prize declined).",
+    "Unrefereed raw GitHub manuscripts; no independent peer-reviewed verification or community consensus yet.",
+    "Kept in review queue and excluded from catalog discovery counts."
+  ],
+  "history": [
+    {
+      "date": "2026-12-04",
+      "field": "first_disclosure",
+      "old_value": null,
+      "new_value": "2026-12-04",
+      "source_ids": [
+        "openai-math-preprints-dir"
+      ],
+      "reason": "Published in openai/math/preprints on GitHub."
+    },
+    {
+      "date": "2026-12-27",
+      "field": "editorial_location",
+      "old_value": null,
+      "new_value": "queue",
+      "source_ids": [
+        "openai-math-preprints-dir"
+      ],
+      "reason": "Added to highlighted review queue pending expert low-dimensional topology refereeing."
+    }
+  ]
+}

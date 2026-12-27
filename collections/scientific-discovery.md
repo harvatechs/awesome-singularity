@@ -2,12 +2,14 @@
 
 [Back to README](../README.md) · [Browse Index](browse-index.md)
 
-Secondary coverage of biology, chemistry, materials, and physics separating computational predictions from wet-lab experimental validation.
+Coverage of biology, chemistry, materials, and theoretical physics separating computational predictions from experimental validation.
 
-**Entries**: 5
+**Entries**: 7
 
 | Entry | Date | Subjects | Evidence |
 | --- | --- | --- | --- |
+| [Hamiltonian Formulation of Chiral Lattice Gauge Theories](../entries/openai-chiral-lattice-gauge-2026.md) | `2026-12-21` | Theoretical Physics, Quantum Field Theory | `preprint` · `partial` · `none-reported` · `unassessed` |
+| [A Frontier de Sitter Model in M Theory](../entries/openai-frontier-de-sitter-m-theory-2026.md) | `2026-12-18` | Theoretical Physics, Cosmology | `preprint` · `conditional` · `artifact-linked` · `mixed` |
 | [AlphaFold 3 Joint Biomolecular Complex Structure Prediction](../entries/alphafold3-biomolecular-complexes-2024.md) | `2024-05-08` | Structural Biology, Chemistry | `published` · `partial` · `not-applicable` · `supportive` |
 | [GNoME Large-Scale DFT Inorganic Crystal Stability Predictions](../entries/gnome-crystal-stability-predictions-2023.md) | `2023-11-29` | Materials Science, Chemistry | `published` · `partial` · `not-applicable` · `challenged` |
 | [Abaucin: Narrow-Spectrum Antibiotic Targeting Acinetobacter baumannii](../entries/abaucin-antibiotic-discovery-2023.md) | `2023-05-25` | Biology, Chemistry | `published` · `full` · `not-applicable` · `supportive` |

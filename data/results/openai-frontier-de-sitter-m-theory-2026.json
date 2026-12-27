@@ -1,0 +1,103 @@
+{
+  "id": "openai-frontier-de-sitter-m-theory-2026",
+  "slug": "openai-frontier-de-sitter-m-theory-2026",
+  "title": "A Frontier de Sitter Model in M Theory",
+  "kind": "scientific-prediction",
+  "domain": "science",
+  "subjects": [
+    "Theoretical Physics",
+    "Cosmology"
+  ],
+  "plain_summary": "AI-assisted theoretical physics construction proposing an explicit candidate metastable de Sitter vacuum in M-theory via two-tiered stabilization of a twisted torus compactification, with companion Python checks and Lean verification of wall vector bundles.",
+  "technical_statement": "Constructs an explicit M-theory compactification on a negatively curved twisted torus with localized OM5 planes, fluxes, negative quantum Casimir energy, and E8 wall magnetic energy. Under standard EFT power-counting and local source-matching assumptions, reports a metastable de Sitter minimum at large radius with dimensionless cosmological constant Lambda/M_4^2 ~= 7 x 10^-35 and Kaluza-Klein stability checks using Hessian simplification strategies, accompanied by Lean verification of wall vector bundle properties.",
+  "significance": "Addresses a long-standing theoretical obstacle in string/M-theory model building (constructing controlled metastable positive-cosmological-constant vacua) and integrates frontier AI synthesis with Python numerics and partial Lean verification.",
+  "prior_baseline": "Prior hyperbolic M-theory compactifications (e.g., De Luca-Silverstein-Torroba arXiv:2104.13380) and de Sitter swampland conjecture debates.",
+  "novelty": "Synthesizes a two-tiered stabilization balance (OM5 tension cancellation plus Casimir and E8 magnetic energy) with AI-assisted Hessian stability simplification and partial Lean bundle checks.",
+  "limitations": "Unrefereed preprint. Stability control is numerical rather than parametric. The vacuum energy is roughly 10^85 times larger than observed dark energy and the model does not reproduce the Standard Model. Lean verification covers wall vector bundle properties only, not the full EFT construction.",
+  "problem_ids": [
+    "m-theory-de-sitter-vacuum"
+  ],
+  "related_results": [
+    "openai-chiral-lattice-gauge-2026"
+  ],
+  "provenance_family": "openai-frontier-physics-2026",
+  "aliases": [
+    "arXiv:2612.30255",
+    "Frontier de Sitter M Theory"
+  ],
+  "people": [
+    "G. Bruno De Luca",
+    "Eva Silverstein",
+    "Gonzalo Torroba"
+  ],
+  "affiliations": [
+    "Stanford University",
+    "Instituto Balseiro",
+    "OpenAI"
+  ],
+  "system_name": "OpenAI Frontier Model (reported as GPT-Ada)",
+  "system_version": "unreleased (Voyager program)",
+  "ai_roles": [
+    "candidate-construction-synthesis",
+    "hessian-stability-simplification",
+    "numerical-and-lean-check-assistance"
+  ],
+  "human_roles": [
+    "physical-framework-design",
+    "eft-assumptions-and-interpretation",
+    "manuscript-authoring"
+  ],
+  "dates": {
+    "first_disclosure": "2026-12-18",
+    "publication": "2026-12-18",
+    "last_revised": null,
+    "last_checked": "2026-12-27"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "conditional",
+    "formal_evidence": "artifact-linked",
+    "independent_assessment": "mixed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Proposes an explicit metastable de Sitter candidate vacuum in M-theory with Lambda/M_4^2 ~= 7 x 10^-35 under stated EFT and local source-matching assumptions, plus Lean checks for wall vector bundles.",
+      "source_ids": [
+        "arxiv-2612-30255"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Unrefereed preprint; control is numerical rather than parametric.",
+    "Does not describe the observed universe (cosmological constant ~10^85 too large; no Standard Model).",
+    "Partial Lean verification applies only to wall vector bundle properties, not the full physical EFT proof.",
+    "Mixed reception: technical interest in AI-assisted synthesis alongside skepticism of complex localized-source EFT assumptions."
+  ],
+  "history": [
+    {
+      "date": "2026-12-18",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "arxiv-2612-30255"
+      ],
+      "reason": "Posted as arXiv:2612.30255."
+    },
+    {
+      "date": "2026-12-27",
+      "field": "editorial_location",
+      "old_value": null,
+      "new_value": "catalog",
+      "source_ids": [
+        "arxiv-2612-30255"
+      ],
+      "reason": "Added to catalog under Scientific Discovery / Theoretical Physics."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "openai-chiral-lattice-gauge-2026",
+  "slug": "openai-chiral-lattice-gauge-2026",
+  "title": "Hamiltonian Formulation of Chiral Lattice Gauge Theories",
+  "kind": "new-theorem",
+  "domain": "science",
+  "subjects": [
+    "Theoretical Physics",
+    "Quantum Field Theory"
+  ],
+  "plain_summary": "Proposes a 3+1D Hamiltonian lattice formulation of chiral gauge theories that gaps out unwanted mirror fermions with a gauge-symmetric pairing field, demonstrated with two SU(5) realizations accommodating the Standard Model gauge group.",
+  "technical_statement": "Constructs a gauge-invariant 3+1-dimensional Hamiltonian lattice formulation for chiral gauge theories addressing the Nielsen-Ninomiya fermion doubling obstacle by gapping mirror fermions via a gauge-symmetry-preserving pairing field. Presents two concrete realizations coupling three generations of 10 + 5-bar fermions to dynamical SU(5) gauge fields (accommodating the Standard Model gauge group): a formal proof-of-principle realization and a simulation-oriented realization. Published as 11 pages of main text plus 213 pages of supplemental material.",
+  "significance": "Tackles a foundational 50-year problem in non-perturbative quantum field theory: putting chiral gauge theories like the Standard Model onto a discrete lattice without losing gauge invariance or chiral fermion content.",
+  "prior_baseline": "Nielsen-Ninomiya no-go theorem and symmetric mass generation / Kitaev-Wen mirror-gapping proposals.",
+  "novelty": "Two explicit 3+1D Hamiltonian SU(5) chiral lattice constructions with extensive 213-page supplemental derivations.",
+  "limitations": "Unrefereed preprint released December 21, 2026. The proof-of-principle realization relies on extreme parameter choices, while the simulation-oriented realization involves complex multi-field ground states. Independent peer review and verification of non-perturbative limits remain pending.",
+  "problem_ids": [
+    "chiral-lattice-gauge-theory"
+  ],
+  "related_results": [
+    "openai-frontier-de-sitter-m-theory-2026"
+  ],
+  "provenance_family": "openai-frontier-physics-2026",
+  "aliases": [
+    "arXiv:2612.33953",
+    "Chiral Lattice Gauge Theories Hamiltonian"
+  ],
+  "people": [
+    "Nathaniel Craig"
+  ],
+  "affiliations": [
+    "University of California, Santa Barbara",
+    "KITP",
+    "OpenAI"
+  ],
+  "system_name": "OpenAI Frontier Model",
+  "system_version": "unknown",
+  "ai_roles": [
+    "derivation-and-verification-assistance"
+  ],
+  "human_roles": [
+    "problem-formulation",
+    "physics-architecture",
+    "manuscript-authoring"
+  ],
+  "dates": {
+    "first_disclosure": "2026-12-21",
+    "publication": "2026-12-21",
+    "last_revised": null,
+    "last_checked": "2026-12-27"
+  },
+  "evidence": {
+    "editorial_location": "catalog",
+    "publication": "preprint",
+    "scope": "partial",
+    "formal_evidence": "none-reported",
+    "independent_assessment": "unassessed",
+    "lifecycle": "current",
+    "editors_pick": false,
+    "editors_pick_note": null
+  },
+  "assertions": [
+    {
+      "claim": "Presents two 3+1D Hamiltonian lattice realizations coupling three generations of 10 + 5-bar fermions to dynamical SU(5) gauge fields while gapping mirror fermions via a gauge-symmetric pairing field.",
+      "source_ids": [
+        "arxiv-2612-33953"
+      ],
+      "relationship": "supports"
+    }
+  ],
+  "caveats": [
+    "Unrefereed preprint; exact AI model version and credit split are not fully independently audited.",
+    "Proof-of-principle realization uses extreme parameter choices; simulation-oriented realization has complex multi-field ground states.",
+    "No formal Lean proof is reported for the full 213-page supplemental derivation."
+  ],
+  "history": [
+    {
+      "date": "2026-12-21",
+      "field": "publication",
+      "old_value": null,
+      "new_value": "preprint",
+      "source_ids": [
+        "arxiv-2612-33953"
+      ],
+      "reason": "Posted as arXiv:2612.33953."
+    },
+    {
+      "date": "2026-12-27",
+      "field": "editorial_location",
+      "old_value": null,
+      "new_value": "catalog",
+      "source_ids": [
+        "arxiv-2612-33953"
+      ],
+      "reason": "Added to catalog under Scientific Discovery / Theoretical Physics."
+    }
+  ]
+}

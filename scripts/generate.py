@@ -75,6 +75,43 @@ def evidence_tag(r: dict[str, Any]) -> str:
     return f"`{ev['publication']}` · `{ev['scope']}` · `{ev['formal_evidence']}` · `{ev['independent_assessment']}`"
 
 
+def compact_evidence(r: dict[str, Any]) -> str:
+    ev = r["evidence"]
+    formal_map = {
+        "independently-replayed": "replayed ✓",
+        "author-checked": "author-chk",
+        "artifact-linked": "artifact",
+        "none-reported": "none",
+        "not-applicable": "n/a",
+        "unknown": "unknown",
+    }
+    formal_label = formal_map.get(ev["formal_evidence"], ev["formal_evidence"])
+    return f"`{ev['publication']}` · `{ev['scope']}` · `{formal_label}` · `{ev['independent_assessment']}`"
+
+
+def short_system(system_name: str) -> str:
+    clean = re.sub(r"\s*\([^)]*\)", "", system_name).strip()
+    return clean if len(clean) <= 32 else clean[:29].rstrip() + "..."
+
+
+def render_catalog_table(items: list[dict[str, Any]], sources_by_id: dict[str, dict[str, Any]]) -> list[str]:
+    lines = [
+        "| # | Finding | Subject | Date | Type | AI System | Evidence (`pub · scope · formal · review`) | Source |",
+        "| ---: | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for idx, r in enumerate(items, start=1):
+        primary_sid = r["assertions"][0]["source_ids"][0]
+        src = sources_by_id[primary_sid]
+        date_val = r["dates"]["first_disclosure"] or "unknown"
+        subject = r["subjects"][0]
+        sys_label = short_system(r["system_name"])
+        src_kind = src["type"].replace("-paper", "").replace("-artifact", "").replace("-summary", "")
+        lines.append(
+            f"| {idx} | **[{md_escape(r['title'])}](entries/{r['slug']}.md)** | `{md_escape(subject)}` | `{date_val}` | `{r['kind']}` | {md_escape(sys_label)} | {compact_evidence(r)} | [{md_escape(src_kind)}]({src['url']}) |"
+        )
+    return lines
+
+
 def render_entry_page(r: dict[str, Any], sources_by_id: dict[str, dict[str, Any]]) -> str:
     ev = r["evidence"]
     d = r["dates"]
@@ -216,9 +253,26 @@ def render_readme(
     archived = sort_results([r for r in results if r["evidence"]["editorial_location"] == "archive"])
     refs = sort_results([r for r in results if r["evidence"]["editorial_location"] == "reference"])
 
-    math_count = sum(1 for r in catalog if r["domain"] == "mathematics")
-    algo_count = sum(1 for r in catalog if r["domain"] == "algorithms")
-    sci_count = sum(1 for r in catalog if r["domain"] == "science")
+    math_items = sort_results([r for r in catalog if r["domain"] == "mathematics"])
+    math_proofs_conj = [
+        r for r in math_items
+        if r["kind"] in {"new-theorem", "new-proof", "counterexample", "conjecture", "formalization"}
+    ]
+    math_bounds_obs = [
+        r for r in math_items
+        if r not in math_proofs_conj
+    ]
+    algo_items = sort_results([r for r in catalog if r["domain"] == "algorithms"])
+    integrity_items = sort_results([r for r in catalog if "Scientific Integrity" in r["subjects"]])
+    sci_discovery_items = sort_results([
+        r for r in catalog
+        if r["domain"] == "science" and "Scientific Integrity" not in r["subjects"]
+    ])
+
+    math_count = len(math_items)
+    algo_count = len(algo_items)
+    sci_count = len(sci_discovery_items) + len(integrity_items)
+    integrity_count = len(integrity_items)
     replayed_count = sum(1 for r in catalog if r["evidence"]["formal_evidence"] == "independently-replayed")
     source_count = len(sources_by_id)
     year_span_dates = [r["dates"]["first_disclosure"] for r in catalog if r["dates"]["first_disclosure"]]
@@ -232,7 +286,7 @@ def render_readme(
         "",
         "**What has AI helped us discover, and how do we know?**",
         "",
-        "A primary-source-verified, machine-readable atlas of AI-assisted discoveries in mathematics, algorithms, and science — with proof artifacts, exact quantifiers, and a living record of independent scrutiny.",
+        "A primary-source-verified, machine-readable atlas of AI-assisted discoveries in mathematics, algorithms, science, and automated scientific-integrity auditing — with proof artifacts, exact quantifiers, and a living record of independent scrutiny.",
         "",
         "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
         "[![CI](https://github.com/harvatechs/awesome-singularity/actions/workflows/ci.yml/badge.svg)](https://github.com/harvatechs/awesome-singularity/actions/workflows/ci.yml)",
@@ -243,7 +297,7 @@ def render_readme(
         "[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)",
         "[![Citeable: CFF](https://img.shields.io/badge/citation-CFF%201.2-informational)](CITATION.cff)",
         "",
-        "[Editor's Picks](#-editors-picks) · [Millennium Tracker](#-millennium-prize-tracker) · [Browse Index](collections/browse-index.md) · [Exports](#-machine-readable-exports) · [Methodology](docs/methodology.md) · [Contribute](#-contributing)",
+        "[Trends](#-macro-trajectory-open-math-problems--research-output) · [Editor's Picks](#-editors-picks) · [All Findings](#-complete-catalog-of-ai-findings) · [Commentary](#-public-discourse--commentary) · [Millennium Tracker](#-millennium-prize-tracker) · [Exports](#-machine-readable-exports) · [Methodology](docs/methodology.md) · [Contribute](#-contributing)",
         "",
         "</div>",
         "",
@@ -257,10 +311,11 @@ def render_readme(
         "",
         "| Metric | Count | Notes |",
         "| --- | ---: | --- |",
-        f"| **Cataloged Contributions** | **{len(catalog)}** | Distinct, primary-source-verified entries ([browse all](collections/browse-index.md)) |",
-        f"| ↳ Mathematics | `{math_count}` | [Mathematics by Subject](collections/mathematics-by-subject.md) |",
+        f"| **Cataloged Contributions** | **{len(catalog)}** | Distinct, primary-source-verified entries ([view full tables](#-complete-catalog-of-ai-findings)) |",
+        f"| ↳ Mathematics | `{math_count}` | [Mathematics by Subject](collections/mathematics-by-subject.md) ({len(math_proofs_conj)} theorems/proofs/conjectures · {len(math_bounds_obs)} bounds/constructions/observations) |",
         f"| ↳ Algorithms & Computation | `{algo_count}` | [Algorithms & Computation](collections/algorithms-and-computation.md) |",
-        f"| ↳ Scientific Discovery | `{sci_count}` | [Scientific Discovery](collections/scientific-discovery.md) |",
+        f"| ↳ Scientific Discovery & Physics | `{len(sci_discovery_items)}` | [Scientific Discovery](collections/scientific-discovery.md) (biology, materials, M-theory, lattice QFT) |",
+        f"| ↳ Scientific Integrity & Audits | `{integrity_count}` | [Scientific Integrity Audits](collections/scientific-integrity-audits.md) (automated PRNG, image & data audits) |",
         f"| Independently Replayed Proofs | `{replayed_count}` | Verified replay metadata (`exit_code == 0`, toolchain, scope) |",
         f"| Verified Sources | `{source_count}` | Primary artifacts, authority pages, and independent critiques |",
         f"| Review Queue Backlog | `{len(queue)}` | High-profile claims awaiting audit ([{len(queue_items)} with review pages](#-highlighted-items-in-review-queue)) |",
@@ -271,12 +326,13 @@ def render_readme(
         "",
         "| Thematic Views | Subject & Reference Views | Standards & Logs |",
         "| --- | --- | --- |",
-        "| [Editor's Picks](collections/editors-picks.md) | [Mathematics by Subject](collections/mathematics-by-subject.md) | [Editorial Methodology](docs/methodology.md) |",
-        "| [Millennium Prize Tracker](collections/millennium-prize-tracker.md) | [Algorithms & Computation](collections/algorithms-and-computation.md) | [Glossary](docs/glossary.md) |",
-        "| [Conjectures & Counterexamples](collections/conjectures-and-counterexamples.md) | [Scientific Discovery](collections/scientific-discovery.md) | [Research Log](docs/research-log.md) |",
-        "| [Bounds & Constructions](collections/bounds-and-constructions.md) | [Research Systems & Benchmarks](collections/systems-and-benchmarks.md) | [Coverage Report](collections/coverage-report.md) |",
-        "| [Proofs & Formalization](collections/proofs-and-formalization.md) | [Browse by Year, Field & System](collections/browse-index.md) | [Changelog](CHANGELOG.md) |",
-        "| [Timeline & Corrections](collections/timeline-and-corrections.md) | [Propose a Result](.github/ISSUE_TEMPLATE/propose-result.yml) | [Contributing Guide](CONTRIBUTING.md) |",
+        "| [Complete Catalog Tables](#-complete-catalog-of-ai-findings) | [Mathematics by Subject](collections/mathematics-by-subject.md) | [Editorial Methodology](docs/methodology.md) |",
+        "| [Editor's Picks](collections/editors-picks.md) | [Algorithms & Computation](collections/algorithms-and-computation.md) | [Glossary](docs/glossary.md) |",
+        "| [Millennium Prize Tracker](collections/millennium-prize-tracker.md) | [Scientific Discovery](collections/scientific-discovery.md) | [Research Log](docs/research-log.md) |",
+        "| [Conjectures & Counterexamples](collections/conjectures-and-counterexamples.md) | [Scientific Integrity Audits](collections/scientific-integrity-audits.md) | [Coverage Report](collections/coverage-report.md) |",
+        "| [Bounds & Constructions](collections/bounds-and-constructions.md) | [Research Systems & Benchmarks](collections/systems-and-benchmarks.md) | [Changelog](CHANGELOG.md) |",
+        "| [Proofs & Formalization](collections/proofs-and-formalization.md) | [Browse by Year, Field & System](collections/browse-index.md) | [Contributing Guide](CONTRIBUTING.md) |",
+        "| [Timeline & Corrections](collections/timeline-and-corrections.md) | [Propose a Result](.github/ISSUE_TEMPLATE/propose-result.yml) | [Report a Correction](.github/ISSUE_TEMPLATE/report-correction.yml) |",
         "",
         "## Evidence Model",
         "",
@@ -289,6 +345,37 @@ def render_readme(
         "| **Formal evidence** | `none-reported`, `artifact-linked`, `author-checked`, `independently-replayed`, `not-applicable` | Bare proof links vs. audited independent replays |",
         "| **Independent assessment** | `unassessed`, `supportive`, `mixed`, `challenged`, `refuted` | Author announcements vs. external scrutiny |",
         "| **Lifecycle** | `current`, `corrected`, `superseded`, `withdrawn` | Active results vs. updated or retracted history |",
+        "",
+        "## Macro Trajectory: Open Math Problems & Research Output",
+        "",
+        "> **Context note:** The third-party charts below illustrate broader public tracking of open mathematical problems, preprint volume, and macro AI indicators. Because external trackers apply broader inclusion criteria than this repository, their counts differ from Awesome Singularity's strictly audited catalog totals.",
+        "",
+        "### Cumulative Major Open Math Problems Solved (1880–2026)",
+        "",
+        "![Cumulative Major Open Math Problems Solved (1880–2026)](assets/math-problems-solved-1880-2026.png)",
+        "",
+        "### AI-Resolved Math Problems Over Time (2025–2026)",
+        "",
+        "![Resolved problems solved with AI, over time (VibeMathed dataset snapshot 2026-08-06)](assets/ai-resolved-math-problems-2025-2026.jpg)",
+        "*Source: VibeMathed dataset (CC BY 4.0), snapshot `2026-08-06` (`n = 373` resolved entries of 509: 185 AI-discovered, 124 AI co-developed, 63 AI-assisted).* ",
+        "",
+        "### arXiv Mathematics Papers per Month (1992–2026)",
+        "",
+        "![arXiv mathematics papers per month (1992–2026)](assets/arxiv-math-papers-per-month-1992-2026.jpg)",
+        "",
+        "### Broader Macro Indicators (Singularity Index)",
+        "",
+        "![Singularity Index macro indicator dashboard](assets/singularity-index-2026.jpg)",
+        "",
+        "## Public Discourse & Commentary",
+        "",
+        "> **Editorial note:** Social-media posts are archived here solely as historical context for public reaction to accelerating AI-assisted research — they are **never** treated as scientific evidence or independent proof verification.",
+        "",
+        "| Date | Post | Context |",
+        "| --- | --- | --- |",
+        '| `2026-12-04` | <img src="assets/tweet-elon-musk-welcome-to-singularity-dec4.png" alt="Elon Musk Dec 4 post quoting Jeff Tang: Welcome to the Singularity" width="420"> | **Elon Musk (`@elonmusk`)** quoting `@jefftangx` (*"Welcome to the Singularity"*), highlighting cyber-incident and post-2000 math-problem charts. |',
+        '| `2026-12-14` | <img src="assets/tweet-elon-musk-we-are-in-singularity-dec14.png" alt="Elon Musk Dec 14 post quoting Peter Diamandis: We are in the Singularity" width="420"> | **Elon Musk (`@elonmusk`)** quoting `@PeterDiamandis` and `@marcportermagee` (*"We are in the Singularity"*), reacting to AI math progress. |',
+        '| `2026-12-25` | <img src="assets/tweet-elon-musk-2027-dsi-dec25.jpg" alt="Elon Musk Dec 25 post on digital superintelligence in 2027" width="420"> | **Elon Musk (`@elonmusk`)** reacting to a Max Tegmark interview clip (`@0xqinshi`), predicting digital superintelligence in 2027. |',
         "",
         "## Editor's Picks",
         "",
@@ -304,6 +391,37 @@ def render_readme(
         lines.append(
             f"| **[{md_escape(r['title'])}](entries/{r['slug']}.md)** | `{md_escape(r['subjects'][0])}`<br>`{date_val}` | {md_escape(r['evidence']['editors_pick_note'])} | [{md_escape(src['title'])}]({src['url']}) |"
         )
+
+    lines += [
+        "",
+        "## Complete Catalog of AI Findings",
+        "",
+        f"All **{len(catalog)}** cataloged contributions, categorized by domain and type and sorted newest-first (`first_disclosure` descending, stable ID tie-break). Queue, reference, and archived records are tracked separately below.",
+        "",
+        f"Jump to: [Mathematics — Proofs & Conjectures ({len(math_proofs_conj)})](#mathematics--theorems-proofs-conjectures--counterexamples) · [Mathematics — Bounds & Constructions ({len(math_bounds_obs)})](#mathematics--bounds-constructions--numerical-observations) · [Algorithms & Computation ({len(algo_items)})](#algorithms--computation) · [Scientific Discovery & Physics ({len(sci_discovery_items)})](#scientific-discovery--theoretical-physics) · [Scientific Integrity & Audits ({len(integrity_items)})](#scientific-integrity--automated-literature-audits)",
+        "",
+        "### Mathematics — Theorems, Proofs, Conjectures & Counterexamples",
+        "",
+        *render_catalog_table(math_proofs_conj, sources_by_id),
+        "",
+        "### Mathematics — Bounds, Constructions & Numerical Observations",
+        "",
+        *render_catalog_table(math_bounds_obs, sources_by_id),
+        "",
+        "### Algorithms & Computation",
+        "",
+        *render_catalog_table(algo_items, sources_by_id),
+        "",
+        "### Scientific Discovery & Theoretical Physics",
+        "",
+        *render_catalog_table(sci_discovery_items, sources_by_id),
+        "",
+        "### Scientific Integrity & Automated Literature Audits",
+        "",
+        "> Automated anomaly reports identify reproducible data or image discrepancies as screening leads for human review; they do **not** establish author intent or misconduct.",
+        "",
+        *render_catalog_table(integrity_items, sources_by_id),
+    ]
 
     lines += [
         "",
@@ -335,6 +453,20 @@ def render_readme(
         lines.append(
             f"| **[{md_escape(r['title'])}](entries/{r['slug']}.md)** | {md_escape(', '.join(r['subjects']))} | {md_escape(r['plain_summary'])} | [Primary source]({src['url']}) |"
         )
+
+    lines += [
+        "",
+        "## Bulk Repositories & Multi-Result Collections",
+        "",
+        "Large multi-paper drops and collaborative ecosystems are indexed separately below so individual claims can be audited without inflating discovery totals.",
+        "",
+        "| Collection | Scope / Contents | Verification Status | Link |",
+        "| --- | --- | --- | --- |",
+        "| **OpenAI `openai/math` Preprints** | 756 manuscripts across 381 families (commit `25d68c0`), incl. the 6-paper [Exotic Four-Spheres](entries/openai-exotic-four-spheres-2026.md) drop and [Family 382](entries/openai-arithmetic-tensor-geometry-2026.md) | Raw research data; ~42% formalized in Lean; audited per claim | [preprints](https://github.com/openai/math/tree/main/preprints) |",
+        "| **OpenAI Astra — Ten Advances (`openai/ten-proofs`)** | 10 named problems: sphere packing (Cohn-Elkies LP), binary/spherical codes, non-sofic groups, Connes rigidity, permanent circuit complexity, quantum parallel repetition, CVP, Ehrhart conjecture, multicolor Ramsey, extremal graph degeneracy ([review page](entries/openai-ten-advances-2026.md)) | Lean 4 certificates linked; queued for per-problem statement-equivalence audit | [blog](https://openai.com/index/ten-advances-in-mathematics/) · [Lean](https://github.com/openai/ten-proofs) |",
+        "| **Tencent Hunyuan `Hyra-results`** | 11 standalone open-math results already cataloged above plus HYM140 benchmark suite ([reference](entries/ref-hyra-benchmark-suite.md)) | Apache-2.0 repo (commit `c418ac7`); open math separated from benchmarks | [repository](https://github.com/Tencent-Hunyuan/Hyra-results) |",
+        "| **Erdos Problems AI Contributions Wiki** | Community ledger of AI-assisted and collaborative Erdos problem resolutions and rediscoveries ([reference](entries/ref-erdos-problems-ecosystem.md)) | Mixed (`#728` replayed, `#729` cataloged, `#333` archived rediscovery, `#401` queued) | [wiki](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) |",
+    ]
 
     lines += [
         "",
@@ -726,7 +858,8 @@ def build_outputs(root: Path = ROOT) -> dict[Path, bytes]:
     bounds = [r for r in catalog if r["kind"] in {"bound", "construction"}]
     proofs = [r for r in catalog if r["kind"] in {"new-theorem", "new-proof", "formalization"} or r["evidence"]["formal_evidence"] in {"artifact-linked", "author-checked", "independently-replayed"}]
     algos = [r for r in catalog if r["domain"] == "algorithms" or r["kind"] == "algorithm" or "Algorithms" in r["subjects"]]
-    science = [r for r in catalog if r["domain"] == "science"]
+    science = [r for r in catalog if r["domain"] == "science" and "Scientific Integrity" not in r["subjects"]]
+    integrity_audits = [r for r in catalog if "Scientific Integrity" in r["subjects"]]
     refs = sort_results([r for r in results if r["evidence"]["editorial_location"] == "reference"])
 
     outputs: dict[Path, bytes] = {}
@@ -760,8 +893,13 @@ def build_outputs(root: Path = ROOT) -> dict[Path, bytes]:
     ).encode("utf-8")
     outputs[root / "collections/scientific-discovery.md"] = render_collection_table(
         "Scientific Discovery",
-        "Secondary coverage of biology, chemistry, materials, and physics separating computational predictions from wet-lab experimental validation.",
+        "Coverage of biology, chemistry, materials, and theoretical physics separating computational predictions from experimental validation.",
         science, sources_by_id
+    ).encode("utf-8")
+    outputs[root / "collections/scientific-integrity-audits.md"] = render_collection_table(
+        "Scientific Integrity & Automated Literature Audits",
+        "Open-source forensic pipelines and corpus-scale automated audits flagging PRNG fingerprints, image duplications, and data anomalies. Automated flags do not establish author intent or misconduct.",
+        integrity_audits, sources_by_id
     ).encode("utf-8")
     outputs[root / "collections/systems-and-benchmarks.md"] = render_collection_table(
         "Research Systems and Benchmarks",
